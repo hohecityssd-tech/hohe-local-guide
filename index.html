@@ -10,12 +10,19 @@
   <script>
     window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
   </script>
-  <script defer src="/_vercel/insights/script.js"></script>
+  <meta name="robots" content="noindex,nofollow">
 
   <link href="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.css" rel="stylesheet">
   <script src="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.js"></script>
 
   <style>
+    .pilot-likes{margin:14px 0 0;padding:12px 0 0;border-top:1px solid var(--line)}
+    .pilot-likes[hidden]{display:none}
+    .pilot-like-button{min-height:44px;border:1px solid #a36a5d;border-radius:24px;padding:0 14px;background:#fffdf9;color:#823b2e;font:700 15px inherit;font-family:inherit;font-weight:700;font-size:15px;cursor:pointer}
+    .pilot-like-button[aria-pressed="true"]{background:#f6e5df}
+    .pilot-like-button:focus-visible{outline:2px solid #823b2e;outline-offset:3px}
+    .pilot-like-button:disabled{opacity:.68;cursor:wait}
+    .pilot-like-note{margin-top:6px;font-size:13px;color:var(--muted)}
     /* color ver1: hotel #95483B, food #C36D43, cafe #67584A, bar #34383B, spot #65727A; white icon strokes. */
     /* color ver2: approved marker backgrounds; dark strokes on light backgrounds. */
     :root{
@@ -456,6 +463,10 @@
     <button class="directions" id="directionsBtn">NAVER MAP</button>
     <button class="directions secondary" id="googleBtn">GOOGLE MAPS</button>
   </div>
+  <div class="pilot-likes" id="pilotLikes" hidden>
+    <button class="pilot-like-button" id="pilotLikeButton" type="button" aria-pressed="false"><span id="pilotLikeIcon" aria-hidden="true">♡</span> <span id="pilotLikeLabel"></span></button>
+    <div class="pilot-like-note"><span id="pilotLikeTest"></span> · <span id="pilotLikeHint"></span></div>
+  </div>
   <div class="hotel-note" id="hotelNote" hidden>This is your hotel.</div>
 </section>
 
@@ -474,7 +485,7 @@
   </div>
 </div>
 
-<script src="./analytics.js"></script>
+<!-- Analytics disabled on the preview branch only. -->
 <script>
 let places = [];
 
@@ -1095,7 +1106,72 @@ bookingLink.addEventListener("click",()=>{
   if(analyticsSelectedPlace) window.HOHEAnalytics?.bookingOutbound(analyticsSelectedPlace);
 });
 
+
+const pilotPlaceName = "육전식당 신설동본점";
+const pilotTexts = {
+  ko:["좋아요","공감 수는 다른 손님에게도 보여요.","불러오는 중","다시 시도","테스트 미리보기"],
+  en:["Like","Other guests can see the total.","Loading","Try again","Test preview"],
+  ja:["いいね","合計は他のお客様にも表示されます。","読み込み中","再試行","テストプレビュー"],
+  zhHans:["点赞","其他住客也能看到总数。","加载中","重试","测试预览"],
+  zhHant:["按讚","其他住客也能看到總數。","載入中","重試","測試預覽"]
+}[locale];
+const pilotEl=document.getElementById("pilotLikes");
+const pilotButton=document.getElementById("pilotLikeButton");
+const pilotIcon=document.getElementById("pilotLikeIcon");
+const pilotLabel=document.getElementById("pilotLikeLabel");
+document.getElementById("pilotLikeHint").textContent=pilotTexts[1];
+document.getElementById("pilotLikeTest").textContent=pilotTexts[4];
+let pilotRevision=0,pilotState=null,pilotBusy=false,pilotKey;
+try {
+  pilotKey=localStorage.getItem("hohe-yukjeon-vote-pilot-v1");
+  if (!pilotKey) {
+    pilotKey=crypto.randomUUID();
+    localStorage.setItem("hohe-yukjeon-vote-pilot-v1",pilotKey);
+  }
+} catch { pilotKey=null; }
+
+function drawPilot(label){
+  pilotLabel.textContent=label;
+  pilotIcon.textContent=pilotState?.liked?"♥":"♡";
+  pilotButton.setAttribute("aria-pressed",String(!!pilotState?.liked));
+  pilotButton.disabled=pilotBusy || !pilotKey;
+}
+async function refreshPilot(next){
+  const rev=pilotRevision;
+  if(pilotBusy||!pilotKey)return;
+  pilotBusy=true;
+  drawPilot(pilotState?pilotTexts[0]+" "+pilotState.count:pilotTexts[2]);
+  try {
+    const options={cache:"no-store"};
+    if(typeof next==="boolean"){
+      Object.assign(options,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({key:pilotKey,liked:next})});
+    }else options.headers={"X-Hohe-Vote-Key":pilotKey};
+    const res=await fetch("/api/pilot-likes",options);
+    if(!res.ok)throw new Error("request");
+    const val=await res.json();
+    if(!Number.isInteger(val.count)||val.count<0||typeof val.liked!=="boolean")throw new Error("response");
+    if(rev===pilotRevision)pilotState=val;
+  }catch {if(rev===pilotRevision)pilotState=null;}
+  finally{
+    pilotBusy=false;
+    if(rev===pilotRevision)drawPilot(pilotState?pilotTexts[0]+" "+pilotState.count:pilotTexts[3]);
+    else if(!pilotEl.hidden)void refreshPilot();
+  }
+}
+function showPilotLikes(place){
+  pilotRevision++;
+  pilotEl.hidden=place.name!==pilotPlaceName;
+  pilotState=null;
+  if(!pilotEl.hidden){
+    drawPilot(pilotKey?pilotTexts[2]:pilotTexts[3]);
+    void refreshPilot();
+  }
+}
+pilotButton.addEventListener("click",()=>void refreshPilot(pilotState ? !pilotState.liked : undefined));
+window.addEventListener("focus",()=>{if(!pilotEl.hidden)void refreshPilot();});
+
 function openPlace(place){
+  showPilotLikes(place);
   analyticsSelectedPlace = place;
   window.HOHEAnalytics?.placeOpen(place);
   sheet.classList.toggle("hotel-place",place.category==="hotel");
@@ -1216,7 +1292,10 @@ map.on("load", async ()=>{
     });
 
     experienceBtn.hidden = !places.some(place=>place.category==="experience");
-    if(photoDemo){
+    if(new URLSearchParams(window.location.search).get("pilot")==="1"){
+      const pilot=places.find(place=>place.name===pilotPlaceName);
+      if(pilot)openPlace(pilot);
+    }else if(photoDemo){
       const demoHotel=places.find(place=>place.category==="hotel");
       if(demoHotel)openPlace(demoHotel);
     }
