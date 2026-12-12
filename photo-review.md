@@ -1,4 +1,4 @@
-# 대표사진 5곳 검토
+# 대표사진 검토 · 4곳 연결, 1곳 보류
 
 각 사진을 누르면 원본 설명을 볼 수 있습니다. 사진은 긴 변 960px WebP로 압축했습니다. CC 사진의 변경본은 각각 원본과 같은 라이선스로 제공합니다.
 
@@ -20,11 +20,9 @@ Abasaa · Public domain
 
 Minseong Kim · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
 
-### 바토스
+### 바토스 이태원점 · 보류
 
-[![바토스 이태원점에서 식사하는 존 케리 일행 (2015)](photos/vatos-itaewon.webp)](https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Sits_With_Ambassador_Lippert_And_His_Wife_Robyn_at_Vatos_Urban_Tacos.jpg)
-
-U.S. Department of State · Public domain
+타코와 김치 카르니타스 감자튀김을 파는 한식·멕시칸 퓨전 식당입니다. 얼굴이 크게 나온 단체사진은 제외했습니다. 이 지점에서 찍은 음식이나 매장 공간이 중심이고 상업적 재게시가 허용된 사진을 우선합니다.
 
 ### 동묘벼룩시장
 

@@ -8786,26 +8786,7 @@
           "zhHans": "不同资料对周末休息时间的标注不一致，请提前确认。",
           "zhHant": "不同資料對週末休息時間的標示不一致，請提前確認。"
         }
-      },
-      "photos": [
-        {
-          "src": "./photos/vatos-itaewon.webp",
-          "alt": {
-            "ko": "바토스 이태원점에서 식사하는 존 케리 일행 (2015)",
-            "en": "John Kerry and guests dining at Vatos Itaewon (2015)",
-            "ja": "バトス梨泰院店で食事中のジョン・ケリー一行（2015年）",
-            "zhHans": "约翰·克里一行在梨泰院 Vatos 用餐（2015年）",
-            "zhHant": "約翰·凱瑞一行在梨泰院 Vatos 用餐（2015年）"
-          },
-          "caption": {
-            "ko": "바토스 이태원점에서 식사하는 존 케리 일행 (2015) · U.S. Department of State · Public domain · WebP 960px · https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Sits_With_Ambassador_Lippert_And_His_Wife_Robyn_at_Vatos_Urban_Tacos.jpg",
-            "en": "John Kerry and guests dining at Vatos Itaewon (2015) · U.S. Department of State · Public domain · WebP 960px · https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Sits_With_Ambassador_Lippert_And_His_Wife_Robyn_at_Vatos_Urban_Tacos.jpg",
-            "ja": "バトス梨泰院店で食事中のジョン・ケリー一行（2015年） · U.S. Department of State · Public domain · WebP 960px · https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Sits_With_Ambassador_Lippert_And_His_Wife_Robyn_at_Vatos_Urban_Tacos.jpg",
-            "zhHans": "约翰·克里一行在梨泰院 Vatos 用餐（2015年） · U.S. Department of State · Public domain · WebP 960px · https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Sits_With_Ambassador_Lippert_And_His_Wife_Robyn_at_Vatos_Urban_Tacos.jpg",
-            "zhHant": "約翰·凱瑞一行在梨泰院 Vatos 用餐（2015年） · U.S. Department of State · Public domain · WebP 960px · https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Sits_With_Ambassador_Lippert_And_His_Wife_Robyn_at_Vatos_Urban_Tacos.jpg"
-          }
-        }
-      ]
+      }
     },
     {
       "name": "원조순희네빈대떡",
