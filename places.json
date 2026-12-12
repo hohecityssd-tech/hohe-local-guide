@@ -3641,7 +3641,26 @@
         "ja": "週末の昼間は露店がよりにぎやかです。現金を少し用意して、掘り出し物を探してみましょう。",
         "zhHans": "周末白天摊位更热闹。带一点现金，慢慢淘选复古好物吧。",
         "zhHant": "週末白天攤位更熱鬧。帶一點現金，慢慢尋找復古好物吧。"
-      }
+      },
+      "photos": [
+        {
+          "src": "./photos/dongmyo-flea-market-11.webp",
+          "alt": {
+            "ko": "동묘벼룩시장의 상점들",
+            "en": "Shops at Dongmyo Flea Market",
+            "ja": "東廟蚤の市の商店",
+            "zhHans": "东庙跳蚤市场的商铺",
+            "zhHant": "東廟跳蚤市場的商舖"
+          },
+          "caption": {
+            "ko": "동묘벼룩시장의 상점들 · Seefooddiet · https://commons.wikimedia.org/wiki/File:Dongmyo_Flea_Market_11.jpg · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · WebP 960 × 720",
+            "en": "Shops at Dongmyo Flea Market · Seefooddiet · https://commons.wikimedia.org/wiki/File:Dongmyo_Flea_Market_11.jpg · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · WebP 960 × 720",
+            "ja": "東廟蚤の市の商店 · Seefooddiet · https://commons.wikimedia.org/wiki/File:Dongmyo_Flea_Market_11.jpg · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · WebP 960 × 720",
+            "zhHans": "东庙跳蚤市场的商铺 · Seefooddiet · https://commons.wikimedia.org/wiki/File:Dongmyo_Flea_Market_11.jpg · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · WebP 960 × 720",
+            "zhHant": "東廟跳蚤市場的商舖 · Seefooddiet · https://commons.wikimedia.org/wiki/File:Dongmyo_Flea_Market_11.jpg · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · WebP 960 × 720"
+          }
+        }
+      ]
     },
     {
       "name": "경동시장",
