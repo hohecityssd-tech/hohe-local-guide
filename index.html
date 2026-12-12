@@ -16,6 +16,17 @@
   <script src="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.js"></script>
 
   <style>
+    .place-heading{display:flex;align-items:flex-start;gap:10px}
+    .place-heading-copy{flex:1;min-width:0}
+    .pilot-likes{flex:0 0 auto}
+    .pilot-likes[hidden]{display:none}
+    .pilot-like-button{display:grid;justify-items:center;align-content:center;gap:4px;min-width:51px;min-height:53px;padding:3px 6px;border:0;border-radius:8px;background:transparent;color:#854336;font:inherit;cursor:pointer}
+    .pilot-like-count{font-size:16px;line-height:1;font-weight:800;font-variant-numeric:tabular-nums}
+    .pilot-like-button svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8}
+    .pilot-like-button:hover,.pilot-like-button[aria-pressed="true"]{background:#F3E4DC}
+    .pilot-like-button[aria-pressed="true"] svg{fill:#854336;stroke:#854336}
+    .pilot-like-button:focus-visible{outline:2px solid #854336;outline-offset:1px}
+    .pilot-like-button:disabled{opacity:.65;cursor:wait}
     /* color ver1: hotel #95483B, food #C36D43, cafe #67584A, bar #34383B, spot #65727A; white icon strokes. */
     /* color ver2: approved marker backgrounds; dark strokes on light backgrounds. */
     :root{
@@ -401,9 +412,19 @@
     <div class="reel-player" id="reelPlayer" hidden></div>
     <a class="reel-fallback" id="reelLink" target="_blank" rel="noopener noreferrer">Open on Instagram ↗</a>
   </div>
-  <div class="sheet-name" id="sheetName"></div>
-  <div class="sheet-local" id="sheetLocal"></div>
-  <div class="sheet-desc" id="sheetDesc"></div>
+  <div class="place-heading">
+    <div class="place-heading-copy">
+      <div class="sheet-name" id="sheetName"></div>
+      <div class="sheet-local" id="sheetLocal"></div>
+      <div class="sheet-desc" id="sheetDesc"></div>
+    </div>
+      <div class="pilot-likes" id="pilotLikes" hidden>
+        <button class="pilot-like-button" id="pilotLikeButton" type="button" aria-pressed="false" aria-label="Like">
+          <span class="pilot-like-count" id="pilotLikeLabel" aria-hidden="true">–</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10v10M14 5v5h5a2 2 0 0 1 2 2.35l-1.1 6A2 2 0 0 1 18 20H5a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2h2l4-7a2 2 0 0 1 3 2Z"/></svg>
+        </button>
+      </div>
+  </div>
   <div class="place-tip" id="placeTip" hidden>
     <span class="place-tip-label" aria-hidden="true">TIP</span>
     <span class="place-tip-text" id="placeTipText"></span>
@@ -1095,7 +1116,76 @@ bookingLink.addEventListener("click",()=>{
   if(analyticsSelectedPlace) window.HOHEAnalytics?.bookingOutbound(analyticsSelectedPlace);
 });
 
+
+const realLikeIds = new Set(["p-37576011-127026237","p-37575084-127026637","p-37575403-127026327","p-37574078-127026990","p-37575130-127027600","p-37575208-127024619","p-37574351-127024242","p-37577094-127030708","p-37574713-127027758","p-37575139-127026886","p-37576200-127022580","p-37576173-127030779","p-37574865-127024388","p-37576523-127024136","p-37573373-127021509","p-37570900-127023003","p-37573381-127016113","p-37575646-127024094","p-37576700-127027554","p-37577257-127031096","p-37573100-127017700","p-37577049-127027102","p-37573168-127017172"]);
+const likePlaceId = ({lat,lng})=>"p-"+Math.round(lat*1e6)+"-"+Math.round(lng*1e6);
+const likeCopy = {
+  ko:["좋아요","좋아요 취소","불러오는 중","다시 시도","이 브라우저에서는 좋아요를 저장할 수 없어요."],
+  en:["Like","Remove like","Loading","Try again","This browser cannot store your vote."],
+  ja:["いいね","いいねを取り消す","読み込み中","再試行","このブラウザーでは保存できません。"],
+  zhHans:["点赞","取消点赞","加载中","重试","此浏览器无法保存点赞。"],
+  zhHant:["按讚","收回讚","載入中","重試","此瀏覽器無法儲存按讚。"]
+}[locale];
+const likeBox=document.getElementById("pilotLikes");
+const likeButton=document.getElementById("pilotLikeButton");
+const likeCount=document.getElementById("pilotLikeLabel");
+const likeKeyName="hohe-guide-voter-v1";
+let likeId="",likeState=null,likeSeq=0;
+function getLikeKey(create=false){
+  try {
+    let id=localStorage.getItem(likeKeyName);
+    if(!id&&create){
+      id=crypto.randomUUID();
+      localStorage.setItem(likeKeyName,id);
+    }
+    return id||null;
+  } catch { return null; }
+}
+function paintLike(message=""){
+  const count=likeState?.count;
+  likeCount.textContent=Number.isInteger(count)?String(count):"–";
+  likeButton.setAttribute("aria-pressed",String(!!likeState?.liked));
+  const name=message || ((likeState?.liked?likeCopy[1]:likeCopy[0])+
+    (Number.isInteger(count)?" ("+count+")":""));
+  likeButton.setAttribute("aria-label",name);
+  likeButton.title=name;
+}
+async function syncLike(next){
+  const place=likeId; if(!place)return;
+  const seq=++likeSeq;
+  const write=typeof next==="boolean";
+  const key=getLikeKey(write);
+  if(write&&!key){paintLike(likeCopy[4]);return;}
+  likeButton.disabled=true;
+  if(!likeState)paintLike(likeCopy[2]);
+  try{
+    const res=await fetch("/api/likes?place="+encodeURIComponent(place),{
+      cache:"no-store",method:write?"POST":"GET",
+      headers:write?{"Content-Type":"application/json"}:key?{"X-Hohe-Vote-Key":key}:{},
+      ...(write?{body:JSON.stringify({place,key,liked:next})}:{})
+    });
+    if(!res.ok)throw Error("request");
+    const state=await res.json();
+    if(!Number.isInteger(state.count)||state.count<0||typeof state.liked!=="boolean")throw Error("result");
+    if(seq===likeSeq){likeState=state;paintLike();}
+  }catch{
+    if(seq===likeSeq){likeState=null;paintLike(likeCopy[3]);}
+  }finally{
+    if(seq===likeSeq)likeButton.disabled=false;
+  }
+}
+function displayLike(place){
+  ++likeSeq; likeState=null;
+  const id=likePlaceId(place);
+  likeId=realLikeIds.has(id)?id:"";
+  likeBox.hidden=!likeId;
+  if(likeId){paintLike(likeCopy[2]);void syncLike();}
+}
+likeButton.addEventListener("click",()=>void syncLike(likeState?!likeState.liked:undefined));
+window.addEventListener("focus",()=>{if(likeId&&!likeButton.disabled&&sheet.classList.contains("open"))void syncLike();});
+
 function openPlace(place){
+  displayLike(place);
   analyticsSelectedPlace = place;
   window.HOHEAnalytics?.placeOpen(place);
   sheet.classList.toggle("hotel-place",place.category==="hotel");
