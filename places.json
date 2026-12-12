@@ -3694,7 +3694,26 @@
         "ja": "市場を巡った後は、昔の劇場を改装したスターバックス京東1960にも立ち寄ってみてください。",
         "zhHans": "逛完市场，不妨去由老剧院改造的星巴克京东1960店坐坐。",
         "zhHant": "逛完市場，不妨到由老劇院改建的星巴克京東1960店坐坐。"
-      }
+      },
+      "photos": [
+        {
+          "src": "./photos/gyeongdong-market.webp",
+          "alt": {
+            "ko": "경동시장 입구와 장을 보는 사람들",
+            "en": "Shoppers at Gyeongdong Market entrance",
+            "ja": "京東市場の入口と買い物客",
+            "zhHans": "京东市场入口和购物人群",
+            "zhHant": "京東市場入口和購物人潮"
+          },
+          "caption": {
+            "ko": "경동시장 입구와 장을 보는 사람들 · Gaël Chardon · CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/ · WebP 960px · https://commons.wikimedia.org/wiki/File:Korea-Seoul-Gyeongdong_Market-01.jpg",
+            "en": "Shoppers at Gyeongdong Market entrance · Gaël Chardon · CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/ · WebP 960px · https://commons.wikimedia.org/wiki/File:Korea-Seoul-Gyeongdong_Market-01.jpg",
+            "ja": "京東市場の入口と買い物客 · Gaël Chardon · CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/ · WebP 960px · https://commons.wikimedia.org/wiki/File:Korea-Seoul-Gyeongdong_Market-01.jpg",
+            "zhHans": "京东市场入口和购物人群 · Gaël Chardon · CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/ · WebP 960px · https://commons.wikimedia.org/wiki/File:Korea-Seoul-Gyeongdong_Market-01.jpg",
+            "zhHant": "京東市場入口和購物人潮 · Gaël Chardon · CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/ · WebP 960px · https://commons.wikimedia.org/wiki/File:Korea-Seoul-Gyeongdong_Market-01.jpg"
+          }
+        }
+      ]
     },
     {
       "name": "광장시장",
@@ -6948,7 +6967,26 @@
           "zhHans": "每月可能有临时休店或延长营业，出发前请查看官方营业日历。",
           "zhHant": "每月可能有臨時休店或延長營業，出發前請查看官方營業日曆。"
         }
-      }
+      },
+      "photos": [
+        {
+          "src": "./photos/lotte-main.webp",
+          "alt": {
+            "ko": "롯데백화점 본점 외관 (2016)",
+            "en": "Lotte Department Store main branch (2016)",
+            "ja": "ロッテ百貨店本店の外観（2016年）",
+            "zhHans": "乐天百货总店外观（2016年）",
+            "zhHant": "樂天百貨總店外觀（2016年）"
+          },
+          "caption": {
+            "ko": "롯데백화점 본점 외관 (2016) · Abasaa · Public domain · WebP 960px · https://commons.wikimedia.org/wiki/File:Lotte_Department_Main_Store.JPG",
+            "en": "Lotte Department Store main branch (2016) · Abasaa · Public domain · WebP 960px · https://commons.wikimedia.org/wiki/File:Lotte_Department_Main_Store.JPG",
+            "ja": "ロッテ百貨店本店の外観（2016年） · Abasaa · Public domain · WebP 960px · https://commons.wikimedia.org/wiki/File:Lotte_Department_Main_Store.JPG",
+            "zhHans": "乐天百货总店外观（2016年） · Abasaa · Public domain · WebP 960px · https://commons.wikimedia.org/wiki/File:Lotte_Department_Main_Store.JPG",
+            "zhHant": "樂天百貨總店外觀（2016年） · Abasaa · Public domain · WebP 960px · https://commons.wikimedia.org/wiki/File:Lotte_Department_Main_Store.JPG"
+          }
+        }
+      ]
     },
     {
       "name": "신세계백화점 본점 더 리저브",
@@ -7015,7 +7053,26 @@
           "zhHans": "百货店休息日及节假日可能调整营业时间，各品牌店及餐饮设施时间可能不同。",
           "zhHant": "百貨公司休息日及假日可能調整營業時間，各品牌店及餐飲設施時間可能不同。"
         }
-      }
+      },
+      "photos": [
+        {
+          "src": "./photos/shinsegae-main.webp",
+          "alt": {
+            "ko": "신세계백화점 본관 리뉴얼 전 외관 (2014)",
+            "en": "Shinsegae main building before renovation (2014)",
+            "ja": "改装前の新世界百貨店本館（2014年）",
+            "zhHans": "新世界百货本馆改造前外观（2014年）",
+            "zhHant": "新世界百貨本館改造前外觀（2014年）"
+          },
+          "caption": {
+            "ko": "신세계백화점 본관 리뉴얼 전 외관 (2014) · Minseong Kim · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ · WebP 960px · https://commons.wikimedia.org/wiki/File:Shinsegae_Department_Store_in_Seoul.jpg",
+            "en": "Shinsegae main building before renovation (2014) · Minseong Kim · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ · WebP 960px · https://commons.wikimedia.org/wiki/File:Shinsegae_Department_Store_in_Seoul.jpg",
+            "ja": "改装前の新世界百貨店本館（2014年） · Minseong Kim · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ · WebP 960px · https://commons.wikimedia.org/wiki/File:Shinsegae_Department_Store_in_Seoul.jpg",
+            "zhHans": "新世界百货本馆改造前外观（2014年） · Minseong Kim · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ · WebP 960px · https://commons.wikimedia.org/wiki/File:Shinsegae_Department_Store_in_Seoul.jpg",
+            "zhHant": "新世界百貨本館改造前外觀（2014年） · Minseong Kim · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ · WebP 960px · https://commons.wikimedia.org/wiki/File:Shinsegae_Department_Store_in_Seoul.jpg"
+          }
+        }
+      ]
     },
     {
       "name": "POINT of VIEW SEOUL",
@@ -8729,7 +8786,26 @@
           "zhHans": "不同资料对周末休息时间的标注不一致，请提前确认。",
           "zhHant": "不同資料對週末休息時間的標示不一致，請提前確認。"
         }
-      }
+      },
+      "photos": [
+        {
+          "src": "./photos/vatos-itaewon.webp",
+          "alt": {
+            "ko": "바토스 이태원점에서 식사하는 존 케리 일행 (2015)",
+            "en": "John Kerry and guests dining at Vatos Itaewon (2015)",
+            "ja": "バトス梨泰院店で食事中のジョン・ケリー一行（2015年）",
+            "zhHans": "约翰·克里一行在梨泰院 Vatos 用餐（2015年）",
+            "zhHant": "約翰·凱瑞一行在梨泰院 Vatos 用餐（2015年）"
+          },
+          "caption": {
+            "ko": "바토스 이태원점에서 식사하는 존 케리 일행 (2015) · U.S. Department of State · Public domain · WebP 960px · https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Sits_With_Ambassador_Lippert_And_His_Wife_Robyn_at_Vatos_Urban_Tacos.jpg",
+            "en": "John Kerry and guests dining at Vatos Itaewon (2015) · U.S. Department of State · Public domain · WebP 960px · https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Sits_With_Ambassador_Lippert_And_His_Wife_Robyn_at_Vatos_Urban_Tacos.jpg",
+            "ja": "バトス梨泰院店で食事中のジョン・ケリー一行（2015年） · U.S. Department of State · Public domain · WebP 960px · https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Sits_With_Ambassador_Lippert_And_His_Wife_Robyn_at_Vatos_Urban_Tacos.jpg",
+            "zhHans": "约翰·克里一行在梨泰院 Vatos 用餐（2015年） · U.S. Department of State · Public domain · WebP 960px · https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Sits_With_Ambassador_Lippert_And_His_Wife_Robyn_at_Vatos_Urban_Tacos.jpg",
+            "zhHant": "約翰·凱瑞一行在梨泰院 Vatos 用餐（2015年） · U.S. Department of State · Public domain · WebP 960px · https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Sits_With_Ambassador_Lippert_And_His_Wife_Robyn_at_Vatos_Urban_Tacos.jpg"
+          }
+        }
+      ]
     },
     {
       "name": "원조순희네빈대떡",
