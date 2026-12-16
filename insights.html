@@ -14,7 +14,7 @@ input,button{border:1px solid #ced7d0;border-radius:9px;padding:10px;background:
 <div id="totalsV" class="grid"></div><div id="barsV" style="display:flex;height:145px;gap:3px;align-items:end;border-bottom:1px solid #ccc"></div><div id="axisV" class="spread"></div>
 <p>초록은 일별 방문자, 연한 초록을 포함한 전체 높이는 조회수입니다.</p>
 <details><summary>일별 수치와 유입 경로·기기별 비율 보기</summary><div class="grid" id="detailsV"></div></details></section>
-<header>가이드 행동 분석 · 미리보기</header><p>아래는 한국 시간 기준 테스트 기록입니다. 운영 지도 통계와 따로 집계합니다.</p>
+<section><header>GOOGLE ANALYTICS 4 · 운영 지도</header><div id="gaHistory"></div><p>Google 보고서의 28일 고정 합계입니다. 날짜 선택과 무관하며, 각 행동의 사용자 수는 서로 겹칠 수 있습니다. 분석에 동의한 이용자가 대상이며 직원 접속도 포함될 수 있습니다. Vercel과 합산하지 않습니다.</p></section><header>가이드 행동 분석 · 미리보기</header><p>아래는 한국 시간 기준 테스트 기록입니다. 운영 지도 통계와 따로 집계합니다.</p>
 <div class="grid" id="cards"></div>
 <section><h2>일별 방문 추이 · 브라우저 수</h2><p id="peak"></p><div id="chart"></div><div class="spread" id="axis"></div><details><summary>날짜별 수치</summary><div id="days"></div></details></section>
 <div class="grid"><article id="top"></article><article id="likes"></article></div>
@@ -95,8 +95,8 @@ async function load(){
   if(s!==seq)return
   if(!r.ok)throw Error(r.status===401?'관리자 키를 확인하세요.':r.status===400?'오늘까지 최대 90일을 선택하세요.':'통계 연결을 확인하세요.')
   const d=await r.json();if(s!==seq)return
-  render(d);archiveV(d.vercelArchive);$('main').hidden=$('#login').hidden=false;$('#login').hidden=true;$('#report').hidden=$('#csv').disabled=false
-  $('#status').textContent=(d.preview?'테스트 전용 · ':'')+(d.persistent?'비공개 저장':'서버 임시 메모리 · 인스턴스별로 다르며 재시작 시 초기화')+' · 첫 관측 '+(d.first||'없음')
+  render(d);archiveV(d.vercelArchive);table($('#gaHistory'),'GA4 · 2026.11.18 – 12.15 (고정)',['행동','횟수','사용자 수'],d.google28);$('main').hidden=$('#login').hidden=false;$('#login').hidden=true;$('#report').hidden=$('#csv').disabled=false
+  $('#status').textContent=(d.preview?'운영 기록 보관본 + 테스트 행동 분석 · ':'')+(d.persistent?'비공개 저장':'서버 임시 메모리 · 인스턴스별로 다르며 재시작 시 초기화')+' · 첫 관측 '+(d.first||'없음')
  }catch(e){$('#status').textContent=e.message}
 }
 $('#login').onsubmit=e=>{e.preventDefault();key=$('#login input').value;$('#login').reset();load()}
