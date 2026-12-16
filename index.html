@@ -18,6 +18,8 @@
   <style>
     .place-heading{display:flex;align-items:flex-start;gap:10px}
     .place-heading-copy{flex:1;min-width:0}
+    .hotel-pick-badge{display:inline-flex;align-items:center;margin-top:5px;padding:3px 8px;border:1px solid #D8C4AB;border-radius:999px;background:#FAF2E7;color:#6D412B;font-size:11px;line-height:1.35;font-weight:700}
+    .hotel-pick-badge[hidden]{display:none}
     .pilot-likes{flex:0 0 auto}
     .pilot-likes[hidden]{display:none}
     .pilot-like-button{display:grid;justify-items:center;align-content:center;gap:4px;min-width:51px;min-height:53px;padding:3px 6px;border:0;border-radius:8px;background:transparent;color:#854336;font:inherit;cursor:pointer}
@@ -418,6 +420,7 @@
       <div class="sheet-name" id="sheetName"></div>
       <div class="sheet-local" id="sheetLocal"></div>
       <div class="sheet-desc" id="sheetDesc"></div>
+      <span class="hotel-pick-badge" id="hotelPickBadge" hidden></span>
     </div>
       <div class="pilot-likes" id="pilotLikes" hidden>
         <button class="pilot-like-button" id="pilotLikeButton" type="button" aria-pressed="false" aria-label="Recommend">
@@ -1186,8 +1189,23 @@ function displayLike(place){
 likeButton.addEventListener("click",()=>void syncLike(likeState?!likeState.liked:undefined));
 window.addEventListener("focus",()=>{if(likeId&&!likeButton.disabled&&sheet.classList.contains("open"))void syncLike();});
 
+const hotelPickBadge = document.getElementById("hotelPickBadge");
+const hotelPickLabel = {
+  ko:"호헤시티 추천",
+  en:"Hohe City Pick",
+  ja:"ホヘシティのおすすめ",
+  zhHans:"Hohe City 推荐",
+  zhHant:"Hohe City 推薦"
+}[locale];
+function displayHotelPick(place){
+  const isHotelPick = likePlaceId(place) === "p-37575084-127026637";
+  hotelPickBadge.textContent = isHotelPick ? hotelPickLabel : "";
+  hotelPickBadge.hidden = !isHotelPick;
+}
+
 function openPlace(place){
   displayLike(place);
+  displayHotelPick(place);
   analyticsSelectedPlace = place;
   window.HOHEAnalytics?.placeOpen(place);
   sheet.classList.toggle("hotel-place",place.category==="hotel");
