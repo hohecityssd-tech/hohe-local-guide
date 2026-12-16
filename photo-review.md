@@ -4,7 +4,7 @@
 
 ### 경동시장
 
-[![경동시장 입구와 장을 보는 사람들](photos/gyeongdong-market.webp)](https://commons.wikimedia.org/wiki/File:Korea-Seoul-Gyeongdong_Market-01.jpg)
+[![따뜻한 조명 아래 색색의 약재가 늘어선 경동시장 (2008)](photos/gyeongdong-market.webp)](https://commons.wikimedia.org/wiki/File:Korea-Seoul-Gyeongdong_Market-03.jpg)
 
 Gaël Chardon · CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/
 
@@ -16,9 +16,9 @@ Abasaa · Public domain
 
 ### 신세계백화점 본점 더 리저브
 
-[![신세계백화점 본관 리뉴얼 전 외관 (2014)](photos/shinsegae-main.webp)](https://commons.wikimedia.org/wiki/File:Shinsegae_Department_Store_in_Seoul.jpg)
+[![금빛 조명이 켜진 신세계백화점 본관의 리뉴얼 전 야경 (2013)](photos/shinsegae-main.webp)](https://commons.wikimedia.org/wiki/File:Shinsegae_Department_Store_Main_Store_at_night_01.JPG)
 
-Minseong Kim · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+Abasaa · Public domain
 
 ### 바토스 이태원점 · 보류
 
@@ -26,7 +26,7 @@ Minseong Kim · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
 
 ### 동묘벼룩시장
 
-[![동묘벼룩시장](photos/dongmyo-flea-market-11.webp)](https://commons.wikimedia.org/wiki/File:Dongmyo_Flea_Market_11.jpg)
+[![동묘벼룩시장 헌책방의 책장 사이 좁은 통로](photos/dongmyo-flea-market-01.webp)](https://commons.wikimedia.org/wiki/File:Dongmyo_Flea_Market_01.jpg)
 
 Seefooddiet · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
 
