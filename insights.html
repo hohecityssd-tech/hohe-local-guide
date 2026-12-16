@@ -7,29 +7,29 @@ input,button{border:1px solid #ced7d0;border-radius:9px;padding:10px;background:
 <header>HOHE CITY &nbsp; / &nbsp; LOCAL GUIDE</header><h1>고객 이용 통계</h1>
 <div id="login" hidden></div><p id="status" role="status"></p>
 <main hidden>
-<form id="dates"><button type="button" id="allV">과거 기록 전체</button><button type="button" data-days="1">오늘</button><button type="button" data-days="7">최근 7일</button><button type="button" data-days="30">최근 30일</button><input type="date" required id="from" aria-label="시작일"><input type="date" required id="to" aria-label="종료일"><button class="primary">조회</button><button type="button" id="csv">CSV 저장</button></form>
+<form id="dates"><button type="button" id="allV">보관 기록 90일 이내</button><button type="button" data-days="1">오늘</button><button type="button" data-days="7">최근 7일</button><button type="button" data-days="30">최근 30일</button><input type="date" required id="from" aria-label="시작일"><input type="date" required id="to" aria-label="종료일"><button class="primary">조회</button><button type="button" id="csv">CSV 저장</button></form>
 <div id="report" hidden>
 <section><header>VERCEL WEB ANALYTICS · 운영 지도</header><h2 id="periodV"></h2>
-<p>2026.11.16~12.16 UTC 기준 · 12월 16일은 한국 시간 20시 18분경까지의 부분 집계입니다. 보관된 기간과 선택 날짜가 겹치는 구간만 표시합니다. 직원 방문이 포함될 수 있습니다.</p>
+<p><span id="stamp"></span> · UTC 일자 기준이며 직원 방문이 포함될 수 있습니다.</p>
 <div id="totalsV" class="grid"></div><div id="barsV" style="display:flex;height:145px;gap:3px;align-items:end;border-bottom:1px solid #ccc"></div><div id="axisV" class="spread"></div>
 <p>초록은 일별 방문자, 연한 초록을 포함한 전체 높이는 조회수입니다.</p>
 <details><summary>일별 수치와 유입 경로·기기별 비율 보기</summary><div class="grid" id="detailsV"></div></details></section>
-<section><header>GOOGLE ANALYTICS 4 · 운영 지도</header><div id="gaHistory"></div><p>Google 보고서의 28일 고정 합계입니다. 날짜 선택과 무관하며, 각 행동의 사용자 수는 서로 겹칠 수 있습니다. 분석에 동의한 이용자가 대상이며 직원 접속도 포함될 수 있습니다. Vercel과 합산하지 않습니다.</p></section><header>가이드 행동 분석 · 미리보기</header><p>아래는 한국 시간 기준 테스트 기록입니다. 운영 지도 통계와 따로 집계합니다.</p>
+<section><header>GOOGLE ANALYTICS 4 · 운영 지도</header><div id="gaHistory"></div><p>Google 보고서의 최근 동기화된 28일 합계입니다. 날짜 선택과 무관하며, 각 행동의 사용자 수는 서로 겹칠 수 있습니다. 분석에 동의한 이용자가 대상이며 직원 접속도 포함될 수 있습니다. Vercel과 합산하지 않습니다.</p></section><header>가이드 행동 분석 · 운영 지도</header><p>한국 시간 기준 · 동의한 방문만 집계하며 Vercel 및 Google 수치와 합산하지 않습니다.</p>
 <div class="grid" id="cards"></div>
 <section><h2>일별 방문 추이 · 브라우저 수</h2><p id="peak"></p><div id="chart"></div><div class="spread" id="axis"></div><details><summary>날짜별 수치</summary><div id="days"></div></details></section>
 <div class="grid"><article id="top"></article><article id="likes"></article></div>
 <section id="places"></section><div class="grid" id="groups"></div>
 <section><h2>투숙객 대비 호텔 QR 이용률 추정</h2><div class="row">기간 내 실투숙객 수 <input id="guest" type="number" min="1" step="1" placeholder="명"><strong id="ratio">—</strong></div><p>호텔 QR로 유입된 동의 브라우저 수 ÷ 직접 입력한 중복 없는 투숙객 수. 입력값은 서버로 전송하지 않습니다. 기기 공유·복수 기기·동의 여부에 따라 실제 이용률과 다릅니다.</p></section>
 <p>서울 시간 기준 · 수집 전 날짜는 — 표시. 동일 길이의 직전 기간 전체가 없으면 비교를 생략합니다. 오늘은 진행 중입니다. 국가·언어·기기·유입은 페이지 열기 기준, 카테고리는 상세 조회 기준입니다. 길찾기는 외부 지도 클릭, 공유는 공유창 완료 또는 링크 복사입니다.</p>
-<p>동의한 브라우저만 포함합니다. 재방문은 30일 임의 ID에서 이전 세션이 관측된 비율이며 세션은 30분 공백으로 구분합니다. 평균은 화면 표시 시간 기준으로 마지막 전송이 누락될 수 있습니다. 좋아요는 기간과 무관한 현재 합계입니다.</p>
+<p>동의한 브라우저만 포함합니다. 재방문은 30일 임의 ID에서 이전 세션이 관측된 비율이며 세션은 30분 공백으로 구분합니다. 평균은 화면 표시 시간 기준으로 마지막 전송이 누락될 수 있습니다. 추천는 기간과 무관한 현재 합계입니다.</p>
 </div></main>
 <script>
 const $=x=>document.querySelector(x),el=(tag,parent,value)=>{const n=document.createElement(tag);parent.append(n);if(value!=null)n.textContent=value;return n}
 let key='',rows=[],qr=0,seq=0
 const day=i=>new Date(Date.now()+32400000-i*86400000).toISOString().slice(0,10)
 function set(n){$('#to').value=day(0);$('#from').value=day(n-1)}
-set(31)
-$('#allV').onclick=()=>{$('#from').value='2026-11-16';$('#to').value='2026-12-16';load()}
+set(30)
+$('#allV').onclick=()=>{$('#from').value=archiveStart;$('#to').value=archiveEnd;load()}
 function table(node,title,headers,data){
  node.replaceChildren();if(title)el('h2',node,title)
  rows.push([title],headers,...data,[])
@@ -38,7 +38,9 @@ function table(node,title,headers,data){
  for(const row of [headers,...data]){let tr=el('tr',t);for(const v of row)el(row===headers?'th':'td',tr,v)}
 }
 const labels={ko:'한국어',en:'영어',ja:'일본어',zhHans:'중국어 간체',zhHant:'중국어 번체',food:'식당',hotel:'호텔',bar:'주점',cafe:'카페',shop:'쇼핑',transport:'교통',bakery:'베이커리',spot:'명소',experience:'체험',direct:'직접·미상',referral:'외부 링크',share:'공유 링크',qr:'호텔 QR',room:'객실 QR',lobby:'로비 QR',email:'이메일'}
+let archiveStart=day(29),archiveEnd=day(0)
 function archiveV(data){
+ archiveEnd=data.at(-1)[0];archiveStart=data.slice(-90)[0][0]
  const list=data.filter(x=>x[0]>=$('#from').value&&x[0]<=$('#to').value)
  for(const id of ['totalsV','barsV','axisV','detailsV'])$('#'+id).replaceChildren()
  $('#periodV').textContent=list.length?list[0][0]+' – '+list.at(-1)[0]:'선택 기간에 보관된 기록 없음'
@@ -76,9 +78,9 @@ function render(d){
  $('#axis').replaceChildren();for(const x of new Set([series[0][0],series.at(-1)[0]]))el('small',$('#axis'),x)
  table($('#days'),'일별 방문',['날짜','브라우저'],series)
  table($('#top'),'인기 장소 TOP 10',['장소','조회','길찾기'],c.table.filter(r=>r[1]).slice(0,10).map(([p,v,n,g])=>[p,v,n+g]))
- table($('#likes'),'좋아요 순위 · 현재',['장소','좋아요'],d.likes?.filter(r=>r[1])||[])
- if(d.likes&&!d.likes.some(r=>r[1]))$('#likes p').textContent=d.likes.length+'곳 연결 · 현재 좋아요 없음'
- if(!d.likes)$('#likes p').textContent='좋아요 원본 미연결 · 미집계'
+ table($('#likes'),'추천 순위 · 현재',['장소','추천'],d.likes?.filter(r=>r[1])||[])
+ if(d.likes&&!d.likes.some(r=>r[1]))$('#likes p').textContent=d.likes.length+'곳 연결 · 현재 추천 없음'
+ if(!d.likes)$('#likes p').textContent='추천 원본 미연결 · 미집계'
  table($('#places'),'장소별 행동',['장소','조회','길찾기','네이버','구글','사진','예약 링크'],c.table.map(([p,v,n,g,f,b])=>[p,v,n+g,n,g,f,b]))
  $('#groups').replaceChildren()
  for(const [k,list] of Object.entries(c.groups)){
@@ -95,8 +97,8 @@ async function load(){
   if(s!==seq)return
   if(!r.ok)throw Error(r.status===401?'Vercel 프로젝트 접근 권한을 확인하세요.':r.status===400?'오늘까지 최대 90일을 선택하세요.':'통계 연결을 확인하세요.')
   const d=await r.json();if(s!==seq)return
-  render(d);archiveV(d.vercelArchive);table($('#gaHistory'),'GA4 · 2026.11.18 – 12.15 (고정)',['행동','횟수','사용자 수'],d.google28);$('main').hidden=$('#login').hidden=false;$('#login').hidden=true;$('#report').hidden=$('#csv').disabled=false
-  $('#status').textContent=(d.preview?'운영 기록 보관본 + 테스트 행동 분석 · ':'')+(d.persistent?'비공개 저장':'서버 임시 메모리 · 인스턴스별로 다르며 재시작 시 초기화')+' · 첫 관측 '+(d.first||'없음')
+  $('#stamp').textContent="최근 반영 "+d.asOf;render(d);archiveV(d.vercelArchive);table($('#gaHistory'),'GA4 · '+d.gaPeriod+' (28일)',['행동','횟수','사용자 수'],d.google28);$('main').hidden=$('#login').hidden=false;$('#login').hidden=true;$('#report').hidden=$('#csv').disabled=false
+  $('#status').textContent='운영 지도 연결 · 조회 '+new Date().toLocaleTimeString('ko-KR')+' · 행동 분석 첫 관측 '+(d.first||'아직 없음')
  }catch(e){$('#status').textContent=e.message}
 }
 
@@ -108,5 +110,6 @@ $('#csv').onclick=()=>{
  const data=rows.map(row=>row.map(x=>'"'+String(x).replace(/^[=+@-]/,"'$&").replaceAll('"','""')+'"').join(',')).join('\r\n')
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',data],{type:'text/csv;charset=utf-8'}));a.download='hohe-'+rows[0][1]+'-'+rows[0][2]+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
 }
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!$('#guest').value&&!$('#dates').contains(document.activeElement))load()})
 load()
 </script></html>
