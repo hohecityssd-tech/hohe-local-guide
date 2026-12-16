@@ -1,3 +1,102 @@
+const argsGuide=new URLSearchParams(location.search)
+const liveGuide=location.hostname==='hohe-local-guide.vercel.app'
+const internalGuide=(()=>{
+ try{
+  if(argsGuide.get('staff')==='1')localStorage.setItem('guide-staff','1')
+  if(argsGuide.get('staff')==='0')localStorage.removeItem('guide-staff')
+  return !!localStorage.getItem('guide-staff')||argsGuide.has('test')||argsGuide.has('photoDemo')
+ }catch{return argsGuide.has('staff')||argsGuide.has('test')}
+})()
+const insights=(()=>{
+ const random=()=>Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,'0')).join('')
+ let u,s,last=0,start=0,lang,queue=[],timer
+ function source(){
+  let tag=argsGuide.get('src')||argsGuide.get('utm_source')
+  if(tag==='hotel_qr')return 'qr'
+  if(['room','lobby','qr','email','share','google','naver','instagram'].includes(tag))return tag
+  if(!document.referrer)return 'direct'
+  try{let host=new URL(document.referrer).hostname
+   return ['google','naver','instagram'].find(x=>host.split('.').includes(x))||(host===location.hostname?'direct':'referral')
+  }catch{return 'direct'}
+ }
+ function flush(){
+  clearTimeout(timer)
+  if(!queue.length||!u)return
+  const body=JSON.stringify(queue.splice(0,20))
+  try{if(navigator.sendBeacon?.('/api/insights',new Blob([body],{type:'application/json'})))return}catch{}
+  fetch('/api/insights',{method:'POST',body,headers:{'Content-Type':'application/json'},keepalive:true}).catch(()=>{})
+ }
+ function send(k,p='',ms=0,q=''){
+  if(!u)return
+  const now=Date.now()
+  if(now-last>=1800000){s=random();last=now;if(k!=='visit')send('visit')}
+  last=now
+  try{localStorage.setItem('guide-session',JSON.stringify([s,last]))}catch{}
+  queue.push({k,p,ms,q,id:random(),s,u,src:source(),lang})
+  if(queue.length>=15||k==='naver'||k==='google')flush()
+  else if(queue.length===1)timer=setTimeout(flush,1500)
+ }
+ function enable(language){
+  try{if(localStorage.getItem("hohe-guide-analytics-consent-v1")==="denied"&&!localStorage.getItem("hohe-guide-analytics-consent-v2"))return}catch{}
+  if(internalGuide||u)return
+  lang=language
+  const now=Date.now()
+  u=random()
+  try{
+   const [user,until]=JSON.parse(localStorage.getItem('guide-user')||'[]')
+   if(until>now)u=user
+   else localStorage.setItem('guide-user',JSON.stringify([u,now+30*86400000]))
+   const [sid,t]=JSON.parse(localStorage.getItem('guide-session')||'[]')
+   if(until>now&&now-t<1800000){s=sid;last=t}
+  }catch{}
+  send('visit');start=document.hidden?0:now
+ }
+ function disable(){
+  u=s=null;last=start=0;queue=[];clearTimeout(timer)
+  try{localStorage.removeItem('guide-user');localStorage.removeItem('guide-session')}catch{}
+ }
+ function tick(){
+  if(!u)return
+  const now=Date.now()
+  if(start&&now-start>0&&now-start<=65000)send('time','',now-start)
+  start=document.hidden?0:now
+  flush()
+ }
+ document.addEventListener('visibilitychange',tick)
+ window.addEventListener('pagehide',()=>{tick();start=0})
+ window.addEventListener('pageshow',()=>{if(u&&!start&&!document.hidden)start=Date.now()})
+ window.addEventListener('storage',e=>{if(e.key==='guide-staff'||e.newValue==='denied')disable()})
+ setInterval(tick,60000)
+ return {send,enable,disable}
+})()
+function guideTools(){
+ if(argsGuide.get('tools')!=='1')return
+ const box=document.createElement('form')
+ box.style.cssText='display:flex;gap:6px;margin:14px 0;flex-wrap:wrap'
+ box.innerHTML='<input type="search" required maxlength="60" aria-label="Search" placeholder="장소 검색 · Search" style="min-width:0;width:52%;font-size:16px"><button>검색</button><button type="button">공유</button><output style="width:100%"></output>'
+ const [input,,share]=box.elements,out=box.querySelector('output')
+ box.onsubmit=e=>{
+  e.preventDefault()
+  const q=input.value.trim().toLowerCase()
+  if(!q||!places.length)return
+  const names=p=>[p.name,p.enName,p.jaName,p.zhHansName,p.zhHantName]
+  const hits=places.filter(p=>[...names(p),p.category,p.desc].some(t=>t&&String(t).toLowerCase().includes(q)))
+  const safe=places.find(p=>names(p).some(t=>t&&t.toLowerCase()===q))?.name
+  insights.send('search','',0,safe||(['hotel','food','cafe','bar','shop','spot','transport','experience','bakery','커피','카페','맛집','고기','공항','coffee','bbq','bus','airport'].includes(q)?q:'기타'))
+  out.textContent=hits.length?'':'검색 결과 없음'
+  hits.slice(0,10).forEach(p=>{
+   const b=document.createElement('button');b.type='button';b.textContent=primaryName(p)
+   b.onclick=()=>{dismissIntro();openPlace(p)};out.append(b)
+  })
+ }
+ share.onclick=async()=>{
+  const url=location.origin+'/?src=share&tools=1'
+  try{if(navigator.share)await navigator.share({url});else await navigator.clipboard.writeText(url)
+   insights.send('share');out.textContent='공유 또는 복사 완료'
+  }catch{}
+ }
+ document.querySelector('#introExplore')?.before(box)
+}
 /* HOHE CITY LOCAL GUIDE — GA4 event tracking.
  * Google Analytics only loads after a visitor explicitly allows usage analytics.
  * The map works normally when tracking is disabled or declined.
@@ -7,7 +106,7 @@
 
   // HOHE CITY LOCAL GUIDE GA4 web stream Measurement ID.
   const GA4_MEASUREMENT_ID = "G-TML12HSGK4";
-  const CONSENT_KEY = "hohe-guide-analytics-consent-v1";
+  const CONSENT_KEY = !liveGuide ? "guide-preview-consent-v2" : "hohe-guide-analytics-consent-v2";
   const TRACKING_READY = /^G-[A-Z0-9]+$/.test(GA4_MEASUREMENT_ID);
   const COPY = {
     en: {
@@ -65,7 +164,8 @@
   }
 
   function startAnalytics() {
-    if (!TRACKING_READY || active) return;
+    insights.enable(guideLanguage)
+    if (!liveGuide||internalGuide||!TRACKING_READY || active) return;
     window["ga-disable-" + GA4_MEASUREMENT_ID] = false;
     active = true;
     if (tagLoaded) {
@@ -102,6 +202,8 @@
   }
 
   function track(eventName, params) {
+    const event={guide_place_view:'view',guide_photo_open:'photo',guide_booking_outbound:'booking',guide_map_outbound:params?.map_provider}[eventName]
+    if(event)insights.send(event,params?.place_name)
     if (!active || typeof window.gtag !== "function") return;
     window.gtag("event", eventName, Object.assign({
       guide_language: guideLanguage,
@@ -130,6 +232,7 @@
   }
 
   function setConsent(allow) {
+    if(!allow)insights.disable();
     saveChoice(allow ? "granted" : "denied");
     closeBanner();
     if (allow) {
@@ -154,7 +257,7 @@
     const title = document.createElement("strong");
     title.textContent = copy.title;
     const text = document.createElement("p");
-    text.textContent = copy.text;
+    text.textContent = (liveGuide?copy.text+" ":"")+({ko:'지도 이용 분석에 동의하시나요? 30일 임의 브라우저 ID로 재방문, 조회, 클릭, 분류된 검색어, 공유, 이용 시간, 국가·기기·언어·유입을 측정합니다. 설정에서 철회할 수 있습니다.',ja:'地図の利用分析（30日間のランダムID、再訪、閲覧、検索分類、共有、時間、国・端末・言語・流入元）を許可しますか？設定で撤回できます。',zhHans:'允许分析地图使用情况吗？使用30天随机标识统计回访、浏览、点击、搜索分类、分享、时长、国家、设备、语言和来源。可在设置中撤回。',zhHant:'允許分析地圖使用情況嗎？使用30天隨機識別碼統計回訪、瀏覽、點擊、搜尋分類、分享、時長、國家、裝置、語言和來源。可在設定中撤回。'}[guideLanguage]||'Allow guide analytics? A random 30-day browser ID measures returns, views, clicks, search categories, shares, time, country, device, language and source. Withdraw in settings.');
     const link = document.createElement("a");
     link.href = "https://policies.google.com/privacy";
     link.target = "_blank";
@@ -194,7 +297,7 @@
     if (initialized) return;
     initialized = true;
     guideLanguage = COPY[language] ? language : "en";
-    createLanguageSelector();
+    createLanguageSelector();guideTools();
     if (!TRACKING_READY) return;
     const style = document.createElement("style");
     style.textContent = [
@@ -216,6 +319,7 @@
     document.head.appendChild(style);
 
     createSettingsLink();
+    try{if(liveGuide&&!getChoice()&&localStorage.getItem("hohe-guide-analytics-consent-v1")==="denied")saveChoice("denied")}catch{}
     if (getChoice() === "granted") startAnalytics();
     else if (getChoice() !== "denied") showConsent();
   }
