@@ -10,7 +10,14 @@
   <script>
     window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
   </script>
-  <script defer src="/_vercel/insights/script.js"></script>
+  <script>
+    try {
+      const flags=new URLSearchParams(location.search);
+      if(location.hostname==='hohe-local-guide.vercel.app'&&!flags.has('staff')&&!flags.has('test')&&!flags.has('photoDemo')&&!localStorage.getItem('guide-staff')){
+        const v=document.createElement('script');v.src='/_vercel/insights/script.js';document.head.appendChild(v);
+      }
+    } catch {}
+  </script>
 
   <link href="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.css" rel="stylesheet">
   <script src="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.js"></script>
@@ -527,7 +534,7 @@
   </div>
 </div>
 
-<script src="./analytics.js"></script>
+<script src="./analytics.js?v=1216"></script>
 <script>
 let places = [];
 
