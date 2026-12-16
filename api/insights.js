@@ -85,8 +85,12 @@ export default async function handler(req,res){
    return res.status(204).end()
   }
   if(req.method!=='GET')return res.status(405).end()
-  const expected=preview?'6fc553117929b2b1633410b5159e1f5838d245f44ec45bed1e09918e2c0719eb':process.env.HOHE_ADMIN_SHA256
-  if(!expected||!/^[a-f0-9]{64}$/.test(expected)||!timingSafeEqual(hash((h.authorization||'').replace(/^Bearer /,'')),Buffer.from(expected,'hex')))return res.status(401).end()
+  // Only Vercel-protected preview hosts on this branch may use platform sign-in.
+  const platformAuth=preview && process.env.VERCEL_GIT_COMMIT_REF==='preview/guide-insights-v2-1212' &&
+    [process.env.VERCEL_URL,process.env.VERCEL_BRANCH_URL].includes(h.host) &&
+    h.host.endsWith('-hohecityssd-7751.vercel.app')
+  const expected=process.env.HOHE_ADMIN_SHA256
+  if(!platformAuth&&(!expected||!/^[a-f0-9]{64}$/.test(expected)||!timingSafeEqual(hash((h.authorization||'').replace(/^Bearer /,'')),Buffer.from(expected,'hex'))))return res.status(401).end()
   const {from,to}=req.query
   const a=Date.parse(from+'T00:00:00+09:00'),b=Date.parse(to+'T00:00:00+09:00')+day
   if(!(b>a&&b-a<=90*day)||date(a)!==from||date(b-day)!==to||to>date(Date.now()))return res.status(400).end()
