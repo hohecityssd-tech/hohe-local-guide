@@ -7,8 +7,14 @@ input,button{border:1px solid #ced7d0;border-radius:9px;padding:10px;background:
 <header>HOHE CITY &nbsp; / &nbsp; LOCAL GUIDE</header><h1>고객 이용 통계</h1>
 <form id="login"><input type="password" required placeholder="관리자 접근 키" aria-label="관리자 접근 키" autocomplete="off"><button class="primary">로그인</button></form><p id="status" role="status"></p>
 <main hidden>
-<form id="dates"><button type="button" data-days="1">오늘</button><button type="button" data-days="7">최근 7일</button><button type="button" data-days="30">최근 30일</button><input type="date" required id="from" aria-label="시작일"><input type="date" required id="to" aria-label="종료일"><button class="primary">조회</button><button type="button" id="csv">CSV 저장</button><button type="button" id="exit">로그아웃</button></form>
+<form id="dates"><button type="button" id="allV">과거 기록 전체</button><button type="button" data-days="1">오늘</button><button type="button" data-days="7">최근 7일</button><button type="button" data-days="30">최근 30일</button><input type="date" required id="from" aria-label="시작일"><input type="date" required id="to" aria-label="종료일"><button class="primary">조회</button><button type="button" id="csv">CSV 저장</button><button type="button" id="exit">로그아웃</button></form>
 <div id="report" hidden>
+<section><header>VERCEL WEB ANALYTICS · 운영 지도</header><h2 id="periodV"></h2>
+<p>2026.11.16~12.16 UTC 기준 · 12월 16일은 한국 시간 20시 18분경까지의 부분 집계입니다. 보관된 기간과 선택 날짜가 겹치는 구간만 표시합니다. 직원 방문이 포함될 수 있습니다.</p>
+<div id="totalsV" class="grid"></div><div id="barsV" style="display:flex;height:145px;gap:3px;align-items:end;border-bottom:1px solid #ccc"></div><div id="axisV" class="spread"></div>
+<p>초록은 일별 방문자, 연한 초록을 포함한 전체 높이는 조회수입니다.</p>
+<details><summary>일별 수치와 유입 경로·기기별 비율 보기</summary><div class="grid" id="detailsV"></div></details></section>
+<header>가이드 행동 분석 · 미리보기</header><p>아래는 한국 시간 기준 테스트 기록입니다. 운영 지도 통계와 따로 집계합니다.</p>
 <div class="grid" id="cards"></div>
 <section><h2>일별 방문 추이 · 브라우저 수</h2><p id="peak"></p><div id="chart"></div><div class="spread" id="axis"></div><details><summary>날짜별 수치</summary><div id="days"></div></details></section>
 <div class="grid"><article id="top"></article><article id="likes"></article></div>
@@ -22,7 +28,8 @@ const $=x=>document.querySelector(x),el=(tag,parent,value)=>{const n=document.cr
 let key='',rows=[],qr=0,seq=0
 const day=i=>new Date(Date.now()+32400000-i*86400000).toISOString().slice(0,10)
 function set(n){$('#to').value=day(0);$('#from').value=day(n-1)}
-set(30)
+set(31)
+$('#allV').onclick=()=>{$('#from').value='2026-11-16';$('#to').value='2026-12-16';load()}
 function table(node,title,headers,data){
  node.replaceChildren();if(title)el('h2',node,title)
  rows.push([title],headers,...data,[])
@@ -31,6 +38,29 @@ function table(node,title,headers,data){
  for(const row of [headers,...data]){let tr=el('tr',t);for(const v of row)el(row===headers?'th':'td',tr,v)}
 }
 const labels={ko:'한국어',en:'영어',ja:'일본어',zhHans:'중국어 간체',zhHant:'중국어 번체',food:'식당',hotel:'호텔',bar:'주점',cafe:'카페',shop:'쇼핑',transport:'교통',bakery:'베이커리',spot:'명소',experience:'체험',direct:'직접·미상',referral:'외부 링크',share:'공유 링크',qr:'호텔 QR',room:'객실 QR',lobby:'로비 QR',email:'이메일'}
+function archiveV(data){
+ const list=data.filter(x=>x[0]>=$('#from').value&&x[0]<=$('#to').value)
+ for(const id of ['totalsV','barsV','axisV','detailsV'])$('#'+id).replaceChildren()
+ $('#periodV').textContent=list.length?list[0][0]+' – '+list.at(-1)[0]:'선택 기간에 보관된 기록 없음'
+ $('#barsV').style.display=list.length?'flex':'none'
+ if(!list.length)return
+ const sum=i=>list.reduce((n,r)=>n+r[i],0)
+ const peak=Math.max(1,...list.map(r=>r[2]))
+ rows.push([],['Vercel 운영 지도 · UTC','방문자 일별 합계','조회수'],['선택 구간',sum(1),sum(2)])
+ for(const [label,num] of [['방문자 · 일별 합계',sum(1)],['페이지 조회수',sum(2)]]){
+ const block=el('article',$('#totalsV'));el('div',block,label);el('strong',block,num)}
+ for(const [date,v,p] of list){
+ const bar=el('i',$('#barsV'));bar.style.height=100*p/peak+'%';bar.title=date+' 방문 '+v+' · 조회 '+p
+ bar.style.background='linear-gradient(to top,#267963 '+(100*v/(p||1))+'%,#b2d9ca 0)'}
+ for(const x of [list[0],list.at(-1)])el('small',$('#axisV'),x[0])
+ const box=()=>el('article',$('#detailsV'))
+ table(box(),'운영 지도 · UTC',['날짜','방문자','조회'],list.map(r=>r.slice(0,3)))
+ ;['접속 국가','기기','운영체제','브라우저','유입 경로'].forEach((title,i)=>{
+ const map=new Map()
+ for(const r of list)for(const [k,n] of r[i+3])map.set(k,(map.get(k)||0)+n)
+ table(box(),title,['분류','조회','비율'],[...map].sort((a,b)=>b[1]-a[1]).map(([k,n])=>[k==='mobile'?'모바일':k==='desktop'?'PC':k,n,(100*n/sum(2)).toFixed(1)+'%']))
+ })
+}
 function render(d){
  const c=d.current,available=d.first&&d.first<=$('#to').value
  rows=[['서울 시간',$('#from').value,$('#to').value],['지표','값','직전 대비']]
@@ -65,7 +95,7 @@ async function load(){
   if(s!==seq)return
   if(!r.ok)throw Error(r.status===401?'관리자 키를 확인하세요.':r.status===400?'오늘까지 최대 90일을 선택하세요.':'통계 연결을 확인하세요.')
   const d=await r.json();if(s!==seq)return
-  render(d);$('main').hidden=$('#login').hidden=false;$('#login').hidden=true;$('#report').hidden=$('#csv').disabled=false
+  render(d);archiveV(d.vercelArchive);$('main').hidden=$('#login').hidden=false;$('#login').hidden=true;$('#report').hidden=$('#csv').disabled=false
   $('#status').textContent=(d.preview?'테스트 전용 · ':'')+(d.persistent?'비공개 저장':'서버 임시 메모리 · 인스턴스별로 다르며 재시작 시 초기화')+' · 첫 관측 '+(d.first||'없음')
  }catch(e){$('#status').textContent=e.message}
 }
