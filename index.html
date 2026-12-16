@@ -18,7 +18,12 @@
   <style>
     .place-heading{display:flex;align-items:flex-start;gap:10px}
     .place-heading-copy{flex:1;min-width:0}
-    .hotel-pick-badge{display:inline-flex;align-items:center;margin-top:5px;padding:3px 8px;border:1px solid #D8C4AB;border-radius:999px;background:#FAF2E7;color:#6D412B;font-size:11px;line-height:1.35;font-weight:700}
+    .place-title{display:flex;align-items:center;flex-wrap:wrap;gap:4px 9px}
+    .hotel-pick-badge{display:inline-flex;align-items:center;gap:4px;color:#853c30;
+      font-size:12px;font-weight:750;line-height:1.35;white-space:nowrap;vertical-align:middle}
+    .hotel-pick-badge::before{content:"";width:19px;height:23px;flex:none;
+      background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 29'%3E%3Cpath fill='%2395483B' d='M5 15 2 28l5-3 3 4 2-11 2 11 3-4 5 3-3-13Z'/%3E%3Ccircle cx='12' cy='10.5' r='10' fill='%2395483B' stroke='%23fffdf9'/%3E%3Cpath fill='white' d='m12 3.7 1.97 4.1 4.53.64-3.28 3.17.79 4.51L12 14l-4.01 2.12.79-4.51L5.5 8.44l4.53-.64Z'/%3E%3C/svg%3E")}
+    #picksList .hotel-pick-badge{margin-top:5px}
     .hotel-pick-badge[hidden]{display:none}
     .pilot-likes{flex:0 0 auto}
     .pilot-likes[hidden]{display:none}
@@ -437,10 +442,12 @@
   </div>
   <div class="place-heading">
     <div class="place-heading-copy">
-      <div class="sheet-name" id="sheetName"></div>
+      <div class="place-title">
+        <div class="sheet-name" id="sheetName"></div>
+        <span class="hotel-pick-badge" id="hotelPickBadge" hidden></span>
+      </div>
       <div class="sheet-local" id="sheetLocal"></div>
       <div class="sheet-desc" id="sheetDesc"></div>
-      <span class="hotel-pick-badge" id="hotelPickBadge" hidden></span>
     </div>
       <div class="pilot-likes" id="pilotLikes" hidden>
         <button class="pilot-like-button" id="pilotLikeButton" type="button" aria-pressed="false" aria-label="Recommend">
@@ -1393,7 +1400,7 @@ function renderPicks(counts){
     if(count){
       const votes = document.createElement("span");
       votes.className = "guest-count";
-      votes.textContent = "♥ "+picksCopy[1]+" "+count;
+      votes.textContent = picksCopy[1]+" "+count;
       row.append(votes);
     }
     if(hasHotelPick(place)){
