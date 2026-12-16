@@ -14,14 +14,14 @@ input,button{border:1px solid #ced7d0;border-radius:9px;padding:10px;background:
 <div id="totalsV" class="grid"></div><div id="barsV" style="display:flex;height:145px;gap:3px;align-items:end;border-bottom:1px solid #ccc"></div><div id="axisV" class="spread"></div>
 <p>초록은 일별 방문자, 연한 초록을 포함한 전체 높이는 조회수입니다.</p>
 <details><summary>일별 수치와 유입 경로·기기별 비율 보기</summary><div class="grid" id="detailsV"></div></details></section>
-<section><header>GOOGLE ANALYTICS 4 · 운영 지도</header><div id="gaHistory"></div><p>Google 보고서의 최근 동기화된 28일 합계입니다. 날짜 선택과 무관하며, 각 행동의 사용자 수는 서로 겹칠 수 있습니다. 분석에 동의한 이용자가 대상이며 직원 접속도 포함될 수 있습니다. Vercel과 합산하지 않습니다.</p></section><header>가이드 행동 분석 · 운영 지도</header><p>한국 시간 기준 · 동의한 방문만 집계하며 Vercel 및 Google 수치와 합산하지 않습니다.</p>
+<section><header>GOOGLE ANALYTICS 4 · 운영 지도</header><div id="gaHistory"></div><p>Google 수집 종료 전의 28일 보관 기록입니다. 날짜 선택과 무관하며, 각 행동의 사용자 수는 서로 겹칠 수 있습니다. 분석에 동의한 이용자가 대상이며 직원 접속도 포함될 수 있습니다. Vercel과 합산하지 않습니다.</p></section><header>가이드 행동 분석 · 운영 지도</header><p>한국 시간 기준 · 일별 합계만 저장하며 Vercel 및 Google 수치와 합산하지 않습니다.</p>
 <div class="grid" id="cards"></div>
-<section><h2>일별 방문 추이 · 브라우저 수</h2><p id="peak"></p><div id="chart"></div><div class="spread" id="axis"></div><details><summary>날짜별 수치</summary><div id="days"></div></details></section>
+<section><h2>일별 페이지 열기</h2><p id="peak"></p><div id="chart"></div><div class="spread" id="axis"></div><details><summary>날짜별 수치</summary><div id="days"></div></details></section>
 <div class="grid"><article id="top"></article><article id="likes"></article></div>
 <section id="places"></section><div class="grid" id="groups"></div>
-<section><h2>투숙객 대비 호텔 QR 이용률 추정</h2><div class="row">기간 내 실투숙객 수 <input id="guest" type="number" min="1" step="1" placeholder="명"><strong id="ratio">—</strong></div><p>호텔 QR로 유입된 동의 브라우저 수 ÷ 직접 입력한 중복 없는 투숙객 수. 입력값은 서버로 전송하지 않습니다. 기기 공유·복수 기기·동의 여부에 따라 실제 이용률과 다릅니다.</p></section>
+<section><h2>투숙객 100명당 호텔 QR 열기</h2><div class="row">기간 내 실투숙객 수 <input id="guest" type="number" min="1" step="1" placeholder="명"><strong id="ratio">—</strong></div><p>QR 링크를 연 횟수 ÷ 실투숙객 수 × 100입니다. 반복 방문이 포함되며 투숙객 수는 서버에 전송하지 않습니다.</p></section>
 <p>서울 시간 기준 · 수집 전 날짜는 — 표시. 동일 길이의 직전 기간 전체가 없으면 비교를 생략합니다. 오늘은 진행 중입니다. 국가·언어·기기·유입은 페이지 열기 기준, 카테고리는 상세 조회 기준입니다. 길찾기는 외부 지도 클릭, 공유는 공유창 완료 또는 링크 복사입니다.</p>
-<p>동의한 브라우저만 포함합니다. 재방문은 30일 임의 ID에서 이전 세션이 관측된 비율이며 세션은 30분 공백으로 구분합니다. 평균은 화면 표시 시간 기준으로 마지막 전송이 누락될 수 있습니다. 추천는 기간과 무관한 현재 합계입니다.</p>
+<p>평균 표시 시간은 화면에 표시된 총시간을 페이지 열기 횟수로 나눈 추정치입니다. 마지막 전송은 누락될 수 있습니다. 추천은 기간과 무관한 현재 합계입니다.</p>
 </div></main>
 <script>
 const $=x=>document.querySelector(x),el=(tag,parent,value)=>{const n=document.createElement(tag);parent.append(n);if(value!=null)n.textContent=value;return n}
@@ -73,10 +73,10 @@ function render(d){
  }
  const series=c.series.map(([x,y])=>[x,!d.first||x<d.first?'—':y])
  const max=Math.max(...c.series.map(r=>r[1]))
- $('#chart').replaceChildren();$('#peak').textContent=max?'최다 방문 '+c.series.find(r=>r[1]===max)[0]+' · '+max+'개':'관측된 방문 없음'
+ $('#chart').replaceChildren();$('#peak').textContent=max?'최다 방문 '+c.series.find(r=>r[1]===max)[0]+' · '+max+'회':'집계된 페이지 열기 없음'
  for(const [x,y] of series){let b=el('i',$('#chart'));b.title=x+' · '+y;b.style.height=(Number(y)||0)*100/(max||1)+'%'}
  $('#axis').replaceChildren();for(const x of new Set([series[0][0],series.at(-1)[0]]))el('small',$('#axis'),x)
- table($('#days'),'일별 방문',['날짜','브라우저'],series)
+ table($('#days'),'일별 방문',['날짜','열기'],series)
  table($('#top'),'인기 장소 TOP 10',['장소','조회','길찾기'],c.table.filter(r=>r[1]).slice(0,10).map(([p,v,n,g])=>[p,v,n+g]))
  table($('#likes'),'추천 순위 · 현재',['장소','추천'],d.likes?.filter(r=>r[1])||[])
  if(d.likes&&!d.likes.some(r=>r[1]))$('#likes p').textContent=d.likes.length+'곳 연결 · 현재 추천 없음'
@@ -87,7 +87,7 @@ function render(d){
   const total=list.reduce((a,r)=>a+r[1],0)
   table(el('article',$('#groups')),k,['항목','횟수','비율'],total?list.map(([x,y])=>[k==='검색어'?x:labels[x]||x,y,(100*y/total).toFixed(1)+'%']):[])
  }
- qr=c.metrics['호텔 QR 브라우저'];$('#guest').value='';$('#ratio').textContent='—'
+ qr=c.metrics['호텔 QR 열기'];$('#guest').value='';$('#ratio').textContent='—'
 }
 async function load(){
  const s=++seq
@@ -105,7 +105,7 @@ async function load(){
 $('#dates').onsubmit=e=>{e.preventDefault();load()}
 for(const b of document.querySelectorAll('[data-days]'))b.onclick=()=>{set(+b.dataset.days);load()}
 
-$('#guest').oninput=e=>$('#ratio').textContent=e.target.validity.valid&&+e.target.value>0?(100*qr/e.target.value).toFixed(1)+'%':'—'
+$('#guest').oninput=e=>$('#ratio').textContent=e.target.validity.valid&&+e.target.value>0?(100*qr/e.target.value).toFixed(1)+'회':'—'
 $('#csv').onclick=()=>{
  const data=rows.map(row=>row.map(x=>'"'+String(x).replace(/^[=+@-]/,"'$&").replaceAll('"','""')+'"').join(',')).join('\r\n')
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',data],{type:'text/csv;charset=utf-8'}));a.download='hohe-'+rows[0][1]+'-'+rows[0][2]+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
