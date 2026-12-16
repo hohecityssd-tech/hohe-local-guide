@@ -7,6 +7,7 @@ const data = require('../places.json');
 const places = Array.isArray(data) ? data : data.places;
 // Keep the existing coordinate-based keys so previously recorded votes stay intact.
 const enabledPlaces = new Set(places
+  .filter(({category}) => category !== 'hotel' && category !== 'transport')
   .filter(({lat,lng}) => Number.isFinite(lat) && Number.isFinite(lng))
   .map(({lat,lng}) => 'p-' + Math.round(lat*1e6) + '-' + Math.round(lng*1e6)));
 const uuid = /^[a-f\d]{8}-[a-f\d]{4}-4[a-f\d]{3}-[89ab][a-f\d]{3}-[a-f\d]{12}$/i;

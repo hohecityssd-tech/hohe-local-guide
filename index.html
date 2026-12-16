@@ -183,7 +183,7 @@
     .place-marker.spot{background:var(--spot);color:#2A1A0E}
     .place-marker.spot.seongbukcheon-entrance{background:#F7E1E4;color:#2A1A0E}
     .place-marker.shop{background:var(--shop);color:#fff}
-    .place-marker.transport{background:var(--transport);color:#fff}
+    .place-marker.transport{border-radius:10px;background:var(--transport);color:#fff}
     .place-marker.experience{background:var(--experience);color:#2A1A0E}
 
     .hotel-wrap{display:flex;align-items:center;gap:6px}
@@ -1220,10 +1220,12 @@ async function syncLike(next){
     if(seq===likeSeq)likeButton.disabled=false;
   }
 }
+function canRecommend(place){
+  return place.category !== "hotel" && place.category !== "transport";
+}
 function displayLike(place){
   ++likeSeq; likeState=null;
-  const id=likePlaceId(place);
-  likeId=id;
+  likeId=canRecommend(place) ? likePlaceId(place) : "";
   likeBox.hidden=!likeId;
   if(likeId){paintLike(likeCopy[2]);void syncLike();}
 }
@@ -1397,6 +1399,7 @@ picks.onclick = event=>{ if(event.target===picks) picks.close(); };
 function renderPicks(counts){
   picksList.replaceChildren();
   for(const place of places){
+    if(!canRecommend(place)) continue;
     const count = counts[likePlaceId(place)];
     if(!count && !hasHotelPick(place)) continue;
     const row = document.createElement("button");
