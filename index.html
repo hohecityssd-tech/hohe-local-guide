@@ -6,15 +6,15 @@
   <meta name="theme-color" content="#F5F0E8">
   <title>HOHE CITY LOCAL GUIDE</title>
 
-  <!-- Vercel Web Analytics: cookie-free pageview tracking (separate from opt-in GA4). -->
+  <!-- Vercel Web Analytics: cookie-free pageview tracking. -->
   <script>
     window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
   </script>
   <script>
     try {
       const flags=new URLSearchParams(location.search);
-      if(location.hostname==='hohe-local-guide.vercel.app'&&!flags.has('staff')&&!flags.has('test')&&!flags.has('photoDemo')&&!localStorage.getItem('guide-staff')){
-        const v=document.createElement('script');v.src='/_vercel/insights/script.js';document.head.appendChild(v);
+      if(navigator.globalPrivacyControl!==true&&!localStorage.getItem('guide-no-stats')&&(localStorage.getItem('hohe-guide-analytics-consent-v2')||localStorage.getItem('hohe-guide-analytics-consent-v1'))!=='denied'&&location.hostname==='hohe-local-guide.vercel.app'&&!flags.has('staff')&&!flags.has('test')&&!flags.has('photoDemo')&&!localStorage.getItem('guide-staff')){
+        window.va('beforeSend',event=>{event.url=location.origin+location.pathname;return event});const v=document.createElement('script');v.src='/_vercel/insights/script.js';document.head.appendChild(v);
       }
     } catch {}
   </script>
@@ -534,7 +534,7 @@
   </div>
 </div>
 
-<script src="./analytics.js?v=1216"></script>
+<script src="./analytics.js?v=anon1216"></script>
 <script>
 let places = [];
 
