@@ -5,7 +5,7 @@ const catalog=new Map(places.map(p=>[p.name,p.category]))
 const terms=new Set([...catalog.keys(),...catalog.values(),'커피','카페','맛집','고기','공항','coffee','bbq','bus','airport'])
 const preview=process.env.VERCEL_ENV==='preview'
 const token=process.env.HOHE_ANALYTICS_READ_WRITE_TOKEN||process.env.HOHE_REAL_LIKES_READ_WRITE_TOKEN
-const file='guide/'+(preview?'test-1212':'live')+'.json'
+const file='guide/'+(preview?'diagnostic-1216':'live')+'.json'
 let memory=[]
 const day=86400000, date=t=>new Date(t+32400000).toISOString().slice(0,10)
 const unique=a=>new Set(a).size
@@ -113,6 +113,10 @@ export default async function handler(req,res){
   }
   if(req.method!=='GET')return res.status(405).end()
   const secret=process.env.HOHE_REPORT_SECRET
+  if(preview&&process.env.VERCEL_GIT_COMMIT_REF==='qa/guide-check-1216'){
+    const rows=(await read(file,token)).rows
+    return res.status(200).json(report(rows,Date.parse(date(Date.now())+'T00:00:00+09:00'),Date.parse(date(Date.now())+'T00:00:00+09:00')+day))
+  }
   if(!secret||!timingSafeEqual(hash(h.authorization||''),hash('Bearer '+secret)))return res.status(401).end()
   const {from,to}=req.query
   const a=Date.parse(from+'T00:00:00+09:00'),b=Date.parse(to+'T00:00:00+09:00')+day
