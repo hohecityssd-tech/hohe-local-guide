@@ -4030,6 +4030,40 @@
           }
         },
         {
+          "src": "./photos/cafe-final/01-extra-0.jpg",
+          "alt": {
+            "ko": "심세정 신당 · 외관",
+            "en": "Simsejeong Sindang · Exterior",
+            "ja": "シムセジョン 新堂 · 外観",
+            "zhHans": "Simsejeong Sindang · 外观",
+            "zhHant": "Simsejeong Sindang · 外觀"
+          },
+          "caption": {
+            "ko": "심세정 신당 · 외관",
+            "en": "Simsejeong Sindang · Exterior",
+            "ja": "シムセジョン 新堂 · 外観",
+            "zhHans": "Simsejeong Sindang · 外观",
+            "zhHant": "Simsejeong Sindang · 外觀"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/01-extra-1.jpg",
+          "alt": {
+            "ko": "심세정 신당 · 입구",
+            "en": "Simsejeong Sindang · Entrance",
+            "ja": "シムセジョン 新堂 · 入口",
+            "zhHans": "Simsejeong Sindang · 入口",
+            "zhHant": "Simsejeong Sindang · 入口"
+          },
+          "caption": {
+            "ko": "심세정 신당 · 입구",
+            "en": "Simsejeong Sindang · Entrance",
+            "ja": "シムセジョン 新堂 · 入口",
+            "zhHans": "Simsejeong Sindang · 入口",
+            "zhHant": "Simsejeong Sindang · 入口"
+          }
+        },
+        {
           "src": "./photos/cafe-final/01-4.jpg",
           "alt": {
             "ko": "심세정 신당 · 외관",
@@ -4044,6 +4078,23 @@
             "ja": "シムセジョン 新堂 · 外観",
             "zhHans": "Simsejeong Sindang · 外观",
             "zhHant": "Simsejeong Sindang · 外觀"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/01-extra-9.jpg",
+          "alt": {
+            "ko": "심세정 신당 · 입구",
+            "en": "Simsejeong Sindang · Entrance",
+            "ja": "シムセジョン 新堂 · 入口",
+            "zhHans": "Simsejeong Sindang · 入口",
+            "zhHant": "Simsejeong Sindang · 入口"
+          },
+          "caption": {
+            "ko": "심세정 신당 · 입구",
+            "en": "Simsejeong Sindang · Entrance",
+            "ja": "シムセジョン 新堂 · 入口",
+            "zhHans": "Simsejeong Sindang · 入口",
+            "zhHant": "Simsejeong Sindang · 入口"
           }
         },
         {
@@ -4421,6 +4472,23 @@
             "ja": "ロンドンベーグルミュージアム 島山 · 入口",
             "zhHans": "London Bagel Museum Dosan · 入口",
             "zhHant": "London Bagel Museum Dosan · 入口"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/10-extra-62.jpg",
+          "alt": {
+            "ko": "런던베이글뮤지엄 도산 · 매장 내부",
+            "en": "London Bagel Museum Dosan · Interior",
+            "ja": "ロンドンベーグルミュージアム 島山 · 店内",
+            "zhHans": "London Bagel Museum Dosan · 店内",
+            "zhHant": "London Bagel Museum Dosan · 店內"
+          },
+          "caption": {
+            "ko": "런던베이글뮤지엄 도산 · 매장 내부",
+            "en": "London Bagel Museum Dosan · Interior",
+            "ja": "ロンドンベーグルミュージアム 島山 · 店内",
+            "zhHans": "London Bagel Museum Dosan · 店内",
+            "zhHant": "London Bagel Museum Dosan · 店內"
           }
         }
       ]
@@ -7532,7 +7600,41 @@
           }
         },
         {
+          "src": "./photos/cafe-final/02-extra-14.jpg",
+          "alt": {
+            "ko": "어니언 안국 · 빵 진열대",
+            "en": "Cafe Onion Anguk · Bakery display",
+            "ja": "カフェ オニオン 安国 · パンの陳列棚",
+            "zhHans": "Cafe Onion Anguk · 面包展示柜",
+            "zhHant": "Cafe Onion Anguk · 麵包展示櫃"
+          },
+          "caption": {
+            "ko": "어니언 안국 · 빵 진열대",
+            "en": "Cafe Onion Anguk · Bakery display",
+            "ja": "カフェ オニオン 安国 · パンの陳列棚",
+            "zhHans": "Cafe Onion Anguk · 面包展示柜",
+            "zhHant": "Cafe Onion Anguk · 麵包展示櫃"
+          }
+        },
+        {
           "src": "./photos/cafe-final/02-3.jpg",
+          "alt": {
+            "ko": "어니언 안국 · 외관",
+            "en": "Cafe Onion Anguk · Exterior",
+            "ja": "カフェ オニオン 安国 · 外観",
+            "zhHans": "Cafe Onion Anguk · 外观",
+            "zhHant": "Cafe Onion Anguk · 外觀"
+          },
+          "caption": {
+            "ko": "어니언 안국 · 외관",
+            "en": "Cafe Onion Anguk · Exterior",
+            "ja": "カフェ オニオン 安国 · 外観",
+            "zhHans": "Cafe Onion Anguk · 外观",
+            "zhHant": "Cafe Onion Anguk · 外觀"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/02-extra-11.jpg",
           "alt": {
             "ko": "어니언 안국 · 외관",
             "en": "Cafe Onion Anguk · Exterior",
@@ -8244,6 +8346,23 @@
           }
         },
         {
+          "src": "./photos/cafe-final/04-extra-21.jpg",
+          "alt": {
+            "ko": "테라로사 청계광장점 · 입구",
+            "en": "TERAROSA Cheonggye Plaza · Entrance",
+            "ja": "テラロサ 清渓広場店 · 入口",
+            "zhHans": "TERAROSA Cheonggye Plaza · 入口",
+            "zhHant": "TERAROSA Cheonggye Plaza · 入口"
+          },
+          "caption": {
+            "ko": "테라로사 청계광장점 · 입구",
+            "en": "TERAROSA Cheonggye Plaza · Entrance",
+            "ja": "テラロサ 清渓広場店 · 入口",
+            "zhHans": "TERAROSA Cheonggye Plaza · 入口",
+            "zhHant": "TERAROSA Cheonggye Plaza · 入口"
+          }
+        },
+        {
           "src": "./photos/cafe-final/04-4.jpg",
           "alt": {
             "ko": "테라로사 청계광장점 · 커피 바",
@@ -8275,6 +8394,23 @@
             "ja": "テラロサ 清渓広場店 · 店内",
             "zhHans": "TERAROSA Cheonggye Plaza · 店内",
             "zhHant": "TERAROSA Cheonggye Plaza · 店內"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/04-extra-25.jpg",
+          "alt": {
+            "ko": "테라로사 청계광장점 · 진열 선반",
+            "en": "TERAROSA Cheonggye Plaza · Display shelves",
+            "ja": "テラロサ 清渓広場店 · 陳列棚",
+            "zhHans": "TERAROSA Cheonggye Plaza · 展示架",
+            "zhHant": "TERAROSA Cheonggye Plaza · 展示架"
+          },
+          "caption": {
+            "ko": "테라로사 청계광장점 · 진열 선반",
+            "en": "TERAROSA Cheonggye Plaza · Display shelves",
+            "ja": "テラロサ 清渓広場店 · 陳列棚",
+            "zhHans": "TERAROSA Cheonggye Plaza · 展示架",
+            "zhHant": "TERAROSA Cheonggye Plaza · 展示架"
           }
         }
       ]
@@ -8385,7 +8521,41 @@
           }
         },
         {
+          "src": "./photos/cafe-final/05-extra-30.jpg",
+          "alt": {
+            "ko": "피어커피 스타필드애비뉴 그랑서울점 · 외관",
+            "en": "PEER COFFEE Starfield Avenue Gran Seoul · Exterior",
+            "ja": "ピアコーヒー スターフィールドアベニュー グランソウル店 · 外観",
+            "zhHans": "PEER COFFEE Starfield Avenue Gran Seoul · 外观",
+            "zhHant": "PEER COFFEE Starfield Avenue Gran Seoul · 外觀"
+          },
+          "caption": {
+            "ko": "피어커피 스타필드애비뉴 그랑서울점 · 외관",
+            "en": "PEER COFFEE Starfield Avenue Gran Seoul · Exterior",
+            "ja": "ピアコーヒー スターフィールドアベニュー グランソウル店 · 外観",
+            "zhHans": "PEER COFFEE Starfield Avenue Gran Seoul · 外观",
+            "zhHant": "PEER COFFEE Starfield Avenue Gran Seoul · 外觀"
+          }
+        },
+        {
           "src": "./photos/cafe-final/05-3.jpg",
+          "alt": {
+            "ko": "피어커피 스타필드애비뉴 그랑서울점 · 커피 바",
+            "en": "PEER COFFEE Starfield Avenue Gran Seoul · Coffee bar",
+            "ja": "ピアコーヒー スターフィールドアベニュー グランソウル店 · コーヒーカウンター",
+            "zhHans": "PEER COFFEE Starfield Avenue Gran Seoul · 咖啡吧台",
+            "zhHant": "PEER COFFEE Starfield Avenue Gran Seoul · 咖啡吧台"
+          },
+          "caption": {
+            "ko": "피어커피 스타필드애비뉴 그랑서울점 · 커피 바",
+            "en": "PEER COFFEE Starfield Avenue Gran Seoul · Coffee bar",
+            "ja": "ピアコーヒー スターフィールドアベニュー グランソウル店 · コーヒーカウンター",
+            "zhHans": "PEER COFFEE Starfield Avenue Gran Seoul · 咖啡吧台",
+            "zhHant": "PEER COFFEE Starfield Avenue Gran Seoul · 咖啡吧台"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/05-extra-29.jpg",
           "alt": {
             "ko": "피어커피 스타필드애비뉴 그랑서울점 · 커피 바",
             "en": "PEER COFFEE Starfield Avenue Gran Seoul · Coffee bar",
@@ -8526,6 +8696,23 @@
           }
         },
         {
+          "src": "./photos/cafe-final/06-extra-37.jpg",
+          "alt": {
+            "ko": "피어커피 광희문 · 외관",
+            "en": "PEER COFFEE Gwanghuimun · Exterior",
+            "ja": "ピアコーヒー 光熙門店 · 外観",
+            "zhHans": "PEER COFFEE Gwanghuimun · 外观",
+            "zhHant": "PEER COFFEE Gwanghuimun · 外觀"
+          },
+          "caption": {
+            "ko": "피어커피 광희문 · 외관",
+            "en": "PEER COFFEE Gwanghuimun · Exterior",
+            "ja": "ピアコーヒー 光熙門店 · 外観",
+            "zhHans": "PEER COFFEE Gwanghuimun · 外观",
+            "zhHant": "PEER COFFEE Gwanghuimun · 外觀"
+          }
+        },
+        {
           "src": "./photos/cafe-final/06-3.jpg",
           "alt": {
             "ko": "피어커피 광희문 · 커피 바",
@@ -8540,6 +8727,23 @@
             "ja": "ピアコーヒー 光熙門店 · コーヒーカウンター",
             "zhHans": "PEER COFFEE Gwanghuimun · 咖啡吧台",
             "zhHant": "PEER COFFEE Gwanghuimun · 咖啡吧台"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/06-extra-34.jpg",
+          "alt": {
+            "ko": "피어커피 광희문 · 창가 좌석",
+            "en": "PEER COFFEE Gwanghuimun · Window seats",
+            "ja": "ピアコーヒー 光熙門店 · 窓際の席",
+            "zhHans": "PEER COFFEE Gwanghuimun · 窗边座位",
+            "zhHant": "PEER COFFEE Gwanghuimun · 窗邊座位"
+          },
+          "caption": {
+            "ko": "피어커피 광희문 · 창가 좌석",
+            "en": "PEER COFFEE Gwanghuimun · Window seats",
+            "ja": "ピアコーヒー 光熙門店 · 窓際の席",
+            "zhHans": "PEER COFFEE Gwanghuimun · 窗边座位",
+            "zhHant": "PEER COFFEE Gwanghuimun · 窗邊座位"
           }
         }
       ]
@@ -8668,6 +8872,23 @@
         },
         {
           "src": "./photos/cafe-final/07-4.jpg",
+          "alt": {
+            "ko": "피어커피 · 매장 내부",
+            "en": "PEER COFFEE Seongsu · Interior",
+            "ja": "ピアコーヒー 聖水本店 · 店内",
+            "zhHans": "PEER COFFEE Seongsu · 店内",
+            "zhHant": "PEER COFFEE Seongsu · 店內"
+          },
+          "caption": {
+            "ko": "피어커피 · 매장 내부",
+            "en": "PEER COFFEE Seongsu · Interior",
+            "ja": "ピアコーヒー 聖水本店 · 店内",
+            "zhHans": "PEER COFFEE Seongsu · 店内",
+            "zhHant": "PEER COFFEE Seongsu · 店內"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/07-extra-42.jpg",
           "alt": {
             "ko": "피어커피 · 매장 내부",
             "en": "PEER COFFEE Seongsu · Interior",
@@ -8961,6 +9182,23 @@
             "ja": "PONT COFFEE 龍山店 · 外観",
             "zhHans": "PONT Coffee Yongsan · 外观",
             "zhHant": "PONT Coffee Yongsan · 外觀"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/09-extra-50.jpg",
+          "alt": {
+            "ko": "폰트 용산점 · 입구",
+            "en": "PONT Coffee Yongsan · Entrance",
+            "ja": "PONT COFFEE 龍山店 · 入口",
+            "zhHans": "PONT Coffee Yongsan · 入口",
+            "zhHant": "PONT Coffee Yongsan · 入口"
+          },
+          "caption": {
+            "ko": "폰트 용산점 · 입구",
+            "en": "PONT Coffee Yongsan · Entrance",
+            "ja": "PONT COFFEE 龍山店 · 入口",
+            "zhHans": "PONT Coffee Yongsan · 入口",
+            "zhHant": "PONT Coffee Yongsan · 入口"
           }
         },
         {
