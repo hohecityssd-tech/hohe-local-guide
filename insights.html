@@ -5,9 +5,9 @@ h1{font-size:clamp(24px,4vw,38px);letter-spacing:-.055em;margin:3px 0 20px}h2{fo
 input,button{border:1px solid #ced7d0;border-radius:9px;padding:10px;background:white;color:inherit;font:inherit;min-width:0;max-width:100%}button{cursor:pointer}button:hover,button.primary{background:#164f42;color:white}section,article{background:white;border:1px solid #e1e6df;border-radius:16px;padding:18px;overflow:auto}section,.grid{margin:14px 0}.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(305px,100%),1fr))}#cards{grid-template-columns:repeat(3,1fr)}strong{display:block;font-size:26px;font-weight:600}table{border-collapse:collapse;width:100%;white-space:nowrap;font-variant-numeric:tabular-nums}td,th{text-align:right;border-bottom:1px solid #edf0ed;padding:8px}td:first-child,th:first-child{text-align:left}th{font-weight:500;color:#667770}#chart{display:flex;align-items:end;height:165px;gap:2px;background:repeating-linear-gradient(#e8ede8 0 1px,transparent 1px 33px)}i{flex:1;background:#267963;max-width:52px;position:relative;border-radius:4px 4px 0 0}i:hover{background:#be793b}.spread{display:flex;justify-content:space-between}#status{color:#855226}#guest{width:110px} @media(max-width:580px){#cards{grid-template-columns:repeat(2,1fr)}article{padding:12px}.grid{gap:8px}input{font-size:16px}}
 </style>
 <header>HOHE CITY &nbsp; / &nbsp; LOCAL GUIDE</header><h1>고객 이용 통계</h1>
-<form id="login"><input type="password" required placeholder="관리자 접근 키" aria-label="관리자 접근 키" autocomplete="off"><button class="primary">로그인</button></form><p id="status" role="status"></p>
+<div id="login" hidden></div><p id="status" role="status"></p>
 <main hidden>
-<form id="dates"><button type="button" id="allV">과거 기록 전체</button><button type="button" data-days="1">오늘</button><button type="button" data-days="7">최근 7일</button><button type="button" data-days="30">최근 30일</button><input type="date" required id="from" aria-label="시작일"><input type="date" required id="to" aria-label="종료일"><button class="primary">조회</button><button type="button" id="csv">CSV 저장</button><button type="button" id="exit">로그아웃</button></form>
+<form id="dates"><button type="button" id="allV">과거 기록 전체</button><button type="button" data-days="1">오늘</button><button type="button" data-days="7">최근 7일</button><button type="button" data-days="30">최근 30일</button><input type="date" required id="from" aria-label="시작일"><input type="date" required id="to" aria-label="종료일"><button class="primary">조회</button><button type="button" id="csv">CSV 저장</button></form>
 <div id="report" hidden>
 <section><header>VERCEL WEB ANALYTICS · 운영 지도</header><h2 id="periodV"></h2>
 <p>2026.11.16~12.16 UTC 기준 · 12월 16일은 한국 시간 20시 18분경까지의 부분 집계입니다. 보관된 기간과 선택 날짜가 겹치는 구간만 표시합니다. 직원 방문이 포함될 수 있습니다.</p>
@@ -91,21 +91,22 @@ async function load(){
  const s=++seq
  $('#report').hidden=true;$('#csv').disabled=true;$('#status').textContent='조회 중…'
  try{
-  const r=await fetch('/api/insights?from='+$('#from').value+'&to='+$('#to').value,{headers:{Authorization:'Bearer '+key},cache:'no-store'})
+  const r=await fetch('/api/insights?from='+$('#from').value+'&to='+$('#to').value,{credentials:'same-origin',cache:'no-store'})
   if(s!==seq)return
-  if(!r.ok)throw Error(r.status===401?'관리자 키를 확인하세요.':r.status===400?'오늘까지 최대 90일을 선택하세요.':'통계 연결을 확인하세요.')
+  if(!r.ok)throw Error(r.status===401?'Vercel 프로젝트 접근 권한을 확인하세요.':r.status===400?'오늘까지 최대 90일을 선택하세요.':'통계 연결을 확인하세요.')
   const d=await r.json();if(s!==seq)return
   render(d);archiveV(d.vercelArchive);table($('#gaHistory'),'GA4 · 2026.11.18 – 12.15 (고정)',['행동','횟수','사용자 수'],d.google28);$('main').hidden=$('#login').hidden=false;$('#login').hidden=true;$('#report').hidden=$('#csv').disabled=false
   $('#status').textContent=(d.preview?'운영 기록 보관본 + 테스트 행동 분석 · ':'')+(d.persistent?'비공개 저장':'서버 임시 메모리 · 인스턴스별로 다르며 재시작 시 초기화')+' · 첫 관측 '+(d.first||'없음')
  }catch(e){$('#status').textContent=e.message}
 }
-$('#login').onsubmit=e=>{e.preventDefault();key=$('#login input').value;$('#login').reset();load()}
+
 $('#dates').onsubmit=e=>{e.preventDefault();load()}
 for(const b of document.querySelectorAll('[data-days]'))b.onclick=()=>{set(+b.dataset.days);load()}
-$('#exit').onclick=()=>location.reload()
+
 $('#guest').oninput=e=>$('#ratio').textContent=e.target.validity.valid&&+e.target.value>0?(100*qr/e.target.value).toFixed(1)+'%':'—'
 $('#csv').onclick=()=>{
  const data=rows.map(row=>row.map(x=>'"'+String(x).replace(/^[=+@-]/,"'$&").replaceAll('"','""')+'"').join(',')).join('\r\n')
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',data],{type:'text/csv;charset=utf-8'}));a.download='hohe-'+rows[0][1]+'-'+rows[0][2]+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
 }
+load()
 </script></html>
