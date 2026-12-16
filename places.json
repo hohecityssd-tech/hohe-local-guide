@@ -3976,7 +3976,111 @@
         "lastOrder": "21:00",
         "sourceUrl": "https://dessertnow.j-curve.co.kr/서울/중구/심세정-신당/",
         "checkedDate": "2026-10-26"
-      }
+      },
+      "photos": [
+        {
+          "src": "./photos/cafe-final/01-1.jpg",
+          "alt": {
+            "ko": "심세정 신당 · 빵 진열대",
+            "en": "Simsejeong Sindang · Bakery display",
+            "ja": "シムセジョン 新堂 · パンの陳列棚",
+            "zhHans": "Simsejeong Sindang · 面包展示柜",
+            "zhHant": "Simsejeong Sindang · 麵包展示櫃"
+          },
+          "caption": {
+            "ko": "심세정 신당 · 빵 진열대",
+            "en": "Simsejeong Sindang · Bakery display",
+            "ja": "シムセジョン 新堂 · パンの陳列棚",
+            "zhHans": "Simsejeong Sindang · 面包展示柜",
+            "zhHant": "Simsejeong Sindang · 麵包展示櫃"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/01-2.jpg",
+          "alt": {
+            "ko": "심세정 신당 · 빵이 진열된 오픈 베이커리",
+            "en": "Simsejeong Sindang · Open bakery with bread on display",
+            "ja": "シムセジョン 新堂 · パンが並ぶベーカリー",
+            "zhHans": "Simsejeong Sindang · 开放式面包房",
+            "zhHant": "Simsejeong Sindang · 開放式麵包房"
+          },
+          "caption": {
+            "ko": "심세정 신당 · 빵이 진열된 오픈 베이커리",
+            "en": "Simsejeong Sindang · Open bakery with bread on display",
+            "ja": "シムセジョン 新堂 · パンが並ぶベーカリー",
+            "zhHans": "Simsejeong Sindang · 开放式面包房",
+            "zhHant": "Simsejeong Sindang · 開放式麵包房"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/01-3.webp",
+          "alt": {
+            "ko": "심세정 신당 · 저녁 조명이 켜진 테라스",
+            "en": "Simsejeong Sindang · Terrace at dusk",
+            "ja": "シムセジョン 新堂 · 夕暮れのテラス",
+            "zhHans": "Simsejeong Sindang · 傍晚的露台",
+            "zhHant": "Simsejeong Sindang · 傍晚的露台"
+          },
+          "caption": {
+            "ko": "심세정 신당 · 저녁 조명이 켜진 테라스",
+            "en": "Simsejeong Sindang · Terrace at dusk",
+            "ja": "シムセジョン 新堂 · 夕暮れのテラス",
+            "zhHans": "Simsejeong Sindang · 傍晚的露台",
+            "zhHant": "Simsejeong Sindang · 傍晚的露台"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/01-4.jpg",
+          "alt": {
+            "ko": "심세정 신당 · 외관",
+            "en": "Simsejeong Sindang · Exterior",
+            "ja": "シムセジョン 新堂 · 外観",
+            "zhHans": "Simsejeong Sindang · 外观",
+            "zhHant": "Simsejeong Sindang · 外觀"
+          },
+          "caption": {
+            "ko": "심세정 신당 · 외관",
+            "en": "Simsejeong Sindang · Exterior",
+            "ja": "シムセジョン 新堂 · 外観",
+            "zhHans": "Simsejeong Sindang · 外观",
+            "zhHant": "Simsejeong Sindang · 外觀"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/01-5.jpg",
+          "alt": {
+            "ko": "심세정 신당 · 야외 테이블",
+            "en": "Simsejeong Sindang · Outdoor tables",
+            "ja": "シムセジョン 新堂 · テラス席",
+            "zhHans": "Simsejeong Sindang · 露天座位",
+            "zhHant": "Simsejeong Sindang · 戶外座位"
+          },
+          "caption": {
+            "ko": "심세정 신당 · 야외 테이블",
+            "en": "Simsejeong Sindang · Outdoor tables",
+            "ja": "シムセジョン 新堂 · テラス席",
+            "zhHans": "Simsejeong Sindang · 露天座位",
+            "zhHant": "Simsejeong Sindang · 戶外座位"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/01-6.jpg",
+          "alt": {
+            "ko": "심세정 신당 · 좌석",
+            "en": "Simsejeong Sindang · Seating area",
+            "ja": "シムセジョン 新堂 · 客席",
+            "zhHans": "Simsejeong Sindang · 座位区",
+            "zhHant": "Simsejeong Sindang · 座位區"
+          },
+          "caption": {
+            "ko": "심세정 신당 · 좌석",
+            "en": "Simsejeong Sindang · Seating area",
+            "ja": "シムセジョン 新堂 · 客席",
+            "zhHans": "Simsejeong Sindang · 座位区",
+            "zhHant": "Simsejeong Sindang · 座位區"
+          }
+        }
+      ]
     },
     {
       "name": "런던베이글뮤지엄 안국",
@@ -4198,7 +4302,128 @@
         },
         "sourceUrl": "https://www.diningcode.com/profile.php?rid=CXs4Fzz5hGpj",
         "checkedDate": "2026-10-26"
-      }
+      },
+      "photos": [
+        {
+          "src": "./photos/cafe-final/10-1.jpg",
+          "alt": {
+            "ko": "런던베이글뮤지엄 도산 · 베이글 샌드위치와 피클",
+            "en": "London Bagel Museum Dosan · Bagel sandwich with a pickle",
+            "ja": "ロンドンベーグルミュージアム 島山 · ベーグルサンドとピクルス",
+            "zhHans": "London Bagel Museum Dosan · 贝果三明治与酸黄瓜",
+            "zhHant": "London Bagel Museum Dosan · 貝果三明治與酸黃瓜"
+          },
+          "caption": {
+            "ko": "런던베이글뮤지엄 도산 · 베이글 샌드위치와 피클",
+            "en": "London Bagel Museum Dosan · Bagel sandwich with a pickle",
+            "ja": "ロンドンベーグルミュージアム 島山 · ベーグルサンドとピクルス",
+            "zhHans": "London Bagel Museum Dosan · 贝果三明治与酸黄瓜",
+            "zhHant": "London Bagel Museum Dosan · 貝果三明治與酸黃瓜"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/10-2.jpg",
+          "alt": {
+            "ko": "런던베이글뮤지엄 도산 · 베이글 진열대",
+            "en": "London Bagel Museum Dosan · Bagel display",
+            "ja": "ロンドンベーグルミュージアム 島山 · ベーグルの陳列棚",
+            "zhHans": "London Bagel Museum Dosan · 贝果展示台",
+            "zhHant": "London Bagel Museum Dosan · 貝果展示台"
+          },
+          "caption": {
+            "ko": "런던베이글뮤지엄 도산 · 베이글 진열대",
+            "en": "London Bagel Museum Dosan · Bagel display",
+            "ja": "ロンドンベーグルミュージアム 島山 · ベーグルの陳列棚",
+            "zhHans": "London Bagel Museum Dosan · 贝果展示台",
+            "zhHant": "London Bagel Museum Dosan · 貝果展示台"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/10-3.jpg",
+          "alt": {
+            "ko": "런던베이글뮤지엄 도산 · 외관",
+            "en": "London Bagel Museum Dosan · Exterior",
+            "ja": "ロンドンベーグルミュージアム 島山 · 外観",
+            "zhHans": "London Bagel Museum Dosan · 外观",
+            "zhHant": "London Bagel Museum Dosan · 外觀"
+          },
+          "caption": {
+            "ko": "런던베이글뮤지엄 도산 · 외관",
+            "en": "London Bagel Museum Dosan · Exterior",
+            "ja": "ロンドンベーグルミュージアム 島山 · 外観",
+            "zhHans": "London Bagel Museum Dosan · 外观",
+            "zhHant": "London Bagel Museum Dosan · 外觀"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/10-4.png",
+          "alt": {
+            "ko": "런던베이글뮤지엄 도산 · 꽃 장식",
+            "en": "London Bagel Museum Dosan · Floral arrangement",
+            "ja": "ロンドンベーグルミュージアム 島山 · 花の飾り",
+            "zhHans": "London Bagel Museum Dosan · 花艺装饰",
+            "zhHant": "London Bagel Museum Dosan · 花藝裝飾"
+          },
+          "caption": {
+            "ko": "런던베이글뮤지엄 도산 · 꽃 장식",
+            "en": "London Bagel Museum Dosan · Floral arrangement",
+            "ja": "ロンドンベーグルミュージアム 島山 · 花の飾り",
+            "zhHans": "London Bagel Museum Dosan · 花艺装饰",
+            "zhHant": "London Bagel Museum Dosan · 花藝裝飾"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/10-5.jpg",
+          "alt": {
+            "ko": "런던베이글뮤지엄 도산 · 진열 선반",
+            "en": "London Bagel Museum Dosan · Display shelves",
+            "ja": "ロンドンベーグルミュージアム 島山 · 陳列棚",
+            "zhHans": "London Bagel Museum Dosan · 展示架",
+            "zhHant": "London Bagel Museum Dosan · 展示架"
+          },
+          "caption": {
+            "ko": "런던베이글뮤지엄 도산 · 진열 선반",
+            "en": "London Bagel Museum Dosan · Display shelves",
+            "ja": "ロンドンベーグルミュージアム 島山 · 陳列棚",
+            "zhHans": "London Bagel Museum Dosan · 展示架",
+            "zhHant": "London Bagel Museum Dosan · 展示架"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/10-6.jpg",
+          "alt": {
+            "ko": "런던베이글뮤지엄 도산 · 붉은 벽돌 인테리어",
+            "en": "London Bagel Museum Dosan · Exposed brick interior",
+            "ja": "ロンドンベーグルミュージアム 島山 · レンガ造りの店内",
+            "zhHans": "London Bagel Museum Dosan · 红砖内饰",
+            "zhHant": "London Bagel Museum Dosan · 紅磚內飾"
+          },
+          "caption": {
+            "ko": "런던베이글뮤지엄 도산 · 붉은 벽돌 인테리어",
+            "en": "London Bagel Museum Dosan · Exposed brick interior",
+            "ja": "ロンドンベーグルミュージアム 島山 · レンガ造りの店内",
+            "zhHans": "London Bagel Museum Dosan · 红砖内饰",
+            "zhHant": "London Bagel Museum Dosan · 紅磚內飾"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/10-7.jpg",
+          "alt": {
+            "ko": "런던베이글뮤지엄 도산 · 입구",
+            "en": "London Bagel Museum Dosan · Entrance",
+            "ja": "ロンドンベーグルミュージアム 島山 · 入口",
+            "zhHans": "London Bagel Museum Dosan · 入口",
+            "zhHant": "London Bagel Museum Dosan · 入口"
+          },
+          "caption": {
+            "ko": "런던베이글뮤지엄 도산 · 입구",
+            "en": "London Bagel Museum Dosan · Entrance",
+            "ja": "ロンドンベーグルミュージアム 島山 · 入口",
+            "zhHans": "London Bagel Museum Dosan · 入口",
+            "zhHant": "London Bagel Museum Dosan · 入口"
+          }
+        }
+      ]
     },
     {
       "name": "안목 성수",
@@ -7270,7 +7495,77 @@
           "zhHans": "节假日可能按周末时间9点开门，高峰时段可能排队。",
           "zhHant": "假日可能按週末時間9點開門，尖峰時段可能排隊。"
         }
-      }
+      },
+      "photos": [
+        {
+          "src": "./photos/cafe-final/02-1.jpg",
+          "alt": {
+            "ko": "어니언 안국 · 한옥 마당",
+            "en": "Cafe Onion Anguk · Hanok courtyard",
+            "ja": "カフェ オニオン 安国 · 韓屋の中庭",
+            "zhHans": "Cafe Onion Anguk · 韩屋庭院",
+            "zhHant": "Cafe Onion Anguk · 韓屋庭院"
+          },
+          "caption": {
+            "ko": "어니언 안국 · 한옥 마당",
+            "en": "Cafe Onion Anguk · Hanok courtyard",
+            "ja": "カフェ オニオン 安国 · 韓屋の中庭",
+            "zhHans": "Cafe Onion Anguk · 韩屋庭院",
+            "zhHant": "Cafe Onion Anguk · 韓屋庭院"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/02-2.jpg",
+          "alt": {
+            "ko": "어니언 안국 · 빵 진열대",
+            "en": "Cafe Onion Anguk · Bakery display",
+            "ja": "カフェ オニオン 安国 · パンの陳列棚",
+            "zhHans": "Cafe Onion Anguk · 面包展示柜",
+            "zhHant": "Cafe Onion Anguk · 麵包展示櫃"
+          },
+          "caption": {
+            "ko": "어니언 안국 · 빵 진열대",
+            "en": "Cafe Onion Anguk · Bakery display",
+            "ja": "カフェ オニオン 安国 · パンの陳列棚",
+            "zhHans": "Cafe Onion Anguk · 面包展示柜",
+            "zhHant": "Cafe Onion Anguk · 麵包展示櫃"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/02-3.jpg",
+          "alt": {
+            "ko": "어니언 안국 · 외관",
+            "en": "Cafe Onion Anguk · Exterior",
+            "ja": "カフェ オニオン 安国 · 外観",
+            "zhHans": "Cafe Onion Anguk · 外观",
+            "zhHant": "Cafe Onion Anguk · 外觀"
+          },
+          "caption": {
+            "ko": "어니언 안국 · 외관",
+            "en": "Cafe Onion Anguk · Exterior",
+            "ja": "カフェ オニオン 安国 · 外観",
+            "zhHans": "Cafe Onion Anguk · 外观",
+            "zhHant": "Cafe Onion Anguk · 外觀"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/02-4.jpg",
+          "alt": {
+            "ko": "어니언 안국 · 한옥 처마 아래 좌석",
+            "en": "Cafe Onion Anguk · Seats beneath hanok eaves",
+            "ja": "カフェ オニオン 安国 · 韓屋の軒下の席",
+            "zhHans": "Cafe Onion Anguk · 韩屋屋檐下的座位",
+            "zhHant": "Cafe Onion Anguk · 韓屋屋簷下的座位"
+          },
+          "caption": {
+            "ko": "어니언 안국 · 한옥 처마 아래 좌석",
+            "en": "Cafe Onion Anguk · Seats beneath hanok eaves",
+            "ja": "カフェ オニオン 安国 · 韓屋の軒下の席",
+            "zhHans": "Cafe Onion Anguk · 韩屋屋檐下的座位",
+            "zhHant": "Cafe Onion Anguk · 韓屋屋簷下的座位"
+          }
+        }
+      ]
     },
     {
       "name": "해방촌 신흥시장",
@@ -7755,7 +8050,77 @@
           "zhHans": "官网部分页面显示的周末营业时间不一致，出发前请确认最新公告。",
           "zhHant": "官網部分頁面顯示的週末營業時間不一致，出發前請確認最新公告。"
         }
-      }
+      },
+      "photos": [
+        {
+          "src": "./photos/cafe-final/03-1.jpg",
+          "alt": {
+            "ko": "헤베커피 · 커피와 디저트",
+            "en": "Hebe Coffee · Coffee and dessert",
+            "ja": "ヘベコーヒー · コーヒーとデザート",
+            "zhHans": "Hebe Coffee · 咖啡与甜点",
+            "zhHant": "Hebe Coffee · 咖啡與甜點"
+          },
+          "caption": {
+            "ko": "헤베커피 · 커피와 디저트",
+            "en": "Hebe Coffee · Coffee and dessert",
+            "ja": "ヘベコーヒー · コーヒーとデザート",
+            "zhHans": "Hebe Coffee · 咖啡与甜点",
+            "zhHant": "Hebe Coffee · 咖啡與甜點"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/03-2.jpg",
+          "alt": {
+            "ko": "헤베커피 · 핸드드립 커피를 내리는 모습",
+            "en": "Hebe Coffee · Preparing pour-over coffee",
+            "ja": "ヘベコーヒー · ハンドドリップの様子",
+            "zhHans": "Hebe Coffee · 手冲咖啡制作",
+            "zhHant": "Hebe Coffee · 手沖咖啡製作"
+          },
+          "caption": {
+            "ko": "헤베커피 · 핸드드립 커피를 내리는 모습",
+            "en": "Hebe Coffee · Preparing pour-over coffee",
+            "ja": "ヘベコーヒー · ハンドドリップの様子",
+            "zhHans": "Hebe Coffee · 手冲咖啡制作",
+            "zhHant": "Hebe Coffee · 手沖咖啡製作"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/03-3.jpg",
+          "alt": {
+            "ko": "헤베커피 · 좌석",
+            "en": "Hebe Coffee · Seating area",
+            "ja": "ヘベコーヒー · 客席",
+            "zhHans": "Hebe Coffee · 座位区",
+            "zhHant": "Hebe Coffee · 座位區"
+          },
+          "caption": {
+            "ko": "헤베커피 · 좌석",
+            "en": "Hebe Coffee · Seating area",
+            "ja": "ヘベコーヒー · 客席",
+            "zhHans": "Hebe Coffee · 座位区",
+            "zhHant": "Hebe Coffee · 座位區"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/03-4.jpg",
+          "alt": {
+            "ko": "헤베커피 · 매장 내부",
+            "en": "Hebe Coffee · Interior",
+            "ja": "ヘベコーヒー · 店内",
+            "zhHans": "Hebe Coffee · 店内",
+            "zhHant": "Hebe Coffee · 店內"
+          },
+          "caption": {
+            "ko": "헤베커피 · 매장 내부",
+            "en": "Hebe Coffee · Interior",
+            "ja": "ヘベコーヒー · 店内",
+            "zhHans": "Hebe Coffee · 店内",
+            "zhHant": "Hebe Coffee · 店內"
+          }
+        }
+      ]
     },
     {
       "name": "테라로사 청계광장점",
@@ -7825,7 +8190,94 @@
         },
         "sourceUrl": "https://renew.terarosa.com/store/21/detail",
         "checkedDate": "2026-11-04"
-      }
+      },
+      "photos": [
+        {
+          "src": "./photos/cafe-final/04-1.jpg",
+          "alt": {
+            "ko": "테라로사 청계광장점 · 책장 앞 커피 바",
+            "en": "TERAROSA Cheonggye Plaza · Coffee bar in front of bookshelves",
+            "ja": "テラロサ 清渓広場店 · 本棚の前のコーヒーバー",
+            "zhHans": "TERAROSA Cheonggye Plaza · 书架前的咖啡吧台",
+            "zhHant": "TERAROSA Cheonggye Plaza · 書架前的咖啡吧台"
+          },
+          "caption": {
+            "ko": "테라로사 청계광장점 · 책장 앞 커피 바",
+            "en": "TERAROSA Cheonggye Plaza · Coffee bar in front of bookshelves",
+            "ja": "テラロサ 清渓広場店 · 本棚の前のコーヒーバー",
+            "zhHans": "TERAROSA Cheonggye Plaza · 书架前的咖啡吧台",
+            "zhHant": "TERAROSA Cheonggye Plaza · 書架前的咖啡吧台"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/04-2.jpg",
+          "alt": {
+            "ko": "테라로사 청계광장점 · 진열 선반",
+            "en": "TERAROSA Cheonggye Plaza · Display shelves",
+            "ja": "テラロサ 清渓広場店 · 陳列棚",
+            "zhHans": "TERAROSA Cheonggye Plaza · 展示架",
+            "zhHant": "TERAROSA Cheonggye Plaza · 展示架"
+          },
+          "caption": {
+            "ko": "테라로사 청계광장점 · 진열 선반",
+            "en": "TERAROSA Cheonggye Plaza · Display shelves",
+            "ja": "テラロサ 清渓広場店 · 陳列棚",
+            "zhHans": "TERAROSA Cheonggye Plaza · 展示架",
+            "zhHant": "TERAROSA Cheonggye Plaza · 展示架"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/04-3.jpg",
+          "alt": {
+            "ko": "테라로사 청계광장점 · 외관",
+            "en": "TERAROSA Cheonggye Plaza · Exterior",
+            "ja": "テラロサ 清渓広場店 · 外観",
+            "zhHans": "TERAROSA Cheonggye Plaza · 外观",
+            "zhHant": "TERAROSA Cheonggye Plaza · 外觀"
+          },
+          "caption": {
+            "ko": "테라로사 청계광장점 · 외관",
+            "en": "TERAROSA Cheonggye Plaza · Exterior",
+            "ja": "テラロサ 清渓広場店 · 外観",
+            "zhHans": "TERAROSA Cheonggye Plaza · 外观",
+            "zhHant": "TERAROSA Cheonggye Plaza · 外觀"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/04-4.jpg",
+          "alt": {
+            "ko": "테라로사 청계광장점 · 커피 바",
+            "en": "TERAROSA Cheonggye Plaza · Coffee bar",
+            "ja": "テラロサ 清渓広場店 · コーヒーカウンター",
+            "zhHans": "TERAROSA Cheonggye Plaza · 咖啡吧台",
+            "zhHant": "TERAROSA Cheonggye Plaza · 咖啡吧台"
+          },
+          "caption": {
+            "ko": "테라로사 청계광장점 · 커피 바",
+            "en": "TERAROSA Cheonggye Plaza · Coffee bar",
+            "ja": "テラロサ 清渓広場店 · コーヒーカウンター",
+            "zhHans": "TERAROSA Cheonggye Plaza · 咖啡吧台",
+            "zhHant": "TERAROSA Cheonggye Plaza · 咖啡吧台"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/04-5.jpg",
+          "alt": {
+            "ko": "테라로사 청계광장점 · 매장 내부",
+            "en": "TERAROSA Cheonggye Plaza · Interior",
+            "ja": "テラロサ 清渓広場店 · 店内",
+            "zhHans": "TERAROSA Cheonggye Plaza · 店内",
+            "zhHant": "TERAROSA Cheonggye Plaza · 店內"
+          },
+          "caption": {
+            "ko": "테라로사 청계광장점 · 매장 내부",
+            "en": "TERAROSA Cheonggye Plaza · Interior",
+            "ja": "テラロサ 清渓広場店 · 店内",
+            "zhHans": "TERAROSA Cheonggye Plaza · 店内",
+            "zhHant": "TERAROSA Cheonggye Plaza · 店內"
+          }
+        }
+      ]
     },
     {
       "name": "피어커피 스타필드애비뉴 그랑서울점",
@@ -7896,7 +8348,77 @@
           "zhHans": "部分资料标注21:00或21:30关门，出发前请再次确认。",
           "zhHant": "部分資料標示21:00或21:30關門，出發前請再次確認。"
         }
-      }
+      },
+      "photos": [
+        {
+          "src": "./photos/cafe-final/05-1.jpg",
+          "alt": {
+            "ko": "피어커피 스타필드애비뉴 그랑서울점 · 핸드드립 커피를 내리는 모습",
+            "en": "PEER COFFEE Starfield Avenue Gran Seoul · Preparing pour-over coffee",
+            "ja": "ピアコーヒー スターフィールドアベニュー グランソウル店 · ハンドドリップの様子",
+            "zhHans": "PEER COFFEE Starfield Avenue Gran Seoul · 手冲咖啡制作",
+            "zhHant": "PEER COFFEE Starfield Avenue Gran Seoul · 手沖咖啡製作"
+          },
+          "caption": {
+            "ko": "피어커피 스타필드애비뉴 그랑서울점 · 핸드드립 커피를 내리는 모습",
+            "en": "PEER COFFEE Starfield Avenue Gran Seoul · Preparing pour-over coffee",
+            "ja": "ピアコーヒー スターフィールドアベニュー グランソウル店 · ハンドドリップの様子",
+            "zhHans": "PEER COFFEE Starfield Avenue Gran Seoul · 手冲咖啡制作",
+            "zhHant": "PEER COFFEE Starfield Avenue Gran Seoul · 手沖咖啡製作"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/05-2.jpg",
+          "alt": {
+            "ko": "피어커피 스타필드애비뉴 그랑서울점 · 입구",
+            "en": "PEER COFFEE Starfield Avenue Gran Seoul · Entrance",
+            "ja": "ピアコーヒー スターフィールドアベニュー グランソウル店 · 入口",
+            "zhHans": "PEER COFFEE Starfield Avenue Gran Seoul · 入口",
+            "zhHant": "PEER COFFEE Starfield Avenue Gran Seoul · 入口"
+          },
+          "caption": {
+            "ko": "피어커피 스타필드애비뉴 그랑서울점 · 입구",
+            "en": "PEER COFFEE Starfield Avenue Gran Seoul · Entrance",
+            "ja": "ピアコーヒー スターフィールドアベニュー グランソウル店 · 入口",
+            "zhHans": "PEER COFFEE Starfield Avenue Gran Seoul · 入口",
+            "zhHant": "PEER COFFEE Starfield Avenue Gran Seoul · 入口"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/05-3.jpg",
+          "alt": {
+            "ko": "피어커피 스타필드애비뉴 그랑서울점 · 커피 바",
+            "en": "PEER COFFEE Starfield Avenue Gran Seoul · Coffee bar",
+            "ja": "ピアコーヒー スターフィールドアベニュー グランソウル店 · コーヒーカウンター",
+            "zhHans": "PEER COFFEE Starfield Avenue Gran Seoul · 咖啡吧台",
+            "zhHant": "PEER COFFEE Starfield Avenue Gran Seoul · 咖啡吧台"
+          },
+          "caption": {
+            "ko": "피어커피 스타필드애비뉴 그랑서울점 · 커피 바",
+            "en": "PEER COFFEE Starfield Avenue Gran Seoul · Coffee bar",
+            "ja": "ピアコーヒー スターフィールドアベニュー グランソウル店 · コーヒーカウンター",
+            "zhHans": "PEER COFFEE Starfield Avenue Gran Seoul · 咖啡吧台",
+            "zhHant": "PEER COFFEE Starfield Avenue Gran Seoul · 咖啡吧台"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/05-4.jpg",
+          "alt": {
+            "ko": "피어커피 스타필드애비뉴 그랑서울점 · 좌석",
+            "en": "PEER COFFEE Starfield Avenue Gran Seoul · Seating area",
+            "ja": "ピアコーヒー スターフィールドアベニュー グランソウル店 · 客席",
+            "zhHans": "PEER COFFEE Starfield Avenue Gran Seoul · 座位区",
+            "zhHant": "PEER COFFEE Starfield Avenue Gran Seoul · 座位區"
+          },
+          "caption": {
+            "ko": "피어커피 스타필드애비뉴 그랑서울점 · 좌석",
+            "en": "PEER COFFEE Starfield Avenue Gran Seoul · Seating area",
+            "ja": "ピアコーヒー スターフィールドアベニュー グランソウル店 · 客席",
+            "zhHans": "PEER COFFEE Starfield Avenue Gran Seoul · 座位区",
+            "zhHant": "PEER COFFEE Starfield Avenue Gran Seoul · 座位區"
+          }
+        }
+      ]
     },
     {
       "name": "피어커피 광희문",
@@ -7967,7 +8489,60 @@
           "zhHans": "不同资料中的营业时间及休息日不一致，请提前查看NAVER地图最新信息。",
           "zhHant": "不同資料中的營業時間及公休日不一致，請提前查看NAVER地圖最新資訊。"
         }
-      }
+      },
+      "photos": [
+        {
+          "src": "./photos/cafe-final/06-1.jpg",
+          "alt": {
+            "ko": "피어커피 광희문 · 아이스 커피",
+            "en": "PEER COFFEE Gwanghuimun · Iced coffee",
+            "ja": "ピアコーヒー 光熙門店 · アイスコーヒー",
+            "zhHans": "PEER COFFEE Gwanghuimun · 冰咖啡",
+            "zhHant": "PEER COFFEE Gwanghuimun · 冰咖啡"
+          },
+          "caption": {
+            "ko": "피어커피 광희문 · 아이스 커피",
+            "en": "PEER COFFEE Gwanghuimun · Iced coffee",
+            "ja": "ピアコーヒー 光熙門店 · アイスコーヒー",
+            "zhHans": "PEER COFFEE Gwanghuimun · 冰咖啡",
+            "zhHant": "PEER COFFEE Gwanghuimun · 冰咖啡"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/06-2.jpg",
+          "alt": {
+            "ko": "피어커피 광희문 · 외관",
+            "en": "PEER COFFEE Gwanghuimun · Exterior",
+            "ja": "ピアコーヒー 光熙門店 · 外観",
+            "zhHans": "PEER COFFEE Gwanghuimun · 外观",
+            "zhHant": "PEER COFFEE Gwanghuimun · 外觀"
+          },
+          "caption": {
+            "ko": "피어커피 광희문 · 외관",
+            "en": "PEER COFFEE Gwanghuimun · Exterior",
+            "ja": "ピアコーヒー 光熙門店 · 外観",
+            "zhHans": "PEER COFFEE Gwanghuimun · 外观",
+            "zhHant": "PEER COFFEE Gwanghuimun · 外觀"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/06-3.jpg",
+          "alt": {
+            "ko": "피어커피 광희문 · 커피 바",
+            "en": "PEER COFFEE Gwanghuimun · Coffee bar",
+            "ja": "ピアコーヒー 光熙門店 · コーヒーカウンター",
+            "zhHans": "PEER COFFEE Gwanghuimun · 咖啡吧台",
+            "zhHant": "PEER COFFEE Gwanghuimun · 咖啡吧台"
+          },
+          "caption": {
+            "ko": "피어커피 광희문 · 커피 바",
+            "en": "PEER COFFEE Gwanghuimun · Coffee bar",
+            "ja": "ピアコーヒー 光熙門店 · コーヒーカウンター",
+            "zhHans": "PEER COFFEE Gwanghuimun · 咖啡吧台",
+            "zhHant": "PEER COFFEE Gwanghuimun · 咖啡吧台"
+          }
+        }
+      ]
     },
     {
       "name": "피어커피",
@@ -8038,7 +8613,94 @@
           "zhHans": "部分旅游指南标注20:00关门，出发前请确认最新营业时间。",
           "zhHant": "部分旅遊指南標示20:00關門，出發前請確認最新營業時間。"
         }
-      }
+      },
+      "photos": [
+        {
+          "src": "./photos/cafe-final/07-1.jpg",
+          "alt": {
+            "ko": "피어커피 · 빵 진열대",
+            "en": "PEER COFFEE Seongsu · Bakery display",
+            "ja": "ピアコーヒー 聖水本店 · パンの陳列棚",
+            "zhHans": "PEER COFFEE Seongsu · 面包展示柜",
+            "zhHant": "PEER COFFEE Seongsu · 麵包展示櫃"
+          },
+          "caption": {
+            "ko": "피어커피 · 빵 진열대",
+            "en": "PEER COFFEE Seongsu · Bakery display",
+            "ja": "ピアコーヒー 聖水本店 · パンの陳列棚",
+            "zhHans": "PEER COFFEE Seongsu · 面包展示柜",
+            "zhHant": "PEER COFFEE Seongsu · 麵包展示櫃"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/07-2.jpg",
+          "alt": {
+            "ko": "피어커피 · 진열 선반",
+            "en": "PEER COFFEE Seongsu · Display shelves",
+            "ja": "ピアコーヒー 聖水本店 · 陳列棚",
+            "zhHans": "PEER COFFEE Seongsu · 展示架",
+            "zhHant": "PEER COFFEE Seongsu · 展示架"
+          },
+          "caption": {
+            "ko": "피어커피 · 진열 선반",
+            "en": "PEER COFFEE Seongsu · Display shelves",
+            "ja": "ピアコーヒー 聖水本店 · 陳列棚",
+            "zhHans": "PEER COFFEE Seongsu · 展示架",
+            "zhHant": "PEER COFFEE Seongsu · 展示架"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/07-3.jpg",
+          "alt": {
+            "ko": "피어커피 · 외관",
+            "en": "PEER COFFEE Seongsu · Exterior",
+            "ja": "ピアコーヒー 聖水本店 · 外観",
+            "zhHans": "PEER COFFEE Seongsu · 外观",
+            "zhHant": "PEER COFFEE Seongsu · 外觀"
+          },
+          "caption": {
+            "ko": "피어커피 · 외관",
+            "en": "PEER COFFEE Seongsu · Exterior",
+            "ja": "ピアコーヒー 聖水本店 · 外観",
+            "zhHans": "PEER COFFEE Seongsu · 外观",
+            "zhHant": "PEER COFFEE Seongsu · 外觀"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/07-4.jpg",
+          "alt": {
+            "ko": "피어커피 · 매장 내부",
+            "en": "PEER COFFEE Seongsu · Interior",
+            "ja": "ピアコーヒー 聖水本店 · 店内",
+            "zhHans": "PEER COFFEE Seongsu · 店内",
+            "zhHant": "PEER COFFEE Seongsu · 店內"
+          },
+          "caption": {
+            "ko": "피어커피 · 매장 내부",
+            "en": "PEER COFFEE Seongsu · Interior",
+            "ja": "ピアコーヒー 聖水本店 · 店内",
+            "zhHans": "PEER COFFEE Seongsu · 店内",
+            "zhHant": "PEER COFFEE Seongsu · 店內"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/07-5.jpg",
+          "alt": {
+            "ko": "피어커피 · 입구",
+            "en": "PEER COFFEE Seongsu · Entrance",
+            "ja": "ピアコーヒー 聖水本店 · 入口",
+            "zhHans": "PEER COFFEE Seongsu · 入口",
+            "zhHant": "PEER COFFEE Seongsu · 入口"
+          },
+          "caption": {
+            "ko": "피어커피 · 입구",
+            "en": "PEER COFFEE Seongsu · Entrance",
+            "ja": "ピアコーヒー 聖水本店 · 入口",
+            "zhHans": "PEER COFFEE Seongsu · 入口",
+            "zhHant": "PEER COFFEE Seongsu · 入口"
+          }
+        }
+      ]
     },
     {
       "name": "결",
@@ -8107,7 +8769,94 @@
           "zhHans": "节假日营业时间可能调整，出发前请确认。",
           "zhHant": "國定假日營業時間可能調整，出發前請確認。"
         }
-      }
+      },
+      "photos": [
+        {
+          "src": "./photos/cafe-final/08-1.webp",
+          "alt": {
+            "ko": "결 · 토핑이 다른 까눌레 두 개",
+            "en": "Gyeol by BEAN BROTHERS · Two canelés with different toppings",
+            "ja": "ギョル（BEAN BROTHERS） · トッピングが異なるカヌレ2個",
+            "zhHans": "Gyeol by BEAN BROTHERS · 两款不同配料的可露丽",
+            "zhHant": "Gyeol by BEAN BROTHERS · 兩款不同配料的可麗露"
+          },
+          "caption": {
+            "ko": "결 · 토핑이 다른 까눌레 두 개",
+            "en": "Gyeol by BEAN BROTHERS · Two canelés with different toppings",
+            "ja": "ギョル（BEAN BROTHERS） · トッピングが異なるカヌレ2個",
+            "zhHans": "Gyeol by BEAN BROTHERS · 两款不同配料的可露丽",
+            "zhHant": "Gyeol by BEAN BROTHERS · 兩款不同配料的可麗露"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/08-2.jpg",
+          "alt": {
+            "ko": "결 · 커피 바",
+            "en": "Gyeol by BEAN BROTHERS · Coffee bar",
+            "ja": "ギョル（BEAN BROTHERS） · コーヒーカウンター",
+            "zhHans": "Gyeol by BEAN BROTHERS · 咖啡吧台",
+            "zhHant": "Gyeol by BEAN BROTHERS · 咖啡吧台"
+          },
+          "caption": {
+            "ko": "결 · 커피 바",
+            "en": "Gyeol by BEAN BROTHERS · Coffee bar",
+            "ja": "ギョル（BEAN BROTHERS） · コーヒーカウンター",
+            "zhHans": "Gyeol by BEAN BROTHERS · 咖啡吧台",
+            "zhHant": "Gyeol by BEAN BROTHERS · 咖啡吧台"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/08-3.jpg",
+          "alt": {
+            "ko": "결 · 외관",
+            "en": "Gyeol by BEAN BROTHERS · Exterior",
+            "ja": "ギョル（BEAN BROTHERS） · 外観",
+            "zhHans": "Gyeol by BEAN BROTHERS · 外观",
+            "zhHant": "Gyeol by BEAN BROTHERS · 外觀"
+          },
+          "caption": {
+            "ko": "결 · 외관",
+            "en": "Gyeol by BEAN BROTHERS · Exterior",
+            "ja": "ギョル（BEAN BROTHERS） · 外観",
+            "zhHans": "Gyeol by BEAN BROTHERS · 外观",
+            "zhHant": "Gyeol by BEAN BROTHERS · 外觀"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/08-4.jpg",
+          "alt": {
+            "ko": "결 · 좌석",
+            "en": "Gyeol by BEAN BROTHERS · Seating area",
+            "ja": "ギョル（BEAN BROTHERS） · 客席",
+            "zhHans": "Gyeol by BEAN BROTHERS · 座位区",
+            "zhHant": "Gyeol by BEAN BROTHERS · 座位區"
+          },
+          "caption": {
+            "ko": "결 · 좌석",
+            "en": "Gyeol by BEAN BROTHERS · Seating area",
+            "ja": "ギョル（BEAN BROTHERS） · 客席",
+            "zhHans": "Gyeol by BEAN BROTHERS · 座位区",
+            "zhHant": "Gyeol by BEAN BROTHERS · 座位區"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/08-5.jpg",
+          "alt": {
+            "ko": "결 · 창가 좌석",
+            "en": "Gyeol by BEAN BROTHERS · Window seats",
+            "ja": "ギョル（BEAN BROTHERS） · 窓際の席",
+            "zhHans": "Gyeol by BEAN BROTHERS · 窗边座位",
+            "zhHant": "Gyeol by BEAN BROTHERS · 窗邊座位"
+          },
+          "caption": {
+            "ko": "결 · 창가 좌석",
+            "en": "Gyeol by BEAN BROTHERS · Window seats",
+            "ja": "ギョル（BEAN BROTHERS） · 窓際の席",
+            "zhHans": "Gyeol by BEAN BROTHERS · 窗边座位",
+            "zhHant": "Gyeol by BEAN BROTHERS · 窗邊座位"
+          }
+        }
+      ]
     },
     {
       "name": "폰트 용산점",
@@ -8178,7 +8927,94 @@
           "zhHans": "部分旧资料显示11:00开门，出发前请确认最新营业时间。",
           "zhHant": "部分舊資料顯示11:00開門，出發前請確認最新營業時間。"
         }
-      }
+      },
+      "photos": [
+        {
+          "src": "./photos/cafe-final/09-1.jpg",
+          "alt": {
+            "ko": "폰트 용산점 · 커피 바",
+            "en": "PONT Coffee Yongsan · Coffee bar",
+            "ja": "PONT COFFEE 龍山店 · コーヒーカウンター",
+            "zhHans": "PONT Coffee Yongsan · 咖啡吧台",
+            "zhHant": "PONT Coffee Yongsan · 咖啡吧台"
+          },
+          "caption": {
+            "ko": "폰트 용산점 · 커피 바",
+            "en": "PONT Coffee Yongsan · Coffee bar",
+            "ja": "PONT COFFEE 龍山店 · コーヒーカウンター",
+            "zhHans": "PONT Coffee Yongsan · 咖啡吧台",
+            "zhHant": "PONT Coffee Yongsan · 咖啡吧台"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/09-2.jpg",
+          "alt": {
+            "ko": "폰트 용산점 · 외관",
+            "en": "PONT Coffee Yongsan · Exterior",
+            "ja": "PONT COFFEE 龍山店 · 外観",
+            "zhHans": "PONT Coffee Yongsan · 外观",
+            "zhHant": "PONT Coffee Yongsan · 外觀"
+          },
+          "caption": {
+            "ko": "폰트 용산점 · 외관",
+            "en": "PONT Coffee Yongsan · Exterior",
+            "ja": "PONT COFFEE 龍山店 · 外観",
+            "zhHans": "PONT Coffee Yongsan · 外观",
+            "zhHant": "PONT Coffee Yongsan · 外觀"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/09-3.jpg",
+          "alt": {
+            "ko": "폰트 용산점 · 꽃 장식",
+            "en": "PONT Coffee Yongsan · Floral arrangement",
+            "ja": "PONT COFFEE 龍山店 · 花の飾り",
+            "zhHans": "PONT Coffee Yongsan · 花艺装饰",
+            "zhHant": "PONT Coffee Yongsan · 花藝裝飾"
+          },
+          "caption": {
+            "ko": "폰트 용산점 · 꽃 장식",
+            "en": "PONT Coffee Yongsan · Floral arrangement",
+            "ja": "PONT COFFEE 龍山店 · 花の飾り",
+            "zhHans": "PONT Coffee Yongsan · 花艺装饰",
+            "zhHant": "PONT Coffee Yongsan · 花藝裝飾"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/09-4.jpg",
+          "alt": {
+            "ko": "폰트 용산점 · 매장 내부",
+            "en": "PONT Coffee Yongsan · Interior",
+            "ja": "PONT COFFEE 龍山店 · 店内",
+            "zhHans": "PONT Coffee Yongsan · 店内",
+            "zhHant": "PONT Coffee Yongsan · 店內"
+          },
+          "caption": {
+            "ko": "폰트 용산점 · 매장 내부",
+            "en": "PONT Coffee Yongsan · Interior",
+            "ja": "PONT COFFEE 龍山店 · 店内",
+            "zhHans": "PONT Coffee Yongsan · 店内",
+            "zhHant": "PONT Coffee Yongsan · 店內"
+          }
+        },
+        {
+          "src": "./photos/cafe-final/09-5.jpg",
+          "alt": {
+            "ko": "폰트 용산점 · 매장 내부",
+            "en": "PONT Coffee Yongsan · Interior",
+            "ja": "PONT COFFEE 龍山店 · 店内",
+            "zhHans": "PONT Coffee Yongsan · 店内",
+            "zhHant": "PONT Coffee Yongsan · 店內"
+          },
+          "caption": {
+            "ko": "폰트 용산점 · 매장 내부",
+            "en": "PONT Coffee Yongsan · Interior",
+            "ja": "PONT COFFEE 龍山店 · 店内",
+            "zhHans": "PONT Coffee Yongsan · 店内",
+            "zhHant": "PONT Coffee Yongsan · 店內"
+          }
+        }
+      ]
     },
     {
       "name": "익선동 한옥거리",
