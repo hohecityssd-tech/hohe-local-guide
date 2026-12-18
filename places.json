@@ -11334,6 +11334,67 @@
         "checkedDate": "2026-12-18"
       },
       "hotelPick": true
+    },
+    {
+      "name": "킹수제만두",
+      "enName": "King Handmade Dumplings",
+      "jaName": "キングスジェマンドゥ",
+      "zhHansName": "King 手工饺子",
+      "zhHantName": "King 手工餃子",
+      "descs": {
+        "ko": "중국식 수제만두 · 마파두부덮밥",
+        "en": "Handmade Chinese dumplings · Mapo tofu over rice",
+        "ja": "中国式手作り餃子・麻婆豆腐丼",
+        "zhHans": "手工饺子 · 麻婆豆腐盖饭",
+        "zhHant": "手工餃子 · 麻婆豆腐蓋飯"
+      },
+      "desc": "Handmade Chinese dumplings · Mapo tofu over rice",
+      "category": "food",
+      "lat": 37.5764375,
+      "lng": 127.024140625,
+      "address": "서울 동대문구 한빛로 3 1층",
+      "icon": "🍴",
+      "naverUrl": "https://naver.me/5GpYSi2k",
+      "naverLinkStatus": "verified-share-link",
+      "googleUrl": "https://www.google.com/maps/place/%ED%82%B9%EC%88%98%EC%A0%9C%EB%A7%8C%EB%91%90/data=!3m1!4b1!4m4!3m3!1s0x357ca34ca12e446f:0xd2805a651fdd2c04!16s%2Fg%2F11hbk7_862!20s8Q99H2GF%2BHMC",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-18",
+      "pinVerification": "google-maps-plus-code",
+      "pinSourceUrl": "https://www.google.com/maps/place/%ED%82%B9%EC%88%98%EC%A0%9C%EB%A7%8C%EB%91%90/data=!3m1!4b1!4m4!3m3!1s0x357ca34ca12e446f:0xd2805a651fdd2c04!16s%2Fg%2F11hbk7_862!20s8Q99H2GF%2BHMC",
+      "sourceUrl": "https://naver.me/5GpYSi2k",
+      "tip": {
+        "ko": "마파두부덮밥에 바삭한 군만두를 곁들여 보세요. 마파두부는 마라 특유의 얼얼한 맛이 강한 편이에요.",
+        "en": "Try the mapo tofu over rice with crispy pan-fried dumplings. The tofu has a strong, tingling Sichuan pepper kick.",
+        "ja": "麻婆豆腐丼にはカリッとした焼き餃子がおすすめ。麻婆豆腐は花椒のしびれがしっかり効いています。",
+        "zhHans": "推荐麻婆豆腐盖饭搭配香脆的煎饺。麻婆豆腐的花椒麻味比较重。",
+        "zhHant": "推薦麻婆豆腐蓋飯搭配香脆的煎餃。麻婆豆腐的花椒麻味較重。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [],
+          "tue": [
+            "10:00–21:30"
+          ],
+          "wed": [
+            "10:00–21:30"
+          ],
+          "thu": [
+            "10:00–21:30"
+          ],
+          "fri": [
+            "10:00–21:30"
+          ],
+          "sat": [
+            "10:00–21:30"
+          ],
+          "sun": [
+            "10:00–21:30"
+          ]
+        },
+        "sourceUrl": "https://naver.me/5GpYSi2k",
+        "checkedDate": "2026-12-18"
+      }
     }
   ]
 }

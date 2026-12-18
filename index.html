@@ -150,6 +150,9 @@
     }
 
     #map{flex:1;min-height:0}
+    /* Two businesses at 3 Hanbit-ro. Only separate their pins when both are shown. */
+    #map:has(.hbar:not(.filtered-out)) .hfood {translate:21px 0}
+    #map:has(.hfood:not(.filtered-out)) .hbar {translate:-21px 0}
 
     .place-marker{
       width:36px;height:36px;border-radius:50%;
@@ -498,7 +501,7 @@
   </div>
 </div>
 
-<script src="./guide-filters.js?v=picks1218"></script>
+<script src="./guide-filters.js?v=king1218"></script>
 <script src="./analytics.js?v=anon1216"></script>
 <script>
 let places = [];
@@ -1296,6 +1299,8 @@ function markerEl(place){
   const el = document.createElement("div");
   el.className = `place-marker ${place.category}`;
   if(place.category === "spot" && place.name === "성북천 입구") el.classList.add("seongbukcheon-entrance");
+  if(place.name==="킹수제만두") el.classList.add("hfood");
+  if(place.name==="신술동") el.classList.add("hbar");
   el.innerHTML = categoryIcon(place.category);
   el.setAttribute("aria-label", `${primaryName(place)} ${place.name}`);
   el.addEventListener("click",(e)=>{e.stopPropagation();openPlace(place)});
