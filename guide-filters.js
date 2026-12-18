@@ -21,7 +21,7 @@ const guideLabels = {
   all:["All","전체","すべて","全部","全部"],
   food:["Food","음식","グルメ","美食","美食"],
   coffee:["Coffee","커피","カフェ","咖啡","咖啡"],
-  picks:["✦ Picks","✦ 엄선","✦ 厳選","✦ 精选","✦ 精選"],
+  picks:["Picks","엄선","厳選","精选","精選"],
   filter:["Filter","필터","絞り込み","筛选","篩選"],
   category:["Category","카테고리","カテゴリー","类别","類別"],
   bakery:["Bakery","빵집","ベーカリー","面包店","麵包店"],
@@ -52,7 +52,7 @@ const guideLabels = {
   close:["Close","닫기","閉じる","关闭","關閉"]
 };
 
-function initGuideFilters({map, places, markers, locale, hasHotelPick, hotelPickLabel, closeSheet, openPlace, primaryName}){
+function initGuideFilters({map, places, markers, locale, hasHotelPick, hotelPickLabel, closeSheet, categoryIcon}){
   const lang = ["en","ko","ja","zhHans","zhHant"].indexOf(locale);
   const label = key => guideLabels[key][lang] || guideLabels[key][0];
   const byId = id => document.getElementById(id);
@@ -84,15 +84,15 @@ function initGuideFilters({map, places, markers, locale, hasHotelPick, hotelPick
   function revealNearest(matches){
     const rect=map.getContainer().getBoundingClientRect();
     const w=rect.width, h=rect.height;
-    const top=(summary.hidden?nav:summary).getBoundingClientRect().bottom-rect.top+22;
+    const top=22;
     const bottom=h-50, left=24, right=w-24;
-    const locate=byId("locateBtn").getBoundingClientRect();
+    const controls=byId("aboutBtn").getBoundingClientRect();
     const center=map.getCenter();
     let nearest, shortest=Infinity;
     for(const p of matches){
       const point=[p.lng,p.lat];
       const {x,y}=map.project(point);
-      const covered=x>locate.left-rect.left-20 && y>locate.top-rect.top-20;
+      const covered=x>controls.left-rect.left-20 && y>controls.top-rect.top-20;
       if(x>=left && x<=right && y>=top && y<=bottom && !covered) return;
       // Web Mercator screen distances approximate ground distances at city scale.
       const d=Math.hypot(x-w/2,y-h/2);
@@ -101,7 +101,7 @@ function initGuideFilters({map, places, markers, locale, hasHotelPick, hotelPick
     if(!nearest) return;
     const {x,y}=map.project(nearest);
     const scale=Math.max(1.1,Math.abs(x-w/2)/Math.max(1,w/2-44),
-      Math.abs(y-h/2)/Math.max(1,h/2-Math.max(top+4,h-(locate.top-rect.top)+24)));
+      Math.abs(y-h/2)/Math.max(1,h/2-Math.max(top+4,h-(controls.top-rect.top)+24)));
     const zoom=map.getZoom()-Math.log2(scale);
     const duration=matchMedia("(prefers-reduced-motion: reduce)").matches?0:420;
     if(zoom<map.getMinZoom() || h<260 || scale>32){
@@ -125,16 +125,7 @@ function initGuideFilters({map, places, markers, locale, hasHotelPick, hotelPick
     const details=tags.map(label);
     summary.textContent=[title,...details,matches.length].join(" · ");
     summary.title=summary.textContent;
-    if(mode==="picks" && matches.length===1){
-      const p=matches[0], link=document.createElement("button");
-      summary.textContent=title+" · ";
-      link.textContent=primaryName(p);
-      link.onclick=()=>{
-        map.flyTo({center:[p.lng,p.lat],zoom:16.4,duration:500});
-        openPlace(p);
-      };
-      summary.append(link);
-    }
+
     if(mode!=="all") revealNearest(matches);
   }
   function updateDraft(){
@@ -190,9 +181,12 @@ function initGuideFilters({map, places, markers, locale, hasHotelPick, hotelPick
     updateDraft();
   }
   nav.setAttribute("aria-label",label("filter"));
-  nav.querySelectorAll("[data-mode]").forEach(button=>{
+  const icons=['<svg viewBox="0 0 24 24"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zm6-3v15m6-12v15"/></svg>',categoryIcon("food"),categoryIcon("cafe"),'<svg viewBox="0 0 24 24"><path d="M12 2Q13 11 22 12Q13 13 12 22Q11 13 2 12Q11 11 12 2Z"/></svg>'];
+  nav.querySelectorAll("[data-mode]").forEach((button,i)=>{
     const mode=button.dataset.mode;
     button.textContent=label(mode);
+    button.insertAdjacentHTML("afterbegin",icons[i]);
+    button.firstElementChild.setAttribute("aria-hidden","true");
     button.setAttribute("aria-pressed",String(mode==="all"));
     if(mode==="picks") button.title=hotelPickLabel;
     button.onclick=()=>commit(fresh(mode));
