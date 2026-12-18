@@ -94,13 +94,14 @@ function initGuideFilters({map, places, markers, locale, hasHotelPick, hotelPick
       const {x,y}=map.project(point);
       const covered=x>locate.left-rect.left-20 && y>locate.top-rect.top-20;
       if(x>=left && x<=right && y>=top && y<=bottom && !covered) return;
-      const d=center.distanceTo(point);
+      // Web Mercator screen distances approximate ground distances at city scale.
+      const d=Math.hypot(x-w/2,y-h/2);
       if(d<shortest){shortest=d;nearest=point}
     }
     if(!nearest) return;
     const {x,y}=map.project(nearest);
     const scale=Math.max(1.1,Math.abs(x-w/2)/Math.max(1,w/2-44),
-      Math.abs(y-h/2)/Math.max(1,h/2-Math.max(top,110)));
+      Math.abs(y-h/2)/Math.max(1,h/2-Math.max(top+4,h-(locate.top-rect.top)+24)));
     const zoom=map.getZoom()-Math.log2(scale);
     const duration=matchMedia("(prefers-reduced-motion: reduce)").matches?0:420;
     if(zoom<map.getMinZoom() || h<260 || scale>32){

@@ -1,3 +1,4 @@
+.app {position:relative}
 /* Keep the map visible under a single compact row, including on narrow phones. */
 #quickFilters,#filterSummary,.locate {
   position:absolute;z-index:9;background:var(--panel);color:var(--hotel);
