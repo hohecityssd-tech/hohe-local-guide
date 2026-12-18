@@ -1,0 +1,1431 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F5F0E8">
+  <title>HOHE CITY LOCAL GUIDE</title>
+
+  <link href="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.css" rel="stylesheet">
+  <script src="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.js"></script>
+
+  <style>
+    .place-heading{display:flex;align-items:flex-start;gap:10px}
+    .place-heading-copy{flex:1;min-width:0}
+    .place-title{display:flex;align-items:center;flex-wrap:wrap;gap:4px 9px}
+    .hotel-pick-badge{display:inline-flex;align-items:center;gap:4px;color:#853c30;
+      font-size:12px;font-weight:750;line-height:1.35;white-space:nowrap;vertical-align:middle}
+    .hotel-pick-badge::before{content:"";width:19px;height:23px;flex:none;
+      background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 29'%3E%3Cpath fill='%2395483B' d='M5 15 2 28l5-3 3 4 2-11 2 11 3-4 5 3-3-13Z'/%3E%3Ccircle cx='12' cy='10.5' r='10' fill='%2395483B' stroke='%23fffdf9'/%3E%3Cpath fill='white' d='m12 3.7 1.97 4.1 4.53.64-3.28 3.17.79 4.51L12 14l-4.01 2.12.79-4.51L5.5 8.44l4.53-.64Z'/%3E%3C/svg%3E")}
+    .hotel-pick-badge[hidden]{display:none}
+    .pilot-likes{flex:0 0 auto}
+    .pilot-likes[hidden]{display:none}
+    .pilot-like-button{display:grid;justify-items:center;align-content:center;gap:4px;min-width:51px;min-height:53px;padding:3px 6px;border:0;border-radius:8px;background:transparent;color:#854336;font:inherit;cursor:pointer}
+    .pilot-like-caption{font-size:10px;line-height:1.1;font-weight:700;white-space:nowrap}
+    .pilot-like-count{font-size:16px;line-height:1;font-weight:800;font-variant-numeric:tabular-nums}
+    .pilot-like-button svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8}
+    .pilot-like-button:hover,.pilot-like-button[aria-pressed="true"]{background:#F3E4DC}
+    .pilot-like-button[aria-pressed="true"] svg{fill:#854336;stroke:#854336}
+    .pilot-like-button:focus-visible{outline:2px solid #854336;outline-offset:1px}
+    .pilot-like-button:disabled{opacity:.65;cursor:wait}
+    /* color ver1: hotel #95483B, food #C36D43, cafe #67584A, bar #34383B, spot #65727A; white icon strokes. */
+    /* color ver2: approved marker backgrounds; dark strokes on light backgrounds. */
+    :root{
+      --bg:#F5F0E8;
+      --panel:#FFFDF9;
+      --text:#262522;
+      --muted:#77736C;
+      --line:#E5DED3;
+      --hotel:#2A1A0E;
+      --food:#F4AE52;
+      --cafe:#D4621A;
+      --bakery:var(--cafe);
+      --bar:#AEAC78;
+      --spot:#FEF3E2;
+      --shop:#728E82;
+      --transport:#426F91;
+      --experience:#D9C7D8;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;overflow:hidden}
+    body{
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+      color:var(--text);
+      background:var(--bg);
+      -webkit-font-smoothing:antialiased;
+    }
+
+    .app{height:100dvh;display:flex;flex-direction:column}
+    header{
+      height:60px;flex:0 0 60px;
+      display:flex;align-items:center;
+      padding:0 16px;
+      background:var(--bg);
+      border-bottom:1px solid var(--line);
+      z-index:10;
+    }
+    .brand{font-size:14px;font-weight:850;letter-spacing:.08em}
+    .brand span{margin-left:7px;color:var(--muted);font-weight:650}
+
+    /* Short first-visit introduction; the map remains the main page. */
+    .about-button{
+      margin-left:auto;width:36px;height:36px;flex:none;
+      border:1px solid var(--line);border-radius:50%;
+      color:var(--hotel);background:var(--panel);
+      font-size:19px;font-weight:650;cursor:pointer;
+    }
+    .about-button:focus-visible,.intro-close:focus-visible,.intro-explore:focus-visible{
+      outline:2px solid #8E6551;outline-offset:3px;
+    }
+    .intro-overlay{
+      position:fixed;top:60px;left:0;right:0;bottom:0;
+      z-index:45;display:flex;align-items:center;justify-content:center;
+      padding:16px;background:rgba(29,29,27,.38);
+    }
+    .intro-overlay[hidden]{display:none!important}
+    .intro-dialog{
+      position:relative;width:100%;max-width:440px;
+      max-height:calc(100dvh - 92px);overflow-y:auto;
+      background:#fff;border-radius:14px;
+      box-shadow:0 14px 38px rgba(0,0,0,.17);
+      padding:32px 25px 25px;
+    }
+    .intro-close{
+      position:absolute;top:9px;right:10px;width:36px;height:36px;
+      border:0;background:transparent;color:#827D76;
+      font-size:26px;font-weight:400;cursor:pointer;
+    }
+    .intro-title{
+      font-family:Georgia,"Times New Roman",serif;
+      font-size:clamp(24px,6vw,29px);font-weight:600;
+      line-height:1.18;letter-spacing:-.035em;color:var(--hotel);
+      margin:4px 20px 22px 0;
+    }
+    .intro-paragraph{
+      font-size:14px;line-height:1.7;color:#514C47;margin:0;
+      overflow-wrap:break-word;
+    }
+    .intro-divider{height:1px;background:var(--line);margin:20px 0}
+
+    .intro-phone-card{
+      margin-top:19px;border:1px solid #E2DED7;border-radius:9px;
+      background:#FBFAF8;padding:13px;
+    }
+    .intro-phone-heading{display:flex;align-items:flex-start;gap:10px}
+    .intro-phone-icon{
+      flex:none;display:flex;align-items:center;justify-content:center;
+      width:33px;height:33px;border-radius:7px;background:#EAE6DF;
+      color:var(--hotel);
+    }
+    .intro-phone-icon svg{width:18px;height:18px}
+    .intro-phone-title{display:block;font-size:14px;font-weight:750;line-height:1.3;margin:0 0 4px}
+    .intro-phone-description{font-size:12px;line-height:1.55;color:#756D66;margin:0}
+    .intro-phone-link{
+      display:flex;align-items:center;justify-content:space-between;gap:8px;
+      margin-top:12px;padding-top:11px;border-top:1px solid #E9E5DF;
+      text-decoration:none;color:var(--hotel);font-size:15px;font-weight:750;
+      font-variant-numeric:tabular-nums;
+    }
+    .intro-phone-link:focus-visible{outline:2px solid #8E6551;outline-offset:3px}
+    .intro-phone-call{
+      flex:none;display:inline-flex;align-items:center;justify-content:center;
+      border-radius:5px;min-height:33px;padding:7px 11px;
+      background:var(--hotel);color:#fff;font-size:11px;font-weight:750;
+      letter-spacing:.035em;
+    }
+    .intro-explore{
+      display:block;width:100%;min-height:48px;
+      margin-top:24px;padding:12px 14px;border:0;border-radius:7px;
+      background:var(--hotel);color:#fff;
+      font-size:13px;font-weight:750;letter-spacing:.035em;cursor:pointer;
+    }
+    @media(max-height:530px){
+      .intro-overlay{align-items:flex-start}
+    }
+    @media(min-width:800px){
+      .intro-overlay{left:50%;right:auto;width:580px;transform:translateX(-50%)}
+    }
+
+    #map{flex:1;min-height:0}
+
+    .place-marker{
+      width:36px;height:36px;border-radius:50%;
+      display:flex;align-items:center;justify-content:center;
+      border:3px solid #fff;
+      box-shadow:0 2px 10px rgba(0,0,0,.18);
+      cursor:pointer;
+      user-select:none;
+      -webkit-tap-highlight-color:transparent;
+      font-size:16px;
+      line-height:1;
+    }
+    .place-marker svg{width:22px;height:22px;display:block;flex:none;pointer-events:none}
+    .place-marker.hotel{background:var(--hotel);color:#fff}
+    .place-marker.food{background:var(--food);color:#2A1A0E}
+    .place-marker.cafe{background:var(--cafe);color:#fff}
+    .place-marker.bakery{background:var(--bakery);color:#fff}
+    .place-marker.bar{background:var(--bar);color:#2A1A0E}
+    .place-marker.spot{background:var(--spot);color:#2A1A0E}
+    .place-marker.spot.seongbukcheon-entrance{background:#F7E1E4;color:#2A1A0E}
+    .place-marker.shop{background:var(--shop);color:#fff}
+    .place-marker.transport{border-radius:10px;background:var(--transport);color:#fff}
+    .place-marker.experience{background:var(--experience);color:#2A1A0E}
+
+    .hotel-wrap{display:flex;align-items:center;gap:6px}
+    .hotel-label{
+      background:rgba(255,253,249,.97);
+      border:1px solid var(--line);
+      box-shadow:0 2px 8px rgba(0,0,0,.08);
+      border-radius:8px;
+      padding:5px 7px;
+      font-size:11px;
+      font-weight:850;
+      letter-spacing:.04em;
+      white-space:nowrap;
+    }
+
+    .booking-action:focus-visible{outline:2px solid #8E6551;outline-offset:3px}
+    .booking-action{
+      display:flex;align-items:center;justify-content:center;
+      width:100%;min-height:48px;margin:0 0 9px;padding:12px 15px;
+      border-radius:11px;background:var(--hotel);color:#fff;
+      font-size:14px;font-weight:800;text-align:center;text-decoration:none;
+      letter-spacing:.02em;
+    }
+    .booking-action[hidden]{display:none}
+    .sheet{
+      position:fixed;left:12px;right:12px;
+      bottom:max(12px,env(safe-area-inset-bottom));
+      max-height:calc(100dvh - 84px);
+      overflow-y:auto;
+      z-index:20;
+      background:rgba(255,253,249,.99);
+      border:1px solid var(--line);
+      border-radius:16px;
+      padding:16px;
+      box-shadow:0 12px 34px rgba(0,0,0,.18);
+      transform:translateY(calc(100% + 32px));
+      transition:transform .2s ease;
+    }
+    .sheet.open{transform:translateY(0)}
+    .photo-gallery{margin:0 -16px 14px;overflow:hidden;background:#E8E3DC;}
+    .photo-gallery[hidden],.photo-viewer[hidden]{display:none!important}
+    .reel-panel{margin:0 -16px 14px;padding:12px 16px;background:#F7F4EF;border-bottom:1px solid var(--line)}
+    .reel-panel[hidden],.reel-trigger[hidden],.reel-player[hidden]{display:none!important}
+    .reel-trigger{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;
+      padding:12px 14px;border:1px solid #CFC5B8;border-radius:10px;background:#fffaf3;
+      color:var(--hotel);font-size:13px;font-weight:800;cursor:pointer}
+    .reel-trigger:focus-visible,.reel-fallback:focus-visible{outline:2px solid #8E6551;outline-offset:3px}
+    .reel-play{display:inline-grid;place-items:center;width:28px;height:28px;flex:none;
+      border-radius:50%;background:var(--hotel);color:#fff;font-size:12px}
+    .reel-player{display:flex;justify-content:center;margin:0 0 9px}
+    .reel-player iframe{display:block;width:min(100%,360px);height:480px;border:0;border-radius:10px;
+      background:#fff}
+    .reel-fallback{display:block;margin:9px 0 0;text-align:center;font-size:12px;font-weight:700;
+      color:var(--hotel);text-decoration:underline;text-underline-offset:3px}
+    .photo-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;
+      scrollbar-width:none;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y}
+    .photo-track::-webkit-scrollbar{display:none}
+    .photo-slide{width:100%;min-width:100%;flex:0 0 100%;height:clamp(170px,30vh,220px);
+      padding:0;border:0;background:#ECE9E3;scroll-snap-align:start;cursor:zoom-in;display:block;overflow:hidden}
+    .photo-slide img{display:block;width:100%;height:100%;object-fit:cover}
+    .photo-caption-line{display:flex;align-items:center;justify-content:space-between;gap:12px;
+      background:var(--panel);padding:8px 12px;font-size:11px;color:var(--muted)}
+    .photo-caption{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+    .photo-count{font-weight:750;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--text)}
+    .photo-viewer{position:fixed;z-index:99;inset:0;background:rgba(18,18,18,.96);
+      display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:0}
+    .photo-viewer-header{width:100%;height:calc(62px + env(safe-area-inset-top));flex:none;
+      display:flex;align-items:center;justify-content:flex-end;
+      padding:env(safe-area-inset-top) 16px 0;background:#202020;
+      border-bottom:1px solid rgba(255,255,255,.12)}
+    .photo-viewer-stage{width:100%;flex:1;min-height:0;padding:12px;
+      display:flex;align-items:center;justify-content:center}
+    .photo-viewer img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+    .photo-viewer-close{width:44px;height:44px;flex:none;color:#fff;background:#383838;
+      border:1px solid rgba(255,255,255,.23);border-radius:50%;
+      font-size:26px;line-height:1;cursor:pointer}
+    .photo-viewer-close:focus-visible,.close:focus-visible{outline:2px solid #F4AE52;outline-offset:2px}
+    .photo-viewer-bottom{color:#fff;text-align:center;font-size:12px;margin:6px 12px 0;min-height:22px}
+    .photo-viewer-controls{display:flex;align-items:center;gap:18px;justify-content:center;
+      margin-top:6px;padding-bottom:calc(20px + env(safe-area-inset-bottom))}
+    .photo-viewer-controls button{background:rgba(255,255,255,.15);border:0;border-radius:9px;padding:8px 17px;color:#fff;font-size:18px;cursor:pointer}
+    .photo-viewer-controls button[hidden]{display:none}
+    .sheet-header{position:sticky;top:-16px;z-index:4;display:flex;align-items:center;
+      justify-content:flex-end;height:54px;margin:-16px -16px 0;padding:0 12px;
+      background:var(--panel);border-bottom:1px solid var(--line)}
+    /* Photo places and HOHE CITY share the compact close button.
+       Other photo-free places retain their separate top toolbar. */
+    .sheet:is(.has-photos,.hotel-place) .sheet-header{position:absolute;top:12px;right:12px;
+      z-index:5;width:auto;height:auto;margin:0;padding:0;
+      background:transparent;border:0}
+    .sheet.has-photos .photo-gallery{margin-top:-16px;border-radius:15px 15px 0 0}
+    .sheet:is(.has-photos,.hotel-place) .close{width:36px;height:36px;
+      background:rgba(24,24,24,.94);border:1px solid rgba(255,255,255,.78);
+      font-size:22px;box-shadow:0 2px 9px rgba(0,0,0,.35)}
+    .sheet:is(.has-photos,.hotel-place) .close::before{content:"";position:absolute;inset:-4px}
+    /* Preserve the spacing above the hotel title without the full-width toolbar. */
+    .sheet.hotel-place:not(.has-photos) .sheet-name{margin-top:56px}
+    .sheet-name{font-size:18px;font-weight:850}
+    .sheet-local{font-size:12px;color:var(--muted);margin-top:2px}
+    .place-tip{display:flex;align-items:flex-start;gap:8px;margin:-2px 0 14px;font-size:12px;line-height:1.5;color:var(--text)}
+    .place-tip[hidden]{display:none}
+    .place-tip-label{flex:none;display:inline-flex;align-items:center;justify-content:center;
+      border:1px solid #D8B991;background:#FBF3E7;color:#8B551F;
+      border-radius:5px;padding:2px 6px;font-size:10px;font-weight:850;letter-spacing:.06em}
+    .place-tip-text{min-width:0}
+    .sheet-desc{font-size:14px;color:var(--muted);margin:4px 0 14px}
+    .close{width:42px;height:42px;flex:none;border:0;border-radius:50%;
+      background:var(--hotel);color:#fff;font-size:26px;line-height:1;cursor:pointer}
+    .map-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    .map-actions[hidden]{display:none}
+    .directions{
+      width:100%;height:48px;border:0;border-radius:11px;
+      background:var(--text);color:#fff;
+      font-size:14px;font-weight:850;letter-spacing:.04em;
+      cursor:pointer;
+    }
+    .directions.secondary{
+      background:var(--panel);color:var(--text);
+      border:1px solid var(--line);
+    }
+    .hotel-note{font-size:12px;color:var(--muted)}
+    .hours-panel{
+      margin:0 0 14px;padding:11px 12px;
+      background:#F8F5EF;border:1px solid var(--line);border-radius:11px;
+      font-size:12px;
+    }
+    .hours-panel[hidden]{display:none}
+    .hours-today{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .hours-today-label{color:var(--muted);font-weight:650}
+    .hours-today-value{font-size:13px;font-weight:800;font-variant-numeric:tabular-nums;text-align:right}
+    .hours-panel details{margin-top:10px;border-top:1px solid var(--line);padding-top:9px}
+    .hours-panel summary{cursor:pointer;font-weight:750;list-style-position:inside}
+    .hours-weekly{display:grid;gap:6px;margin-top:10px}
+    .hour-row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .hour-row.today{font-weight:800}
+    .hour-row .time{font-variant-numeric:tabular-nums;text-align:right}
+    .hours-note{margin:9px 0 0;color:var(--muted);font-size:11px;line-height:1.4}
+    .bus-panel{margin:0 0 14px;padding:12px;background:#F1F5F7;border:1px solid #D8E1E8;border-radius:11px;font-size:12px}
+    .bus-panel[hidden]{display:none}
+    .bus-head{font-weight:800;font-size:13px;margin-bottom:9px}
+    .bus-times{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    .bus-time{padding:9px 10px;border:1px solid #D8E1E8;border-radius:9px;background:rgba(255,255,255,.75)}
+    .bus-time-label{display:block;color:var(--muted);font-size:11px}
+    .bus-time-value{display:block;font-size:19px;font-weight:850;font-variant-numeric:tabular-nums;margin-top:3px}
+    .bus-details{margin-top:9px;font-size:12px;line-height:1.55}
+    .bus-caution{color:var(--muted);font-size:11px;line-height:1.5;margin:8px 0 0}
+    .bus-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:9px}
+    .bus-links a{color:#275877;font-weight:750;text-decoration:underline;text-underline-offset:2px}
+    .bus-payment{border-top:1px solid #D8E1E8;margin-top:13px;padding-top:12px}
+    .bus-payment[hidden]{display:none}
+    .bus-payment-title{font-size:13px;font-weight:850;margin-bottom:8px}
+    .bus-payment-row{display:grid;grid-template-columns:1fr;gap:3px;margin:8px 0}
+    .bus-payment-label{font-size:11px;color:var(--muted)}
+    .bus-payment-value{font-weight:750;font-size:12px;line-height:1.5}
+    .bus-payment-yes{color:#236A4C}
+    .bus-payment-no{color:#A13F3F}
+    .bus-payment-note{font-size:11px;color:var(--muted);line-height:1.5;margin:7px 0 0}
+    .bus-payment-source{display:inline-block;margin-top:9px;font-size:11px;font-weight:750;color:#275877;text-decoration:underline;text-underline-offset:2px}
+    .hours-extras{font-size:11px;color:var(--muted);margin-top:5px;line-height:1.5}
+    .hours-extras[hidden]{display:none}
+
+    .maplibregl-ctrl-attrib{font-size:9px;opacity:.68}
+
+    @media(min-width:800px){
+      .app{max-width:580px;margin:0 auto;box-shadow:0 0 30px rgba(0,0,0,.08)}
+      .sheet{width:556px;left:50%;right:auto;transform:translate(-50%,calc(100% + 32px))}
+      .sheet.open{transform:translate(-50%,0)}
+    }
+  </style>
+  <link rel="stylesheet" href="./guide-filters.css">
+<style>
+body:not(.original) #filterSummary{display:none!important}
+body:not(.original):not(.B) .app>header{height:0;flex-basis:0;padding:0;border:0}
+body:not(.B):not(.original) .brand{display:none}
+body:not(.original):not(.B) .about-button{position:absolute;right:14px;bottom:102px;width:45px;height:45px;box-shadow:0 3px 12px #2a1a0e1c}
+body:not(.original):not(.B) .intro-overlay{top:0}
+.A #quickFilters,.C #quickFilters{top:14px}
+.A #quickFilters button[data-count]::after{content:attr(data-count);font-size:10px;opacity:.85}
+.B .app>header{height:40px;flex-basis:40px;border:0;padding:5px 14px 0}
+.B .brand{font-size:12px;letter-spacing:.16em}
+.B .brand span{display:none}
+.B .about-button{width:30px;height:30px;border:none;background:transparent}
+.B #quickFilters,.D #quickFilters,.E #quickFilters{position:relative;order:0;left:auto;transform:none;top:auto;max-width:none;width:100%;background:var(--bg);box-shadow:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:4px 10px 9px}
+.B #map,.D #map{order:1}
+.B #quickFilters button{border-radius:9px;min-height:36px}
+.C #quickFilters{padding:0;background:none;border:0;box-shadow:none;gap:5px;max-width:calc(100% - 16px)}
+.C #quickFilters button{border-radius:24px;background:var(--panel);box-shadow:0 2px 9px #30221529;border:1px solid #422a1212}
+.C #quickFilters button[aria-pressed=true]{background:var(--hotel)}
+.D #quickFilters{padding:0 8px;min-height:52px}
+.D #quickFilters button{background:none!important;color:#776d65;position:relative}
+.D #quickFilters button[aria-pressed=true],.D #quickFilters #filterBtn.is-filtered{color:var(--hotel);font-weight:800}
+.D #quickFilters button[aria-pressed=true]:after,.D #quickFilters #filterBtn.is-filtered:after{content:"";position:absolute;height:3px;border-radius:3px;background:var(--hotel);bottom:0;left:16%;right:16%}
+.D #filterBtn span{position:absolute;clip-path:inset(50%)}
+.D #quickFilters svg{width:20px}
+.E #quickFilters{background:var(--panel);padding:6px 7px 9px;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line)}
+.E #quickFilters button{flex-direction:column;min-height:51px;font-size:11.5px;gap:3px;color:#776d65;background:none}
+.E #quickFilters button[aria-pressed=true],.E #quickFilters #filterBtn.is-filtered{color:var(--hotel);background:#f1e9df}
+.E #quickFilters svg{width:21px;height:21px}
+.E .locate{bottom:110px}
+body.E:not(.original):not(.B) .about-button{bottom:167px}
+</style></head>
+
+<body class="A">
+<main class="app">
+  <header><div class="brand">HOHE CITY <span>LOCAL GUIDE</span></div><button type="button" class="about-button" id="aboutBtn" aria-label="About this guide" aria-controls="introOverlay" aria-haspopup="dialog" title="About this guide">ⓘ</button></header>
+  <div id="map"></div>
+  <nav id="quickFilters" hidden>
+    <button type="button" data-mode="all"></button>
+    <button type="button" data-mode="food"></button>
+    <button type="button" data-mode="coffee"></button>
+    <button type="button" data-mode="picks" id="picksBtn"></button>
+    <button type="button" id="filterBtn" aria-haspopup="dialog" aria-controls="filterDialog">
+      <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M2 6h3m4 0h9M2 14h9m4 0h3"/><circle cx="7" cy="6" r="2"/><circle cx="13" cy="14" r="2"/></svg>
+      <span></span>
+    </button>
+  </nav>
+  <div id="filterSummary" role="status" hidden></div>
+  <dialog id="filterDialog" aria-labelledby="filterTitle">
+    <div class="filter-head"><h2 id="filterTitle"></h2><button type="button" id="filterClose" autofocus>×</button></div>
+    <div id="filterBody"></div>
+    <div class="filter-foot"><button type="button" id="filterReset"></button><button type="button" id="filterApply" aria-live="polite"></button></div>
+  </dialog>
+  <button class="locate" id="locateBtn" type="button">
+    <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3"/><circle cx="12" cy="12" r="3" fill="currentColor" /></svg>
+  </button>
+</main>
+
+
+<div class="intro-overlay" id="introOverlay" hidden>
+  <section class="intro-dialog" role="dialog" aria-modal="true" aria-labelledby="introTitle" aria-describedby="introDesc introHelp">
+    <button type="button" class="intro-close" id="introClose" aria-label="Close introduction">×</button>
+    <h1 class="intro-title" id="introTitle">Discover Our Neighborhood</h1>
+    <p class="intro-paragraph" id="introDesc">Our hotel manager has selected the places on this map, focusing on spots popular with local residents.</p>
+    <div class="intro-divider" aria-hidden="true"></div>
+    <p class="intro-paragraph" id="introHelp">Our front desk can also help with restaurant reservations, online orders, and other travel questions.</p>
+    <div class="intro-phone-card">
+      <div class="intro-phone-heading">
+        <span class="intro-phone-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.09 5.18 2 2 0 0 1 5.08 3h3a2 2 0 0 1 2 1.72l.45 2.8a2 2 0 0 1-.57 1.72L8.2 11a16 16 0 0 0 4.8 4.8l1.76-1.76a2 2 0 0 1 1.72-.57l2.8.45A2 2 0 0 1 22 16.92Z"/></svg></span>
+        <div>
+          <strong class="intro-phone-title" id="introPhoneTitle">Need Help with Korean?</strong>
+          <p class="intro-phone-description" id="introPhoneDescription">Call our front desk if you need help communicating while you're out.</p>
+        </div>
+      </div>
+      <a class="intro-phone-link" id="introPhoneLink" href="tel:+821046472646" aria-label="Call Hohe City at +82 10-4647-2646">
+        <span>+82 10-4647-2646</span><span class="intro-phone-call" id="introPhoneCall">CALL ↗</span>
+      </a>
+    </div>
+    <button type="button" class="intro-explore" id="introExplore">EXPLORE THE MAP →</button>
+  </section>
+</div>
+
+<section class="sheet" id="sheet" aria-live="polite">
+  <div class="sheet-header">
+    <button class="close" type="button" aria-label="Close" id="closeBtn">×</button>
+  </div>
+  <div class="photo-gallery" id="photoGallery" hidden aria-label="Place photos">
+    <div class="photo-track" id="photoTrack"></div>
+    <div class="photo-caption-line">
+      <span class="photo-caption" id="photoCaption"></span>
+      <span class="photo-count" id="photoCount"></span>
+    </div>
+  </div>
+  <div class="reel-panel" id="reelPanel" hidden>
+    <button class="reel-trigger" id="reelTrigger" type="button">
+      <span class="reel-play" aria-hidden="true">▶</span><span id="reelTriggerText">Watch Reel</span>
+    </button>
+    <div class="reel-player" id="reelPlayer" hidden></div>
+    <a class="reel-fallback" id="reelLink" target="_blank" rel="noopener noreferrer">Open on Instagram ↗</a>
+  </div>
+  <div class="place-heading">
+    <div class="place-heading-copy">
+      <div class="place-title">
+        <div class="sheet-name" id="sheetName"></div>
+        <span class="hotel-pick-badge" id="hotelPickBadge" hidden></span>
+      </div>
+      <div class="sheet-local" id="sheetLocal"></div>
+      <div class="sheet-desc" id="sheetDesc"></div>
+    </div>
+      <div class="pilot-likes" id="pilotLikes" hidden>
+        <button class="pilot-like-button" id="pilotLikeButton" type="button" aria-pressed="false" aria-label="Recommend">
+          <span class="pilot-like-count" id="pilotLikeLabel" aria-hidden="true">–</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10v10M14 5v5h5a2 2 0 0 1 2 2.35l-1.1 6A2 2 0 0 1 18 20H5a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2h2l4-7a2 2 0 0 1 3 2Z"/></svg>
+          <span class="pilot-like-caption" id="pilotLikeCaption" aria-hidden="true">Recommend</span>
+        </button>
+      </div>
+  </div>
+  <div class="place-tip" id="placeTip" hidden>
+    <span class="place-tip-label" aria-hidden="true">TIP</span>
+    <span class="place-tip-text" id="placeTipText"></span>
+  </div>
+  <div class="hours-panel" id="hoursPanel" hidden>
+    <div class="hours-today">
+      <span class="hours-today-label" id="hoursTodayLabel"></span>
+      <strong class="hours-today-value" id="hoursTodayValue"></strong>
+    </div>
+    <div class="hours-extras" id="hoursExtras" hidden></div>
+    <details id="weeklyHoursDetails">
+      <summary id="weeklyHoursSummary"></summary>
+      <div class="hours-weekly" id="weeklyHoursRows"></div>
+    </details>
+    <p class="hours-note" id="hoursNote"></p>
+  </div>
+  <div class="bus-panel" id="busPanel" hidden>
+    <div class="bus-head" id="busHeading"></div>
+    <div class="bus-times">
+      <div class="bus-time"><span class="bus-time-label" id="busFirstLabel"></span><strong class="bus-time-value" id="busFirstValue"></strong></div>
+      <div class="bus-time"><span class="bus-time-label" id="busLastLabel"></span><strong class="bus-time-value" id="busLastValue"></strong></div>
+    </div>
+    <div class="bus-details" id="busDetails"></div>
+    <p class="bus-caution" id="busCaution"></p>
+    <section class="bus-payment" id="busPaymentPanel" hidden aria-label="Bus payment methods">
+      <div class="bus-payment-title" id="busPaymentTitle"></div>
+      <div class="bus-payment-row">
+        <span class="bus-payment-label" id="busPaymentCashLabel"></span>
+        <strong class="bus-payment-value bus-payment-yes" id="busPaymentCash"></strong>
+      </div>
+      <div class="bus-payment-row">
+        <span class="bus-payment-label" id="busPaymentTransitLabel"></span>
+        <strong class="bus-payment-value bus-payment-yes" id="busPaymentTransit"></strong>
+      </div>
+      <div class="bus-payment-row">
+        <span class="bus-payment-label" id="busPaymentCreditLabel"></span>
+        <strong class="bus-payment-value bus-payment-no" id="busPaymentCredit"></strong>
+      </div>
+      <p class="bus-payment-note" id="busPaymentWowpass"></p>
+      <p class="bus-payment-note" id="busPaymentCashNote"></p>
+      <a class="bus-payment-source" id="busPaymentSource" target="_blank" rel="noopener noreferrer"></a>
+    </section>
+    <div class="bus-links">
+      <a id="busTimetableLink" href="#" target="_blank" rel="noopener noreferrer"></a>
+      <a id="busOfficialLink" href="#" target="_blank" rel="noopener noreferrer"></a>
+    </div>
+  </div>
+  <a class="booking-action" id="bookingLink" hidden target="_blank" rel="noopener noreferrer"></a>
+  <div class="map-actions" id="mapActions">
+    <button class="directions" id="directionsBtn">NAVER MAP</button>
+    <button class="directions secondary" id="googleBtn">GOOGLE MAPS</button>
+  </div>
+  <div class="hotel-note" id="hotelNote" hidden>This is your hotel.</div>
+</section>
+
+<div class="photo-viewer" id="photoViewer" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <div class="photo-viewer-header">
+    <button class="photo-viewer-close" id="photoViewerClose" type="button" aria-label="Close photo">×</button>
+  </div>
+  <div class="photo-viewer-stage" id="photoViewerStage">
+    <img id="photoViewerImg" alt="">
+  </div>
+  <div class="photo-viewer-bottom" id="photoViewerCaption"></div>
+  <div class="photo-viewer-controls">
+    <button type="button" id="photoViewerPrev" aria-label="Previous photo">‹</button>
+    <span class="photo-count" id="photoViewerCount" style="color:#fff"></span>
+    <button type="button" id="photoViewerNext" aria-label="Next photo">›</button>
+  </div>
+</div>
+
+<script src="./guide-filters.js"></script>
+
+<script>
+let places = [];
+
+function detectLocale(){
+  const forced = new URLSearchParams(window.location.search).get("lang");
+  const raw = (forced || (navigator.languages && navigator.languages[0]) || navigator.language || "en").toLowerCase();
+
+  if(raw.startsWith("ja")) return "ja";
+  if(raw.startsWith("ko")) return "ko";
+  if(raw.startsWith("zh")){
+    if(raw.includes("tw") || raw.includes("hk") || raw.includes("mo") || raw.includes("hant")) return "zhHant";
+    return "zhHans";
+  }
+  return "en";
+}
+
+const locale = "ko";
+window.HOHEAnalytics?.init(locale);
+const htmlLang = {en:"en", ja:"ja", ko:"ko", zhHans:"zh-CN", zhHant:"zh-TW"}[locale] || "en";
+document.documentElement.lang = htmlLang;
+
+const ui = {
+  en:{
+    myLocation:"◎ MY LOCATION",
+    naver:"NAVER MAP",
+    google:"GOOGLE MAPS",
+    hotel:"This is your hotel.",
+    noLocation:"Location is not available on this device.",
+    allowLocation:"Please allow location access to show your position.",
+    loadError:"The local guide could not be loaded. Please try again."
+  },
+  ja:{
+    myLocation:"◎ 現在地",
+    naver:"NAVER MAP",
+    google:"GOOGLE MAPS",
+    hotel:"ここがホテルです。",
+    noLocation:"この端末では現在地を利用できません。",
+    allowLocation:"現在地の利用を許可してください。",
+    loadError:"ローカルガイドを読み込めませんでした。もう一度お試しください。"
+  },
+  zhHans:{
+    myLocation:"◎ 我的位置",
+    naver:"NAVER 地图",
+    google:"GOOGLE 地图",
+    hotel:"这里是您的酒店。",
+    noLocation:"此设备无法使用定位功能。",
+    allowLocation:"请允许定位权限以显示您的位置。",
+    loadError:"无法加载本地指南，请重试。"
+  },
+  zhHant:{
+    myLocation:"◎ 我的位置",
+    naver:"NAVER 地圖",
+    google:"GOOGLE 地圖",
+    hotel:"這裡是您的飯店。",
+    noLocation:"此裝置無法使用定位功能。",
+    allowLocation:"請允許定位權限以顯示您的位置。",
+    loadError:"無法載入周邊指南，請再試一次。"
+  },
+  ko:{
+    myLocation:"◎ 내 위치",
+    naver:"네이버 지도",
+    google:"구글 지도",
+    hotel:"여기가 호텔입니다.",
+    noLocation:"이 기기에서는 현재 위치를 사용할 수 없습니다.",
+    allowLocation:"현재 위치를 표시하려면 위치 권한을 허용해주세요.",
+    loadError:"주변 가이드를 불러오지 못했습니다. 다시 시도해주세요."
+  }
+}[locale];
+
+
+const experienceUi = {
+  en:{book:"BOOK THE EXPERIENCE ↗"},
+  ko:{book:"체험 예약하기 ↗"},
+  ja:{book:"体験を予約 ↗"},
+  zhHans:{book:"预约体验 ↗"},
+  zhHant:{book:"預約體驗 ↗"}
+}[locale];
+
+const introUi = {
+  en:{
+    title:"Discover Our Neighborhood",
+    description:"Our hotel manager has selected the places on this map, focusing on spots popular with local residents.",
+    help:"Our front desk can also help with restaurant reservations, online orders, and other travel questions.",
+    phoneTitle:"Need Help with Korean?",
+    phoneDescription:"Call our front desk if you need help communicating while you're out.",
+    call:"CALL ↗",callLabel:"Call Hohe City at +82 10-4647-2646",
+    explore:"EXPLORE THE MAP →",about:"About this guide",close:"Close introduction"
+  },
+  ko:{
+    title:"우리 동네를 만나보세요",
+    description:"호텔 매니저가 직접 선정한 장소들입니다. 지역 주민들이 즐겨 찾는 식당, 카페, 바 등을 중심으로 소개합니다.",
+    help:"식당 예약, 온라인 주문 등 여행 중 궁금한 점이 있다면 프런트에 문의해 주세요.",
+    phoneTitle:"한국어 소통에 도움이 필요하신가요?",
+    phoneDescription:"외출 중 한국어로 의사소통이 어렵다면 프런트에 전화해 주세요.",
+    call:"전화하기 ↗",callLabel:"호헤시티에 전화하기: +82 10-4647-2646",
+    explore:"지도 둘러보기 →",about:"가이드 소개",close:"소개창 닫기"
+  },
+  ja:{
+    title:"ホテル周辺を散策しよう",
+    description:"この地図には、ホテルのマネージャーが選んだ場所を掲載しています。地元の人がよく訪れる飲食店やカフェ、バーなどを中心にご紹介します。",
+    help:"レストランの予約やオンライン注文など、ご滞在中のお困りごとはフロントにご相談ください。",
+    phoneTitle:"韓国語でお困りですか？",
+    phoneDescription:"外出先で韓国語のやり取りにお困りの際は、フロントまでお電話ください。",
+    call:"電話する ↗",callLabel:"ホテルへ電話する：+82 10-4647-2646",
+    explore:"地図を見る →",about:"ガイドについて",close:"案内を閉じる"
+  },
+  zhHans:{
+    title:"探索酒店周边",
+    description:"地图上的地点由酒店经理挑选，主要介绍当地居民常去的餐厅、咖啡馆和酒吧等。",
+    help:"住宿期间如需餐厅预约、线上下单或其他旅行帮助，欢迎咨询前台。",
+    phoneTitle:"需要韩语沟通帮助吗？",
+    phoneDescription:"外出时如果遇到韩语沟通困难，可以致电酒店前台寻求帮助。",
+    call:"拨打电话 ↗",callLabel:"致电酒店：+82 10-4647-2646",
+    explore:"查看地图 →",about:"关于本指南",close:"关闭介绍"
+  },
+  zhHant:{
+    title:"探索飯店周邊",
+    description:"地圖上的地點由飯店經理挑選，主要介紹當地居民常去的餐廳、咖啡館和酒吧等。",
+    help:"住宿期間如需餐廳訂位、線上下單或其他旅遊協助，歡迎洽詢櫃檯。",
+    phoneTitle:"需要韓語溝通協助嗎？",
+    phoneDescription:"外出時若遇到韓語溝通困難，可以致電飯店櫃檯尋求協助。",
+    call:"撥打電話 ↗",callLabel:"致電飯店：+82 10-4647-2646",
+    explore:"查看地圖 →",about:"關於本指南",close:"關閉介紹"
+  }
+}[locale];
+
+// Operating hours are displayed in the place's local time (Asia/Seoul).
+const hoursUi = {
+  en:{today:"Today's hours",weekly:"View all opening hours",closed:"Closed",unknown:"Please confirm",nextDay:"next day",note:"Holiday hours may differ. Please check before visiting.",conflict:"Listed hours differ across sources. Please confirm before visiting.",breakTime:"Break",lastOrder:"Last order",days:["Mon","Tue","Wed","Thu","Fri","Sat","Sun"]},
+  ja:{today:"本日の営業時間",weekly:"曜日別の営業時間を見る",closed:"定休日",unknown:"要確認",nextDay:"翌日",note:"祝日などは営業時間が異なる場合があります。",conflict:"掲載サイトによって営業時間が異なります。来店前にご確認ください。",breakTime:"休憩時間",lastOrder:"ラストオーダー",days:["月","火","水","木","金","土","日"]},
+  zhHans:{today:"今日营业时间",weekly:"查看每周营业时间",closed:"休息",unknown:"请确认",nextDay:"次日",note:"节假日营业时间可能有所不同。",conflict:"各平台营业时间信息不一致，建议到店前再次确认。",breakTime:"休息时间",lastOrder:"最后点单",days:["周一","周二","周三","周四","周五","周六","周日"]},
+  zhHant:{today:"今日營業時間",weekly:"查看每週營業時間",closed:"公休",unknown:"請確認",nextDay:"隔日",note:"節假日營業時間可能有所不同。",conflict:"各平台營業時間不一致，建議到店前再次確認。",breakTime:"休息時間",lastOrder:"最後點餐",days:["週一","週二","週三","週四","週五","週六","週日"]},
+  ko:{today:"오늘 영업시간",weekly:"요일별 영업시간 보기",closed:"정기휴무",unknown:"확인 필요",nextDay:"익일",note:"공휴일 및 임시휴무에는 운영시간이 달라질 수 있습니다.",conflict:"플랫폼별 영업시간 정보가 달라 방문 전 재확인이 필요합니다.",breakTime:"브레이크타임",lastOrder:"라스트오더",days:["월","화","수","목","금","토","일"]}
+}[locale];
+
+const busUi = {
+  en:{heading:"Bus 6002 · Sinseol-dong stop (06008)",first:"First bus · from Cheongnyangni",last:"Last bus · from Cheongnyangni",unverified:"Check timetable",daily:"Daily",interval:"Frequency",minutes:"min",adult:"Adult",child:"Child",official:"Official 6002 timetable ↗",caution:"Times above are official departures from Cheongnyangni, NOT boarding times at Sinseol-dong. The bus arrives here later. Check the stop's arrival information before boarding."},
+  ja:{heading:"6002番 · 新設洞停留所 (06008)",first:"始発 · 清凉里駅発",last:"最終 · 清凉里駅発",unverified:"要確認",daily:"毎日",interval:"運行間隔",minutes:"分",adult:"大人",child:"子ども",official:"公式6002時刻表 ↗",caution:"上記は清凉里駅発の公式時刻です。新設洞停留所の乗車時刻ではなく、バスはその後に到着します。乗車前に停留所の到着情報をご確認ください。"},
+  zhHans:{heading:"6002路 · 新设洞站 (06008)",first:"首班车 · 清凉里始发",last:"末班车 · 清凉里始发",unverified:"请确认",daily:"每天",interval:"发车间隔",minutes:"分钟",adult:"成人",child:"儿童",official:"6002路官方时刻表 ↗",caution:"上述时间为清凉里站的官方发车时间，并非新设洞站的乘车时间。车辆稍后到达本站，请乘车前确认本站到站信息。"},
+  zhHant:{heading:"6002路 · 新設洞站 (06008)",first:"首班車 · 清涼里始發",last:"末班車 · 清涼里始發",unverified:"請確認",daily:"每天",interval:"發車間隔",minutes:"分鐘",adult:"成人",child:"兒童",official:"6002路官方時刻表 ↗",caution:"上述時間為清涼里站的官方發車時間，並非新設洞站的乘車時間。車輛稍後到達本站，搭乘前請確認本站到站資訊。"},
+  ko:{heading:"6002번 · 신설동역 정류장 (06008)",first:"첫차 · 청량리역 출발",last:"막차 · 청량리역 출발",unverified:"시간 확인 필요",daily:"매일",interval:"배차간격",minutes:"분",adult:"성인",child:"어린이",official:"6002 공식 시간표 ↗",caution:"위 시간은 청량리역 출발 기준 공식 시간입니다. 신설동역 탑승시간이 아니며, 버스는 신설동역에 이후 도착합니다. 탑승 전 신설동역 정류장 도착정보를 확인해 주세요."}
+}[locale];
+
+const busPaymentUi = {
+  en:{
+    heading:"Payment methods · To Incheon Airport",
+    cash:"Cash accepted",cashValue:"✓ KRW · USD · CNY · EUR · JPY",
+    transit:"Transportation card accepted",transitValue:"✓ T-money / WOWPASS (T-money function)",
+    credit:"Regular credit card (direct payment)",creditValue:"✕ Not accepted",
+    wowpass:"WOWPASS: the T-money balance must be topped up separately from the regular WOWPASS balance.",
+    change:"If you pay with a ₩50,000 bill, the driver may not have enough cash to give change. Please prepare smaller ₩10,000 or ₩5,000 bills. Foreign-currency exchange rates have not been confirmed.",
+    source:"Official payment information ↗"
+  },
+  ja:{
+    heading:"お支払い方法 · 仁川空港行き",
+    cash:"現金",cashValue:"✓ KRW · USD · CNY · EUR · JPY",
+    transit:"交通カード",transitValue:"✓ T-money / WOWPASS（T-money機能）",
+    credit:"一般のクレジットカード（直接決済）",creditValue:"✕ ご利用不可",
+    wowpass:"WOWPASSの交通カード残高（T-money）は、通常のWOWPASS残高とは別にチャージが必要です。",
+    change:"5万ウォン札で支払う場合、車内の釣り銭が不足し、お釣りをお渡しできないことがあります。できるだけ1万ウォン札・5千ウォン札などの小額紙幣をご用意ください。外貨の適用レートは未確認です。",
+    source:"運行会社のお支払い案内 ↗"
+  },
+  zhHans:{
+    heading:"付款方式 · 前往仁川机场",
+    cash:"可使用现金",cashValue:"✓ KRW · USD · CNY · EUR · JPY",
+    transit:"可使用交通卡",transitValue:"✓ T-money / WOWPASS（T-money功能）",
+    credit:"普通信用卡（直接刷卡付款）",creditValue:"✕ 不支持",
+    wowpass:"WOWPASS 的 T-money 交通卡余额需单独充值，与 WOWPASS 普通余额分开。",
+    change:"使用5万韩元纸币付款时，司机可能因零钱不足而无法找零。建议准备1万或5千韩元等小额纸币。外币适用汇率尚未确认。",
+    source:"运营公司官方付款说明 ↗"
+  },
+  zhHant:{
+    heading:"付款方式 · 前往仁川機場",
+    cash:"可使用現金",cashValue:"✓ KRW · USD · CNY · EUR · JPY",
+    transit:"可使用交通卡",transitValue:"✓ T-money / WOWPASS（T-money功能）",
+    credit:"一般信用卡（直接刷卡付款）",creditValue:"✕ 不接受",
+    wowpass:"WOWPASS 的 T-money 交通卡餘額須另外儲值，與 WOWPASS 一般餘額分開。",
+    change:"使用5萬韓元紙鈔付款時，司機可能因零錢不足而無法找零。建議準備1萬或5千韓元等小額紙鈔。外幣適用匯率尚未確認。",
+    source:"營運公司官方付款說明 ↗"
+  },
+  ko:{
+    heading:"결제수단 · 인천공항행",
+    cash:"현금 사용 가능",cashValue:"✓ 원화(KRW) · 달러(USD) · 위안(CNY) · 유로(EUR) · 엔화(JPY)",
+    transit:"교통카드 사용 가능",transitValue:"✓ 티머니 / WOWPASS의 티머니 기능",
+    credit:"일반 신용카드 직접 결제",creditValue:"✕ 불가",
+    wowpass:"WOWPASS는 일반 결제 잔액과 티머니 잔액이 다릅니다. 티머니 잔액을 별도로 충전해 주세요.",
+    change:"5만원권으로 결제할 경우 잔돈이 부족하면 거스름돈 지급이 어려울 수 있습니다. 가급적 1만원권·5천원권 등 소액권을 준비해 주세요. 외화 적용 환율은 아직 확인되지 않았습니다.",
+    source:"공항리무진 공식 결제 안내 ↗"
+  }
+}[locale];
+
+function primaryName(place){
+  if(locale === "ja") return place.jaName || place.enName || place.name;
+  if(locale === "zhHans") return place.zhHansName || place.enName || place.name;
+  if(locale === "zhHant") return place.zhHantName || place.enName || place.name;
+  if(locale === "ko") return place.name;
+  return place.enName || place.name;
+}
+
+function secondaryName(place){
+  if(locale === "ko"){
+    return place.enName && place.enName !== place.name ? place.enName : "";
+  }
+  return place.name;
+}
+
+function localizedDesc(place){
+  return (place.descs && (place.descs[locale] || place.descs.en)) || place.desc || "";
+}
+
+const map = new maplibregl.Map({
+  container:"map",
+  style:"https://tiles.openfreemap.org/styles/positron",
+  center:[127.026,37.576],
+  zoom:15.7,
+  attributionControl:true
+});
+map.dragRotate.disable();
+map.touchZoomRotate.disableRotation();
+
+const sheet = document.getElementById("sheet");
+const sheetName = document.getElementById("sheetName");
+const sheetLocal = document.getElementById("sheetLocal");
+const sheetDesc = document.getElementById("sheetDesc");
+const placeTip = document.getElementById("placeTip");
+const placeTipText = document.getElementById("placeTipText");
+const reelPanel = document.getElementById("reelPanel");
+const reelTrigger = document.getElementById("reelTrigger");
+const reelTriggerText = document.getElementById("reelTriggerText");
+const reelPlayer = document.getElementById("reelPlayer");
+const reelLink = document.getElementById("reelLink");
+const photoGallery = document.getElementById("photoGallery");
+const photoTrack = document.getElementById("photoTrack");
+const photoCaption = document.getElementById("photoCaption");
+const photoCount = document.getElementById("photoCount");
+const photoViewer = document.getElementById("photoViewer");
+const photoViewerImg = document.getElementById("photoViewerImg");
+const photoViewerCaption = document.getElementById("photoViewerCaption");
+const photoViewerCount = document.getElementById("photoViewerCount");
+const photoViewerPrev = document.getElementById("photoViewerPrev");
+const photoViewerNext = document.getElementById("photoViewerNext");
+const photoViewerClose = document.getElementById("photoViewerClose");
+const hoursPanel = document.getElementById("hoursPanel");
+const hoursTodayLabel = document.getElementById("hoursTodayLabel");
+const hoursTodayValue = document.getElementById("hoursTodayValue");
+const hoursExtras = document.getElementById("hoursExtras");
+const weeklyHoursDetails = document.getElementById("weeklyHoursDetails");
+const weeklyHoursSummary = document.getElementById("weeklyHoursSummary");
+const weeklyHoursRows = document.getElementById("weeklyHoursRows");
+const hoursNote = document.getElementById("hoursNote");
+const busPanel = document.getElementById("busPanel");
+const busHeading = document.getElementById("busHeading");
+const busFirstLabel = document.getElementById("busFirstLabel");
+const busLastLabel = document.getElementById("busLastLabel");
+const busFirstValue = document.getElementById("busFirstValue");
+const busLastValue = document.getElementById("busLastValue");
+const busDetails = document.getElementById("busDetails");
+const busCaution = document.getElementById("busCaution");
+const busTimetableLink = document.getElementById("busTimetableLink");
+const busOfficialLink = document.getElementById("busOfficialLink");
+const busPaymentPanel = document.getElementById("busPaymentPanel");
+const busPaymentTitle = document.getElementById("busPaymentTitle");
+const busPaymentCashLabel = document.getElementById("busPaymentCashLabel");
+const busPaymentCash = document.getElementById("busPaymentCash");
+const busPaymentTransitLabel = document.getElementById("busPaymentTransitLabel");
+const busPaymentTransit = document.getElementById("busPaymentTransit");
+const busPaymentCreditLabel = document.getElementById("busPaymentCreditLabel");
+const busPaymentCredit = document.getElementById("busPaymentCredit");
+const busPaymentWowpass = document.getElementById("busPaymentWowpass");
+const busPaymentCashNote = document.getElementById("busPaymentCashNote");
+const busPaymentSource = document.getElementById("busPaymentSource");
+const directionsBtn = document.getElementById("directionsBtn");
+const googleBtn = document.getElementById("googleBtn");
+const mapActions = document.getElementById("mapActions");
+const bookingLink = document.getElementById("bookingLink");
+const guideMarkers = new Map();
+const hotelNote = document.getElementById("hotelNote");
+
+const locateButton = document.getElementById("locateBtn");
+locateButton.title = ui.myLocation.replace(/^◎\s*/,"");
+locateButton.setAttribute("aria-label",locateButton.title);
+directionsBtn.textContent = ui.naver;
+googleBtn.textContent = ui.google;
+hotelNote.textContent = ui.hotel;
+
+const aboutBtn = document.getElementById("aboutBtn");
+const introOverlay = document.getElementById("introOverlay");
+const introClose = document.getElementById("introClose");
+const introExplore = document.getElementById("introExplore");
+const introStorageKey = "hohe-local-guide-intro-seen-v1";
+
+document.getElementById("introTitle").textContent = introUi.title;
+document.getElementById("introDesc").textContent = introUi.description;
+document.getElementById("introHelp").textContent = introUi.help;
+document.getElementById("introPhoneTitle").textContent = introUi.phoneTitle;
+document.getElementById("introPhoneDescription").textContent = introUi.phoneDescription;
+document.getElementById("introPhoneCall").textContent = introUi.call;
+document.getElementById("introPhoneLink").setAttribute("aria-label",introUi.callLabel);
+introExplore.textContent = introUi.explore;
+introClose.setAttribute("aria-label",introUi.close);
+aboutBtn.setAttribute("aria-label",introUi.about);
+aboutBtn.title = introUi.about;
+
+function showIntro(){
+  introOverlay.hidden = false;
+  introClose.focus({preventScroll:true});
+}
+function dismissIntro(){
+  if(introOverlay.hidden) return;
+  introOverlay.hidden = true;
+  try { localStorage.setItem(introStorageKey,"1"); } catch (_) {}
+  aboutBtn.focus({preventScroll:true});
+}
+aboutBtn.addEventListener("click",showIntro);
+introClose.addEventListener("click",dismissIntro);
+introExplore.addEventListener("click",dismissIntro);
+introOverlay.addEventListener("click",event=>{
+  if(event.target === introOverlay) dismissIntro();
+});
+introOverlay.addEventListener("keydown",event=>{
+  if(event.key === "Escape"){
+    event.preventDefault();
+    dismissIntro();
+  }
+  if(event.key === "Tab"){
+    const first = introClose;
+    const last = introExplore;
+    if(event.shiftKey && document.activeElement === first){
+      event.preventDefault();last.focus();
+    } else if(!event.shiftKey && document.activeElement === last){
+      event.preventDefault();first.focus();
+    }
+  }
+});
+const introQuery = new URLSearchParams("intro=0");
+let introSeen = false;
+try { introSeen = localStorage.getItem(introStorageKey) === "1"; } catch (_) {}
+if(introQuery.get("intro") === "1" ||
+   (!introSeen && introQuery.get("intro") !== "0" && introQuery.get("photoDemo") !== "1")){
+  showIntro();
+}
+
+const bounds = new maplibregl.LngLatBounds();
+let userMarker = null;
+
+function closeSheet(){ sheet.classList.remove("open"); resetReel(); }
+
+function renderHours(place){
+  const hours = place.hours;
+  hoursPanel.hidden = !hours;
+  if(!hours) return;
+
+  const keys = ["mon","tue","wed","thu","fri","sat","sun"];
+  const now = new Date();
+  const timeZone = hours.timeZone || "Asia/Seoul";
+  const todayKey = new Intl.DateTimeFormat("en-US", {
+    weekday:"short",timeZone
+  }).format(now).slice(0,3).toLowerCase();
+  const dayOfMonth = Number(new Intl.DateTimeFormat("en-US", {
+    day:"numeric",timeZone
+  }).format(now));
+  const monthlyClosed = hours.monthlyClosed;
+  const isMonthlyClosingDay = monthlyClosed
+    && todayKey === monthlyClosed.weekday
+    && Array.isArray(monthlyClosed.weeks)
+    && monthlyClosed.weeks.includes(Math.ceil(dayOfMonth / 7));
+
+  // Some heritage sites use different visitor hours by calendar month.
+  const currentMonth = new Intl.DateTimeFormat("en-US", {month:"numeric",timeZone}).format(now);
+  const weeklySchedule = (hours.weeklyByMonth && hours.weeklyByMonth[currentMonth]) || hours.weekly;
+  const formatted = key => {
+    const slots = weeklySchedule && weeklySchedule[key];
+    if(slots == null) return hoursUi.unknown;
+    return Array.isArray(slots) && slots.length ? slots.join(" / ").replace(/\s*\(\+1\)/g, " (" + hoursUi.nextDay + ")") : hoursUi.closed;
+  };
+
+  hoursTodayLabel.textContent = hoursUi.today;
+  hoursTodayValue.textContent = isMonthlyClosingDay ? hoursUi.closed : formatted(todayKey);
+  weeklyHoursSummary.textContent = hoursUi.weekly;
+  const extraParts = [];
+  if(hours.breakTime) extraParts.push(hoursUi.breakTime + ": " + hours.breakTime);
+  if(hours.lastOrder) extraParts.push(hoursUi.lastOrder + ": " + hours.lastOrder.replace(/\s*\(\+1\)/g, " (" + hoursUi.nextDay + ")"));
+  if(hours.specialHoursNotes){
+    const specialNote = hours.specialHoursNotes[locale] || hours.specialHoursNotes.en;
+    if(specialNote) extraParts.push(specialNote);
+  }
+  hoursExtras.textContent = extraParts.join(" · ");
+  hoursExtras.hidden = !extraParts.length;
+  hoursNote.textContent = hours.verification === "conflicting-sources" ? hoursUi.conflict : hoursUi.note;
+  weeklyHoursDetails.open = false;
+  weeklyHoursRows.replaceChildren();
+  keys.forEach((key,index)=>{
+    const row = document.createElement("div");
+    row.className = "hour-row" + (key === todayKey ? " today" : "");
+    const day = document.createElement("span");
+    day.textContent = hoursUi.days[index];
+    const time = document.createElement("span");
+    time.className = "time";
+    time.textContent = formatted(key);
+    row.append(day,time);
+    weeklyHoursRows.appendChild(row);
+  });
+}
+
+function renderBusSchedule(place){
+  const schedule = place.transport && place.transport.schedule;
+  busPanel.hidden = !schedule;
+  if(!schedule) return;
+  busHeading.textContent = busUi.heading;
+  busFirstLabel.textContent = busUi.first;
+  busLastLabel.textContent = busUi.last;
+  const origin = schedule.originSchedule;
+  busFirstValue.textContent = origin && origin.firstDeparture ? origin.firstDeparture : busUi.unverified;
+  busLastValue.textContent = origin && origin.lastDeparture ? origin.lastDeparture : busUi.unverified;
+  const range = schedule.approximateIntervalMinutes;
+  const intervalText = Array.isArray(range) && range.length === 2
+    ? range[0] + "–" + range[1] + " " + busUi.minutes : "";
+  const formatWon = amount => Number(amount).toLocaleString("en-US") + " KRW";
+  busDetails.textContent = [
+    busUi.daily,
+    busUi.interval + " ≈ " + intervalText,
+    busUi.adult + " " + formatWon(schedule.adultFareWon),
+    busUi.child + " " + formatWon(schedule.childFareWon)
+  ].filter(Boolean).join(" · ");
+  busCaution.textContent = busUi.caution;
+  busTimetableLink.hidden = true;
+  busTimetableLink.removeAttribute("href");
+  busOfficialLink.textContent = busUi.official;
+  busOfficialLink.href = schedule.officialRouteUrl;
+}
+
+function renderBusPayment(place){
+  const payment = place.transport && place.transport.payment;
+  busPaymentPanel.hidden = !payment;
+  if(!payment) return;
+  busPaymentTitle.textContent = busPaymentUi.heading;
+  busPaymentCashLabel.textContent = busPaymentUi.cash;
+  busPaymentCash.textContent = busPaymentUi.cashValue;
+  busPaymentTransitLabel.textContent = busPaymentUi.transit;
+  busPaymentTransit.textContent = busPaymentUi.transitValue;
+  busPaymentCreditLabel.textContent = busPaymentUi.credit;
+  busPaymentCredit.textContent = busPaymentUi.creditValue;
+  busPaymentWowpass.textContent = payment.wowpassRequiresSeparateTransitTopUp ? busPaymentUi.wowpass : "";
+  busPaymentCashNote.textContent = payment.cashHandling ? busPaymentUi.change : "";
+  busPaymentSource.textContent = busPaymentUi.source;
+  busPaymentSource.href = locale === "ko" ? payment.sources.operatorFaq : payment.sources.operatorEnglishFaq;
+}
+
+// Photos are optional for each place. Guests never see the layout demo unless ?photoDemo=1.
+const photoDemo = new URLSearchParams(window.location.search).get("photoDemo") === "1";
+let currentPhotos = [];
+let currentPhotoIndex = 0;
+let currentViewerIndex = 0;
+let lastPhotoTrigger = null;
+const photoUi = {
+  en:{sample:"LAYOUT DEMO · Not a real hotel photo",front:"Example: exterior image",entrance:"Example: entrance image",photo:"Place photo"},
+  ja:{sample:"表示サンプル · 実際のホテル写真ではありません",front:"サンプル：建物の外観",entrance:"サンプル：入口",photo:"施設の写真"},
+  zhHans:{sample:"界面示例 · 非酒店真实照片",front:"示例：建筑外观",entrance:"示例：入口",photo:"地点照片"},
+  zhHant:{sample:"版面示例 · 非飯店真實照片",front:"範例：建築外觀",entrance:"範例：入口",photo:"地點照片"},
+  ko:{sample:"사진 레이아웃 예시 · 실제 호텔 사진 아님",front:"예시: 건물 외관",entrance:"예시: 입구",photo:"장소 사진"}
+}[locale];
+
+function photoText(value,fallback=""){
+  if(typeof value === "string") return value;
+  if(!value || typeof value !== "object") return fallback;
+  return value[locale] || value.en || value.ko || fallback;
+}
+function demoPhoto(color,variant){
+  const svg='<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">' +
+    '<rect width="1000" height="560" fill="'+color+'"/>'+
+    '<rect x="100" y="65" width="800" height="430" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".45" stroke-width="4"/>'+
+    '<circle cx="500" cy="230" r="55" fill="none" stroke="#ffffff" stroke-width="7"/>'+
+    '<rect x="370" y="169" width="260" height="172" rx="18" fill="none" stroke="#ffffff" stroke-width="7"/>'+
+    '<circle cx="575" cy="196" r="14" fill="#ffffff"/>'+
+    '<text x="500" y="415" font-size="36" font-weight="700" fill="#ffffff" text-anchor="middle" font-family="sans-serif">PHOTO LAYOUT DEMO '+variant+'</text>'+
+    '</svg>';
+  return "data:image/svg+xml;charset=utf-8,"+encodeURIComponent(svg);
+}
+function getPhotos(place){
+  if(Array.isArray(place.photos) && place.photos.length){
+    return place.photos.filter(photo=>{
+      const u=photo && (photo.src || photo.url);
+      return typeof u === "string" && (/^https:\/\//.test(u) || /^(\/|\.\/|photos\/)(?!\/)/.test(u));
+    }).slice(0,10).map(photo=>({
+      src:photo.src || photo.url,
+      alt:photoText(photo.alt,primaryName(place)),
+      caption:photoText(photo.caption,"")
+    }));
+  }
+  if(photoDemo && place.category === "hotel"){
+    return [
+      {src:demoPhoto("#706A62","1"),alt:photoUi.sample,caption:photoUi.front+" · "+photoUi.sample},
+      {src:demoPhoto("#967A62","2"),alt:photoUi.sample,caption:photoUi.entrance+" · "+photoUi.sample}
+    ];
+  }
+  return [];
+}
+function updatePhotoMeta(index){
+  if(!currentPhotos.length)return;
+  currentPhotoIndex=Math.max(0,Math.min(index,currentPhotos.length-1));
+  photoCount.textContent=(currentPhotoIndex+1)+" / "+currentPhotos.length;
+  photoCaption.textContent=currentPhotos[currentPhotoIndex].caption || "";
+}
+// Instagram is loaded only when a guest taps Play; changing places or closing the sheet unloads it.
+const reelUi = {
+  en:{play:"WATCH REEL",open:"Open on Instagram ↗",title:"Instagram Reel about this place"},
+  ja:{play:"リールを見る",open:"Instagramで開く ↗",title:"このスポットのInstagramリール"},
+  zhHans:{play:"观看短视频",open:"在 Instagram 中打开 ↗",title:"此地点的 Instagram Reels 短视频"},
+  zhHant:{play:"觀看短影片",open:"在 Instagram 開啟 ↗",title:"此地點的 Instagram Reels 短影片"},
+  ko:{play:"릴스 보기",open:"인스타그램에서 열기 ↗",title:"이 장소의 인스타그램 릴스"}
+}[locale];
+let currentReelId = "";
+function resetReel(){
+  currentReelId = "";
+  reelPlayer.replaceChildren(); // Remove iframe to stop playback and external requests.
+  reelPlayer.hidden = true;
+  reelTrigger.hidden = false;
+  reelPanel.hidden = true;
+}
+function renderReel(place){
+  resetReel();
+  if(typeof place.instagramReelUrl !== "string")return;
+  let link;
+  try{link = new URL(place.instagramReelUrl)}catch{return}
+  if(link.protocol !== "https:" || !["www.instagram.com","instagram.com"].includes(link.hostname))return;
+  const match = link.pathname.match(/^\/reels?\/([A-Za-z0-9_-]{6,30})\/?$/);
+  if(!match)return;
+  currentReelId = match[1];
+  reelPanel.hidden = false;
+  reelTriggerText.textContent = reelUi.play;
+  reelLink.textContent = reelUi.open;
+  reelLink.href = "https://www.instagram.com/reel/" + currentReelId + "/";
+}
+reelTrigger.addEventListener("click",()=>{
+  if(!currentReelId)return;
+  const iframe = document.createElement("iframe");
+  iframe.src = "https://www.instagram.com/reel/" + currentReelId + "/embed/";
+  iframe.title = reelUi.title;
+  iframe.loading = "lazy";
+  iframe.referrerPolicy = "strict-origin-when-cross-origin";
+  iframe.setAttribute("allow","encrypted-media; fullscreen; picture-in-picture");
+  iframe.setAttribute("allowfullscreen","");
+  reelPlayer.replaceChildren(iframe);
+  reelPlayer.hidden = false;
+  reelTrigger.hidden = true;
+});
+function renderPhotos(place){
+  closePhotoViewer();
+  currentPhotos=getPhotos(place);
+  sheet.classList.toggle("has-photos",currentPhotos.length>0);
+  photoGallery.hidden=!currentPhotos.length;
+  photoTrack.replaceChildren();
+  if(!currentPhotos.length) return;
+  currentPhotos.forEach((photo,i)=>{
+    const button=document.createElement("button");
+    button.className="photo-slide";
+    button.type="button";
+    button.setAttribute("aria-label",photo.alt || photoUi.photo);
+    const img=document.createElement("img");
+    img.src=photo.src;
+    img.alt=photo.alt;
+    img.loading=i===0?"eager":"lazy";
+    img.decoding="async";
+    button.appendChild(img);
+    button.addEventListener("click",()=>openPhotoViewer(i,button));
+    photoTrack.appendChild(button);
+  });
+  photoTrack.scrollLeft=0;
+  updatePhotoMeta(0);
+}
+photoTrack.addEventListener("scroll",()=>{
+  if(!currentPhotos.length||!photoTrack.clientWidth)return;
+  updatePhotoMeta(Math.round(photoTrack.scrollLeft/photoTrack.clientWidth));
+},{passive:true});
+function updatePhotoViewer(){
+  const photo=currentPhotos[currentViewerIndex];
+  if(!photo)return;
+  photoViewerImg.src=photo.src;
+  photoViewerImg.alt=photo.alt;
+  photoViewerCaption.textContent=photo.caption;
+  photoViewerCount.textContent=(currentViewerIndex+1)+" / "+currentPhotos.length;
+  photoViewerPrev.hidden=currentPhotos.length<=1;
+  photoViewerNext.hidden=currentPhotos.length<=1;
+}
+function openPhotoViewer(index,trigger){
+  if(analyticsSelectedPlace) window.HOHEAnalytics?.photoOpen(analyticsSelectedPlace);
+  lastPhotoTrigger=trigger;
+  currentViewerIndex=index;
+  updatePhotoViewer();
+  photoViewer.hidden=false;
+  photoViewerClose.focus();
+}
+function closePhotoViewer(){
+  if(photoViewer.hidden)return;
+  photoViewer.hidden=true;
+  photoViewerImg.removeAttribute("src");
+  if(lastPhotoTrigger && lastPhotoTrigger.isConnected)lastPhotoTrigger.focus();
+  lastPhotoTrigger=null;
+}
+photoViewerClose.addEventListener("click",closePhotoViewer);
+photoViewerPrev.addEventListener("click",()=>{
+  currentViewerIndex=(currentViewerIndex-1+currentPhotos.length)%currentPhotos.length;
+  updatePhotoViewer();
+});
+photoViewerNext.addEventListener("click",()=>{
+  currentViewerIndex=(currentViewerIndex+1)%currentPhotos.length;
+  updatePhotoViewer();
+});
+photoViewer.addEventListener("click",e=>{if(e.target===photoViewer || e.target.id==="photoViewerStage")closePhotoViewer()});
+document.addEventListener("keydown",e=>{
+  if(photoViewer.hidden)return;
+  if(e.key==="Escape")closePhotoViewer();
+  else if(e.key==="ArrowLeft")photoViewerPrev.click();
+  else if(e.key==="ArrowRight")photoViewerNext.click();
+});
+
+let analyticsSelectedPlace = null;
+bookingLink.addEventListener("click",()=>{
+  if(analyticsSelectedPlace) window.HOHEAnalytics?.bookingOutbound(analyticsSelectedPlace);
+});
+
+
+const likePlaceId = ({lat,lng})=>"p-"+Math.round(lat*1e6)+"-"+Math.round(lng*1e6);
+const likeCopy = {
+  ko:["추천해요","추천 취소","불러오는 중","다시 시도","이 브라우저에서는 추천을 저장할 수 없어요."],
+  en:["Recommend","Remove recommendation","Loading","Try again","This browser cannot store your vote."],
+  ja:["おすすめ","おすすめを取り消す","読み込み中","再試行","このブラウザーでは保存できません。"],
+  zhHans:["推荐","取消推荐","加载中","重试","此浏览器无法保存点赞。"],
+  zhHant:["推薦","取消推薦","載入中","重試","此瀏覽器無法儲存按讚。"]
+}[locale];
+const likeBox=document.getElementById("pilotLikes");
+const likeButton=document.getElementById("pilotLikeButton");
+const likeCount=document.getElementById("pilotLikeLabel");
+document.getElementById("pilotLikeCaption").textContent=likeCopy[0];
+const likeKeyName="hohe-guide-voter-v1";
+let likeId="",likeState=null,likeSeq=0;
+function getLikeKey(create=false){
+  try {
+    let id=localStorage.getItem(likeKeyName);
+    if(!id&&create){
+      id=crypto.randomUUID();
+      localStorage.setItem(likeKeyName,id);
+    }
+    return id||null;
+  } catch { return null; }
+}
+function paintLike(message=""){
+  const count=likeState?.count;
+  likeCount.textContent=Number.isInteger(count)?String(count):"–";
+  likeButton.setAttribute("aria-pressed",String(!!likeState?.liked));
+  const name=message || ((likeState?.liked?likeCopy[1]:likeCopy[0])+
+    (Number.isInteger(count)?" ("+count+")":""));
+  likeButton.setAttribute("aria-label",name);
+  likeButton.title=name;
+}
+async function syncLike(next){
+  const place=likeId; if(!place)return;
+  const seq=++likeSeq;
+  const write=typeof next==="boolean";
+  const key=getLikeKey(write);
+  if(write&&!key){paintLike(likeCopy[4]);return;}
+  likeButton.disabled=true;
+  if(!likeState)paintLike(likeCopy[2]);
+  try{
+    const res=await fetch("/api/likes?place="+encodeURIComponent(place),{
+      cache:"no-store",method:write?"POST":"GET",
+      headers:write?{"Content-Type":"application/json"}:key?{"X-Hohe-Vote-Key":key}:{},
+      ...(write?{body:JSON.stringify({place,key,liked:next})}:{})
+    });
+    if(!res.ok)throw Error("request");
+    const state=await res.json();
+    if(!Number.isInteger(state.count)||state.count<0||typeof state.liked!=="boolean")throw Error("result");
+    if(seq===likeSeq){likeState=state;paintLike();}
+  }catch{
+    if(seq===likeSeq){likeState=null;paintLike(likeCopy[3]);}
+  }finally{
+    if(seq===likeSeq)likeButton.disabled=false;
+  }
+}
+function canRecommend(place){
+  return place.category !== "hotel" && place.category !== "transport";
+}
+function displayLike(place){
+  ++likeSeq; likeState=null;
+  likeId=canRecommend(place) ? likePlaceId(place) : "";
+  likeBox.hidden=!likeId;
+  if(likeId){paintLike(likeCopy[2]);void syncLike();}
+}
+likeButton.addEventListener("click",()=>void syncLike(likeState?!likeState.liked:undefined));
+window.addEventListener("focus",()=>{if(likeId&&!likeButton.disabled&&sheet.classList.contains("open"))void syncLike();});
+
+const hotelPickBadge = document.getElementById("hotelPickBadge");
+const hotelPickLabel = {
+  ko:"매니저 엄선",
+  en:"HOHE’s Favorites",
+  ja:"マネージャー厳選",
+  zhHans:"经理精选",
+  zhHant:"經理精選"
+}[locale];
+const hasHotelPick = place => likePlaceId(place) === "p-37575084-127026637";
+function displayHotelPick(place){
+  const isHotelPick = hasHotelPick(place);
+  hotelPickBadge.textContent = isHotelPick ? hotelPickLabel : "";
+  hotelPickBadge.hidden = !isHotelPick;
+}
+
+function openPlace(place){
+  displayLike(place);
+  displayHotelPick(place);
+  analyticsSelectedPlace = place;
+  window.HOHEAnalytics?.placeOpen(place);
+  sheet.classList.toggle("hotel-place",place.category==="hotel");
+  renderPhotos(place);
+  renderReel(place);
+  sheet.scrollTop=0;
+  sheetName.textContent = primaryName(place);
+  sheetLocal.textContent = place.category === "hotel" ? "" : secondaryName(place);
+  sheetDesc.textContent = localizedDesc(place);
+  const tip = place.tip && (place.tip[locale] || place.tip.en);
+  placeTip.hidden = !tip;
+  placeTipText.textContent = tip || "";
+  renderHours(place);
+  renderBusSchedule(place);
+  renderBusPayment(place);
+  const bookingUrl = typeof place.bookingUrl === "string" && /^https:\/\//.test(place.bookingUrl) ? place.bookingUrl : "";
+  bookingLink.hidden = !bookingUrl;
+  if(bookingUrl){
+    bookingLink.href = bookingUrl;
+    bookingLink.textContent = experienceUi.book;
+  }else{
+    bookingLink.removeAttribute("href");
+  }
+
+  if(place.category === "hotel"){
+    mapActions.hidden = true;
+    hotelNote.hidden = false;
+  }else{
+    mapActions.hidden = false;
+    hotelNote.hidden = true;
+    directionsBtn.onclick = () => openDirections(place);
+    googleBtn.onclick = () => openGoogleDirections(place);
+  }
+  sheet.classList.add("open");
+}
+
+function openDirections(place){
+  window.HOHEAnalytics?.mapOutbound(place,"naver");
+  if(place.naverUrl){
+    window.location.href = place.naverUrl;
+    return;
+  }
+
+  const naverWeb = `https://map.naver.com/p/search/${encodeURIComponent(place.name + " " + place.address)}`;
+  window.location.href = naverWeb;
+}
+
+function openGoogleDirections(place){
+  window.HOHEAnalytics?.mapOutbound(place,"google");
+  if(place.googleUrl){
+    window.location.href = place.googleUrl;
+    return;
+  }
+  const query = encodeURIComponent(`${place.name} ${place.address}`);
+  window.location.href = `https://www.google.com/maps/search/?api=1&query=${query}`;
+}
+
+// Approved category icons: Food/Cafe/Bar/Hotel A, Sightseeing B.
+const categoryIcons = {
+  "experience": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"6\" y=\"10\" width=\"12\" height=\"11\" rx=\"2\"/><path d=\"M10 10V7h4v3M9 3h6v4M9 16h6M12 13v6\"/></svg>",
+  "transport": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"5\" y=\"3\" width=\"14\" height=\"15\" rx=\"3\"/><path d=\"M5 11h14M8 7h3m2 0h3M7 18v3m10-3v3M8 15h.01M16 15h.01\"/></svg>",
+  "shop": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 8h16l-1.3 12H5.3L4 8Z\"/><path d=\"M9 9V6a3 3 0 0 1 6 0v3\"/></svg>",
+  "bar": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\">\n  <path d=\"m3 4 9 10 9-10H3Zm3.6 4h10.8M12 14v7M8 21h8\"/>\n</svg>",
+  "bakery": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M3.1 14.1C4.2 10.6 6.4 8.8 9 8.8 9.8 6.4 11.2 5 13 5s3.2 1.4 4 3.8c2.6 0 4.8 1.8 5.9 5.3.5 1.6-.1 3.7-1.6 4.3-1.6.7-3.1-.7-4.2-1.8-3.1 1.3-6.9 1.3-10 0-1 1.1-2.6 2.5-4.1 1.8-1.5-.6-2.1-2.7-1.6-4.3Z\"/><path d=\"M9 8.8c-1.2 2.6-1.8 5.5-1.9 7.8M17 8.8c.9 2.4 1.2 5.1.1 7.8\"/></svg>",
+  "cafe": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\">\n  <path d=\"M4 8h12v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V8Zm12 1h2a3 3 0 0 1 0 6h-2M3 21h16M7 3v2M12 3v2\"/>\n</svg>",
+  "food": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\">\n  <path d=\"M4 3v5a3 3 0 0 0 6 0V3M7 3v18M18 21v-8h-4V8a5 5 0 0 1 5-5v10\"/>\n</svg>",
+  "hotel": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\">\n  <path d=\"M3 6v15M21 21v-9a3 3 0 0 0-3-3h-6v8M3 17h18\"/><rect x=\"5\" y=\"9\" width=\"5\" height=\"5\" rx=\"1.5\"/>\n</svg>",
+  "spot": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 7h4l2-3h4l2 3h4a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1Z\"/><circle cx=\"12\" cy=\"13\" r=\"4\"/></svg>"
+};
+
+function categoryIcon(category){
+  return categoryIcons[category] || categoryIcons.spot;
+}
+
+function markerEl(place){
+  if(place.category === "hotel"){
+    const wrap = document.createElement("div");
+    wrap.className = "hotel-wrap";
+    wrap.setAttribute("aria-label", primaryName(place));
+    wrap.innerHTML = `<div class="place-marker hotel">${categoryIcon(place.category)}</div><div class="hotel-label">HOHE CITY</div>`;
+    wrap.addEventListener("click",(e)=>{e.stopPropagation();openPlace(place)});
+    return wrap;
+  }
+
+  const el = document.createElement("div");
+  el.className = `place-marker ${place.category}`;
+  if(place.category === "spot" && place.name === "성북천 입구") el.classList.add("seongbukcheon-entrance");
+  el.innerHTML = categoryIcon(place.category);
+  el.setAttribute("aria-label", `${primaryName(place)} ${place.name}`);
+  el.addEventListener("click",(e)=>{e.stopPropagation();openPlace(place)});
+  return el;
+}
+
+map.on("load", async ()=>{
+  try {
+    const response = await fetch("./places.json", { cache: "no-store" });
+    if (!response.ok) throw new Error("Could not load places.json");
+
+    const data = await response.json();
+    places = Array.isArray(data) ? data : data.places;
+
+    // These two shops occupy the same building. Keep their true coordinates,
+    // but separate the 36px icons by a few pixels so both remain tappable.
+    const overlappingMarkerOffsets = {
+      "젠틀몬스터 성수": [-21, 0],
+      "하우스 노웨어 서울": [21, 0]
+    };
+
+    places.forEach(place=>{
+      const marker = new maplibregl.Marker({
+        element: markerEl(place),
+        anchor: "center",
+        offset: overlappingMarkerOffsets[place.name] || [0, 0]
+      })
+        .setLngLat([place.lng,place.lat])
+        .addTo(map);
+      guideMarkers.set(place,marker.getElement());
+      if(place.category !== "experience") bounds.extend([place.lng,place.lat]);
+    });
+
+    if(places.length) initGuideFilters({
+      map, places, markers:guideMarkers, locale, hasHotelPick, hotelPickLabel,
+      closeSheet, openPlace, primaryName
+    });
+    if(photoDemo){
+      const demoHotel=places.find(place=>place.category==="hotel");
+      if(demoHotel)openPlace(demoHotel);
+    }
+    if (places.length) {
+      map.jumpTo({center:[127.026,37.5756],zoom:15.25});
+      paint();window.recenter=()=>map.jumpTo({center:[127.026,37.5756],zoom:15.25});
+    }
+  } catch (error) {
+    console.error(error);
+    alert(ui.loadError);
+  }
+});
+
+map.on("click", closeSheet);
+document.getElementById("closeBtn").addEventListener("click", closeSheet);
+
+document.getElementById("locateBtn").addEventListener("click",()=>{
+  if(!navigator.geolocation){
+    alert(ui.noLocation);
+    return;
+  }
+
+  navigator.geolocation.getCurrentPosition(
+    pos=>{
+      const lng = pos.coords.longitude;
+      const lat = pos.coords.latitude;
+
+      if(userMarker) userMarker.remove();
+
+      const dot = document.createElement("div");
+      dot.style.cssText =
+        "width:18px;height:18px;border-radius:50%;background:#2676D9;border:4px solid white;box-shadow:0 2px 10px rgba(0,0,0,.3)";
+
+      userMarker = new maplibregl.Marker({element:dot,anchor:"center"})
+        .setLngLat([lng,lat])
+        .addTo(map);
+
+      map.flyTo({center:[lng,lat],zoom:17,duration:600});
+      closeSheet();
+    },
+    ()=>alert(ui.allowLocation),
+    {enableHighAccuracy:true,timeout:8000,maximumAge:30000}
+  );
+});
+</script>
+<script>
+const bar=document.querySelector("#quickFilters"), picker=document.querySelector("#picksBtn");
+const icons=['<svg viewBox="0 0 24 24"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zm6-3v15m6-12v15"/></svg>',categoryIcon("food"),categoryIcon("cafe"),'<svg viewBox="0 0 24 24"><path d="M12 2Q13 11 22 12Q13 13 12 22Q11 13 2 12Q11 11 12 2Z"/></svg>'];
+function paint(){
+ if(bar.hidden)return;
+ const buttons=[...bar.querySelectorAll("[data-mode]")];
+ buttons.forEach((btn,i)=>{
+   btn.querySelector('svg')?.remove();
+   if(i===3)btn.textContent=document.body.className==='E'?'엄선':'✦ 엄선';
+   if(document.body.className==='E')btn.insertAdjacentHTML("afterbegin",icons[i]);
+   btn.removeAttribute("data-count");
+   if(i>0&&btn.getAttribute("aria-pressed")==="true")btn.dataset.count=[...document.querySelectorAll(".place-marker:not(.filtered-out)")].length;
+ });
+}
+window.changeLayout=mode=>{
+ document.body.className=mode;
+ paint();
+ requestAnimationFrame(()=>map.resize());
+};
+document.addEventListener("click",()=>requestAnimationFrame(paint));
+</script></body>
+</html>
