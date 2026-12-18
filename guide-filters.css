@@ -1,0 +1,73 @@
+/* Keep the map visible under a single compact row, including on narrow phones. */
+#quickFilters,#filterSummary,.locate {
+  position:absolute;z-index:9;background:var(--panel);color:var(--hotel);
+  box-shadow:0 3px 12px #2a1a0e1c;border:1px solid var(--line)
+}
+#quickFilters,#filterSummary {
+  left:50%;transform:translateX(-50%);max-width:calc(100% - 20px)
+}
+#quickFilters {
+  top:70px;width:430px;padding:3px;border-radius:16px;
+  display:grid;grid-template-columns:.72fr 1fr 1.22fr 1.2fr 1.26fr;gap:1px
+}
+#quickFilters[hidden],#filterSummary[hidden],#map .filtered-out{display:none!important}
+#quickFilters button,.locate,#filterDialog button {
+  border:0;background:transparent;cursor:pointer;color:inherit;font:inherit;font-weight:650
+}
+#quickFilters button,.locate {
+  display:flex;align-items:center;justify-content:center;gap:4px
+}
+#quickFilters button {
+  min-width:0;min-height:42px;border-radius:12px;padding:0 2px;
+  font-size:clamp(12px,3.32vw,14px);white-space:nowrap;letter-spacing:-.02em
+}
+#quickFilters button[aria-pressed=true],#filterDialog button[aria-pressed=true],
+#filterDialog #filterApply {color:#fff;background:var(--hotel);border-color:var(--hotel)}
+#quickFilters #filterBtn.is-filtered{background:#f7e6ce;color:#753617}
+#quickFilters svg,.locate svg {width:16px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round}
+#quickFilters button:focus-visible,#filterDialog button:focus-visible,.locate:focus-visible {
+  outline:2px solid var(--cafe);outline-offset:1px
+}
+#filterSummary {
+  top:126px;border-radius:14px;padding:6px 11px;font-size:12px;font-weight:650;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis
+}
+#filterSummary button {color:inherit;font:inherit;border:0;background:none;text-decoration:underline;cursor:pointer;padding:5px}
+button.locate {
+  right:max(14px,env(safe-area-inset-right));bottom:calc(44px + env(safe-area-inset-bottom));
+  width:46px;height:46px;border-radius:50%;background:var(--panel);border:1px solid var(--line)
+}
+.locate svg {width:23px}
+#filterDialog {
+  width:min(100%,480px);max-width:100%;max-height:min(86dvh,720px);
+  padding:0;margin:auto auto 0;border:0;border-radius:24px 24px 0 0;
+  background:var(--panel);color:var(--hotel);box-shadow:0 -4px 36px #2a1a0e20
+}
+#filterDialog[open]{display:flex;flex-direction:column}
+#filterDialog::backdrop{background:#21160d55}
+.filter-head,.filter-foot {display:flex;align-items:center;gap:10px;padding:10px 18px;flex:none}
+.filter-head {justify-content:space-between;border-bottom:1px solid var(--line)}
+.filter-head h2 {font-size:19px;letter-spacing:-.02em;margin:0}
+#filterDialog #filterClose {width:42px;height:42px;border-radius:50%;font-weight:400;font-size:26px;background:var(--bg)}
+#filterBody {padding:0 18px 20px;overflow-y:auto;overscroll-behavior:contain}
+#filterBody h3 {margin:20px 0 10px;font-size:14px}
+#filterBody section>div {display:flex;flex-wrap:wrap;gap:7px}
+#filterBody button {padding:9px 13px;min-height:42px;font-size:14px;border-radius:22px;border:1px solid #dcd3c7}
+#filterBody p {font-size:13px;color:#655749;line-height:1.5;margin:10px 0 0}
+.filter-foot {padding-bottom:calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+#filterDialog #filterApply {flex:1;min-height:48px;border-radius:14px;font-size:15px}
+#filterDialog #filterReset {min-height:44px;font-size:14px;padding:0 10px;text-decoration:underline}
+#filterDialog #filterApply:disabled {background:#e9e2d9;color:#63584d;cursor:default}
+@media(max-width:370px){
+  #quickFilters{max-width:calc(100% - 10px)}
+  #quickFilters button{font-size:11.5px;gap:2px}
+  #quickFilters svg{width:13px}
+  html[lang=ja] #filterBtn svg{display:none}
+}
+@media(min-width:600px){
+  #filterDialog{margin:auto;border-radius:24px}
+}
+@media(max-height:480px){
+  #filterDialog{max-height:98dvh}
+  .filter-head,.filter-foot{padding-block:4px}
+}

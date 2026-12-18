@@ -30,7 +30,6 @@
       font-size:12px;font-weight:750;line-height:1.35;white-space:nowrap;vertical-align:middle}
     .hotel-pick-badge::before{content:"";width:19px;height:23px;flex:none;
       background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 29'%3E%3Cpath fill='%2395483B' d='M5 15 2 28l5-3 3 4 2-11 2 11 3-4 5 3-3-13Z'/%3E%3Ccircle cx='12' cy='10.5' r='10' fill='%2395483B' stroke='%23fffdf9'/%3E%3Cpath fill='white' d='m12 3.7 1.97 4.1 4.53.64-3.28 3.17.79 4.51L12 14l-4.01 2.12.79-4.51L5.5 8.44l4.53-.64Z'/%3E%3C/svg%3E")}
-    #picksList .hotel-pick-badge{margin-top:5px}
     .hotel-pick-badge[hidden]{display:none}
     .pilot-likes{flex:0 0 auto}
     .pilot-likes[hidden]{display:none}
@@ -199,44 +198,7 @@
       white-space:nowrap;
     }
 
-    .locate{
-      position:absolute;right:12px;top:74px;z-index:9;
-      height:40px;
-      border:1px solid var(--line);
-      border-radius:11px;
-      background:rgba(255,253,249,.97);
-      color:var(--text);
-      font-weight:800;
-      font-size:12px;
-      padding:0 12px;
-      box-shadow:0 3px 12px rgba(0,0,0,.10);
-      cursor:pointer;
-    }
-
-    .picks-button{
-      position:absolute;left:12px;top:74px;z-index:9;
-      min-height:40px;border:1px solid var(--line);border-radius:11px;
-      background:rgba(255,253,249,.97);color:var(--text);
-      font-size:12px;font-weight:800;padding:0 12px;
-      box-shadow:0 3px 12px rgba(0,0,0,.10);cursor:pointer;
-    }
-    .picks-button[hidden]{display:none}
-    .picks-button:focus-visible,.booking-action:focus-visible{outline:2px solid #8E6551;outline-offset:3px}
-    #picks{width:min(420px,calc(100% - 24px));max-height:75dvh;padding:0;
-      border:1px solid var(--line);border-radius:18px;background:#fffdf9;color:var(--text)}
-    #picks::backdrop{background:rgba(37,27,20,.32)}
-    #picks header{display:flex;align-items:center;justify-content:space-between;
-      padding:8px 8px 8px 18px;position:sticky;top:0;background:#fffdf9}
-    #picks h2{font-size:17px;margin:0}
-    #picks button{background:transparent;color:inherit;border:0;cursor:pointer;min-height:44px}
-    #picksClose{font-size:24px;width:44px}
-    #picksStatus:not(:empty){padding:0 18px 12px;font-size:14px}
-    #picksStatus button{text-decoration:underline;font-weight:700}
-    #picksList button{display:block;width:100%;text-align:left;padding:14px 18px;
-      border-top:1px solid var(--line);font-size:15px;overflow-wrap:anywhere}
-    #picksList button:hover{background:#faf2e7}
-    #picksList strong{display:block}
-    #picksList .guest-count{display:inline-block;color:#85432e;font-size:13px;font-weight:700;margin:6px 12px 0 0}
+    .booking-action:focus-visible{outline:2px solid #8E6551;outline-offset:3px}
     .booking-action{
       display:flex;align-items:center;justify-content:center;
       width:100%;min-height:48px;margin:0 0 9px;padding:12px 15px;
@@ -390,19 +352,32 @@
       .sheet.open{transform:translate(-50%,0)}
     }
   </style>
+  <link rel="stylesheet" href="./guide-filters.css">
 </head>
 
 <body>
 <main class="app">
   <header><div class="brand">HOHE CITY <span>LOCAL GUIDE</span></div><button type="button" class="about-button" id="aboutBtn" aria-label="About this guide" aria-controls="introOverlay" aria-haspopup="dialog" title="About this guide">ⓘ</button></header>
   <div id="map"></div>
-  <button type="button" class="picks-button" id="picksBtn" aria-haspopup="dialog" hidden></button>
-  <dialog id="picks" aria-labelledby="picksTitle">
-    <header><h2 id="picksTitle"></h2><button type="button" id="picksClose">×</button></header>
-    <div id="picksStatus" role="status"></div>
-    <div id="picksList"></div>
+  <nav id="quickFilters" hidden>
+    <button type="button" data-mode="all"></button>
+    <button type="button" data-mode="food"></button>
+    <button type="button" data-mode="coffee"></button>
+    <button type="button" data-mode="picks" id="picksBtn"></button>
+    <button type="button" id="filterBtn" aria-haspopup="dialog" aria-controls="filterDialog">
+      <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M2 6h3m4 0h9M2 14h9m4 0h3"/><circle cx="7" cy="6" r="2"/><circle cx="13" cy="14" r="2"/></svg>
+      <span></span>
+    </button>
+  </nav>
+  <div id="filterSummary" role="status" hidden></div>
+  <dialog id="filterDialog" aria-labelledby="filterTitle">
+    <div class="filter-head"><h2 id="filterTitle"></h2><button type="button" id="filterClose" autofocus>×</button></div>
+    <div id="filterBody"></div>
+    <div class="filter-foot"><button type="button" id="filterReset"></button><button type="button" id="filterApply" aria-live="polite"></button></div>
   </dialog>
-  <button class="locate" id="locateBtn">◎ MY LOCATION</button>
+  <button class="locate" id="locateBtn" type="button">
+    <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3"/><circle cx="12" cy="12" r="3" fill="currentColor" /></svg>
+  </button>
 </main>
 
 
@@ -534,6 +509,7 @@
   </div>
 </div>
 
+<script src="./guide-filters.js"></script>
 <script src="./analytics.js?v=anon1216"></script>
 <script>
 let places = [];
@@ -810,21 +786,15 @@ const directionsBtn = document.getElementById("directionsBtn");
 const googleBtn = document.getElementById("googleBtn");
 const mapActions = document.getElementById("mapActions");
 const bookingLink = document.getElementById("bookingLink");
-const picksBtn = document.getElementById("picksBtn");
+const guideMarkers = new Map();
 const hotelNote = document.getElementById("hotelNote");
 
-document.getElementById("locateBtn").textContent = ui.myLocation;
+const locateButton = document.getElementById("locateBtn");
+locateButton.title = ui.myLocation.replace(/^◎\s*/,"");
+locateButton.setAttribute("aria-label",locateButton.title);
 directionsBtn.textContent = ui.naver;
 googleBtn.textContent = ui.google;
 hotelNote.textContent = ui.hotel;
-const picksCopy = {
-  ko:["추천","손님 추천","아직 추천 장소가 없어요.","손님 추천을 불러오지 못했어요.","닫기"],
-  en:["Picks","Guest votes","No recommendations yet.","Couldn’t load guest votes.","Close"],
-  ja:["おすすめ","ゲストのおすすめ","まだおすすめの場所はありません。","ゲストのおすすめを読み込めませんでした。","閉じる"],
-  zhHans:["推荐","客人推荐","暂无推荐地点。","无法加载客人推荐。","关闭"],
-  zhHant:["推薦","旅客推薦","暫無推薦地點。","無法載入旅客推薦。","關閉"]
-}[locale];
-picksBtn.textContent = "✦ "+picksCopy[0];
 
 const aboutBtn = document.getElementById("aboutBtn");
 const introOverlay = document.getElementById("introOverlay");
@@ -1234,11 +1204,11 @@ window.addEventListener("focus",()=>{if(likeId&&!likeButton.disabled&&sheet.clas
 
 const hotelPickBadge = document.getElementById("hotelPickBadge");
 const hotelPickLabel = {
-  ko:"호헤시티 추천",
-  en:"Hohe City Pick",
-  ja:"ホヘシティのおすすめ",
-  zhHans:"Hohe City 推荐",
-  zhHant:"Hohe City 推薦"
+  ko:"매니저 엄선",
+  en:"HOHE’s Favorites",
+  ja:"マネージャー厳選",
+  zhHans:"经理精选",
+  zhHant:"經理精選"
 }[locale];
 const hasHotelPick = place => likePlaceId(place) === "p-37575084-127026637";
 function displayHotelPick(place){
@@ -1359,17 +1329,21 @@ map.on("load", async ()=>{
     };
 
     places.forEach(place=>{
-      new maplibregl.Marker({
+      const marker = new maplibregl.Marker({
         element: markerEl(place),
         anchor: "center",
         offset: overlappingMarkerOffsets[place.name] || [0, 0]
       })
         .setLngLat([place.lng,place.lat])
         .addTo(map);
+      guideMarkers.set(place,marker.getElement());
       if(place.category !== "experience") bounds.extend([place.lng,place.lat]);
     });
 
-    picksBtn.hidden = !places.length;
+    if(places.length) initGuideFilters({
+      map, places, markers:guideMarkers, locale, hasHotelPick, hotelPickLabel,
+      closeSheet, openPlace, primaryName
+    });
     if(photoDemo){
       const demoHotel=places.find(place=>place.category==="hotel");
       if(demoHotel)openPlace(demoHotel);
@@ -1386,84 +1360,6 @@ map.on("load", async ()=>{
     alert(ui.loadError);
   }
 });
-
-const picks = document.getElementById("picks");
-const picksList = document.getElementById("picksList");
-const picksStatus = document.getElementById("picksStatus");
-const picksClose = document.getElementById("picksClose");
-document.getElementById("picksTitle").textContent = picksCopy[0];
-picksClose.setAttribute("aria-label",picksCopy[4]);
-picksClose.onclick = ()=>picks.close();
-picks.onclick = event=>{ if(event.target===picks) picks.close(); };
-
-function renderPicks(counts){
-  picksList.replaceChildren();
-  for(const place of places){
-    if(!canRecommend(place)) continue;
-    const count = counts[likePlaceId(place)];
-    if(!count && !hasHotelPick(place)) continue;
-    const row = document.createElement("button");
-    row.type = "button";
-    const name = document.createElement("strong");
-    name.textContent = primaryName(place);
-    row.append(name);
-    if(count){
-      const votes = document.createElement("span");
-      votes.className = "guest-count";
-      votes.textContent = picksCopy[1]+" "+count;
-      row.append(votes);
-    }
-    if(hasHotelPick(place)){
-      const badge = document.createElement("span");
-      badge.className = "hotel-pick-badge";
-      badge.textContent = hotelPickLabel;
-      row.append(badge);
-    }
-    row.onclick = ()=>{
-      picks.close();
-      map.flyTo({center:[place.lng,place.lat],zoom:16.4,duration:600});
-      openPlace(place);
-    };
-    picksList.append(row);
-  }
-}
-
-let picksRequest;
-picks.addEventListener("close",()=>picksRequest?.abort());
-async function loadPicks(){
-  picksRequest?.abort();
-  const request = picksRequest = new AbortController();
-  const timer = setTimeout(()=>request.abort(),10000);
-  picksStatus.textContent = likeCopy[2]+"…";
-  picksList.replaceChildren();
-  try {
-    const res = await fetch("/api/likes?summary=1",{cache:"no-store",signal:request.signal});
-    if(!res.ok) throw Error("summary");
-    const {counts} = await res.json();
-    if(!counts || typeof counts!=="object" || Array.isArray(counts) ||
-       Object.values(counts).some(n=>!Number.isSafeInteger(n)||n<0)) throw Error("counts");
-    if(request!==picksRequest || !picks.open) return;
-    renderPicks(counts);
-    picksStatus.textContent = picksList.childElementCount ? "" : picksCopy[2];
-  } catch {
-    if(request!==picksRequest || !picks.open) return;
-    renderPicks({});
-    picksStatus.textContent = picksCopy[3]+" ";
-    const retry = document.createElement("button");
-    retry.type = "button";
-    retry.textContent = likeCopy[3];
-    retry.onclick = loadPicks;
-    picksStatus.append(retry);
-  } finally {
-    clearTimeout(timer);
-  }
-}
-picksBtn.onclick = ()=>{
-  closeSheet();
-  picks.showModal();
-  picks.scrollTop = 0;
-  loadPicks();
-};
 
 map.on("click", closeSheet);
 document.getElementById("closeBtn").addEventListener("click", closeSheet);
