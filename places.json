@@ -11059,6 +11059,207 @@
         "sourceUrl": "https://naver.me/FgHDIDhz",
         "checkedDate": "2026-12-18"
       }
+    },
+    {
+      "name": "원할머니보쌈족발 본점",
+      "enName": "Won Grandma Bossam · Main Branch",
+      "jaName": "ウォンハルモニポッサム・チョッパル 本店",
+      "zhHansName": "Won Grandma 韩式包肉总店",
+      "zhHantName": "Won Grandma 韓式包肉總店",
+      "descs": {
+        "ko": "한돈 모둠보쌈 · 족발",
+        "en": "Bossam (sliced boiled pork) · Braised pig’s trotters",
+        "ja": "韓国産豚肉のポッサム盛り合わせ・豚足の醤油煮",
+        "zhHans": "韩式白切猪肉拼盘 · 酱猪蹄",
+        "zhHant": "韓式白切豬肉拼盤 · 滷豬腳"
+      },
+      "desc": "Bossam (sliced boiled pork) · Braised pig’s trotters",
+      "category": "food",
+      "lat": 37.5696375,
+      "lng": 127.0232031,
+      "address": "서울 중구 난계로 201 2층",
+      "icon": "🍴",
+      "naverUrl": "https://naver.me/F0z2mGnm",
+      "naverLinkStatus": "verified-share-link",
+      "googleUrl": "https://www.google.com/maps/place/WON-GRANDMA+BOSSAM+Original+store%28%E6%9C%AC+1975%29/data=!4m5!3m4!1s0x357ca348c78bf32f:0x362f13794754acfe!16s%2Fg%2F1tfw0zv5!19sChIJL_OLx0ijfDUR_qxUR3kTLzY!20s8Q99H29F%2BV74",
+      "googleLinkStatus": "verified-place-link",
+      "pinVerification": "google-maps-plus-code",
+      "pinSourceUrl": "https://www.google.com/maps/place/WON-GRANDMA+BOSSAM+Original+store%28%E6%9C%AC+1975%29/data=!4m5!3m4!1s0x357ca348c78bf32f:0x362f13794754acfe!16s%2Fg%2F1tfw0zv5!19sChIJL_OLx0ijfDUR_qxUR3kTLzY!20s8Q99H29F%2BV74",
+      "sourceUrl": "https://naver.me/F0z2mGnm",
+      "tip": {
+        "ko": "한돈 모둠보쌈을 주문하면 얇은 쌈떡이 함께 나와요. 보쌈 한 점과 무김치를 올려 돌돌 싸 드셔 보세요.",
+        "en": "Order the assorted bossam (한돈 모둠보쌈). Wrap a slice of pork and some radish kimchi in one of the thin rice cakes.",
+        "ja": "「한돈 모둠보쌈」には薄いお餅が付いてきます。豚肉と大根キムチをのせて、くるっと巻いてみてください。",
+        "zhHans": "点「한돈 모둠보쌈」会配薄年糕片。把一片猪肉和萝卜泡菜放在上面，卷起来一起吃。",
+        "zhHant": "點「한돈 모둠보쌈」會附薄年糕片。把一片豬肉和蘿蔔泡菜放在上面，捲起來一起吃。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "11:30–22:30"
+          ],
+          "tue": [
+            "11:30–22:30"
+          ],
+          "wed": [
+            "11:30–22:30"
+          ],
+          "thu": [
+            "11:30–22:30"
+          ],
+          "fri": [
+            "11:30–22:30"
+          ],
+          "sat": [
+            "11:00–22:30"
+          ],
+          "sun": [
+            "11:00–22:30"
+          ]
+        },
+        "sourceUrl": "https://naver.me/F0z2mGnm",
+        "checkedDate": "2026-12-18",
+        "lastOrder": "21:30"
+      }
+    },
+    {
+      "name": "나마스테 동묘점",
+      "enName": "Namaste · Dongmyo",
+      "jaName": "ナマステ 東廟店",
+      "zhHansName": "Namaste 东庙店",
+      "zhHantName": "Namaste 東廟店",
+      "descs": {
+        "ko": "인도·네팔 요리 · 치킨버터커리 · 팔락파니르",
+        "en": "Indian & Nepali food · Butter chicken · Spinach and paneer curry",
+        "ja": "インド・ネパール料理・バターチキンカレー・ほうれん草とチーズのカレー",
+        "zhHans": "印度和尼泊尔菜 · 黄油鸡肉咖喱 · 菠菜奶酪咖喱",
+        "zhHant": "印度與尼泊爾料理 · 奶油雞肉咖哩 · 菠菜起司咖哩"
+      },
+      "desc": "Indian & Nepali food · Butter chicken · Spinach and paneer curry",
+      "category": "food",
+      "lat": 37.5717125,
+      "lng": 127.0159531,
+      "address": "서울 종로구 지봉로 18 2층",
+      "icon": "🍴",
+      "naverUrl": "https://naver.me/FIf9h0oF",
+      "naverLinkStatus": "verified-share-link",
+      "googleUrl": "https://www.google.com/maps/place/%EB%82%98%EB%A7%88%EC%8A%A4%ED%85%8C+%EB%A0%88%EC%8A%A4%ED%86%A0%EB%9E%91+%EB%8F%99%EB%AC%98%EC%A0%90/data=!3m1!4b1!4m4!3m3!1s0x357ca3379d3f2e9b:0x5e2976d1984238ea!16s%2Fg%2F1tdgms7r!20s8Q99H2C8%2BM9P",
+      "googleLinkStatus": "verified-place-link",
+      "pinVerification": "google-maps-plus-code",
+      "pinSourceUrl": "https://www.google.com/maps/place/%EB%82%98%EB%A7%88%EC%8A%A4%ED%85%8C+%EB%A0%88%EC%8A%A4%ED%86%A0%EB%9E%91+%EB%8F%99%EB%AC%98%EC%A0%90/data=!3m1!4b1!4m4!3m3!1s0x357ca3379d3f2e9b:0x5e2976d1984238ea!16s%2Fg%2F1tdgms7r!20s8Q99H2C8%2BM9P",
+      "sourceUrl": "https://naver.me/FIf9h0oF",
+      "tip": {
+        "ko": "혼자라면 인디안탈리를 추천해요. 커리와 사모사가 한 접시에 나오고, 난과 밥 중 하나를 고를 수 있어요.",
+        "en": "Dining solo? Try the Indian thali. It comes with curry, a samosa and your choice of naan or rice.",
+        "ja": "お一人ならインディアンターリーがおすすめです。カレーとサモサに、ナンかライスを選べます。",
+        "zhHans": "一个人用餐推荐印度单人套餐（인디안탈리），配有咖喱和印度炸角，烤饼或米饭任选一种。",
+        "zhHant": "一個人用餐推薦印度個人套餐（인디안탈리），附咖哩和印度炸餃，烤餅或白飯任選一種。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "11:00–22:00"
+          ],
+          "tue": [
+            "11:00–22:00"
+          ],
+          "wed": [
+            "11:00–22:00"
+          ],
+          "thu": [
+            "11:00–22:00"
+          ],
+          "fri": [
+            "11:00–22:00"
+          ],
+          "sat": [
+            "11:00–22:00"
+          ],
+          "sun": [
+            "11:00–22:00"
+          ]
+        },
+        "sourceUrl": "https://naver.me/FIf9h0oF",
+        "checkedDate": "2026-12-18",
+        "lastOrder": "21:00"
+      }
+    },
+    {
+      "name": "옥천옥",
+      "enName": "Okcheonok",
+      "jaName": "オクチョノク",
+      "zhHansName": "Okcheonok 雪浓汤",
+      "zhHantName": "Okcheonok 雪濃湯",
+      "descs": {
+        "ko": "설렁탕 · 도가니탕 · 소고기 수육",
+        "en": "Seolleongtang (beef bone soup) · Beef knee cartilage soup · Sliced boiled beef",
+        "ja": "ソルロンタン・牛の膝軟骨スープ・ゆで牛肉",
+        "zhHans": "雪浓汤（牛骨汤）· 牛膝软骨汤 · 白切牛肉",
+        "zhHant": "雪濃湯（牛骨湯）· 牛膝軟骨湯 · 白切牛肉"
+      },
+      "desc": "Seolleongtang (beef bone soup) · Beef knee cartilage soup · Sliced boiled beef",
+      "category": "food",
+      "lat": 37.5725125,
+      "lng": 127.0269531,
+      "address": "서울 동대문구 하정로 16",
+      "icon": "🍴",
+      "naverUrl": "https://naver.me/FTXweO2j",
+      "naverLinkStatus": "verified-share-link",
+      "googleUrl": "https://www.google.com/maps/place/%EC%98%A5%EC%B2%9C%EC%98%A5/data=!3m1!4b1!4m4!3m3!1s0x357ca34f1a0d21bb:0x8faee6a5f703bbfa!16s%2Fg%2F1tsbk1dz!20s8Q99H2FG%2B2Q4",
+      "googleLinkStatus": "verified-place-link",
+      "pinVerification": "google-maps-plus-code",
+      "pinSourceUrl": "https://www.google.com/maps/place/%EC%98%A5%EC%B2%9C%EC%98%A5/data=!3m1!4b1!4m4!3m3!1s0x357ca34f1a0d21bb:0x8faee6a5f703bbfa!16s%2Fg%2F1tsbk1dz!20s8Q99H2FG%2B2Q4",
+      "sourceUrl": "https://naver.me/FTXweO2j",
+      "tip": {
+        "ko": "아침 7시부터 따뜻한 설렁탕을 드실 수 있어요. 국물을 먼저 맛보고 소금으로 조금씩 간을 맞춰 보세요.",
+        "en": "For an early breakfast, try the beef bone soup from 7 am. Taste the broth first, then add a little salt to your liking.",
+        "ja": "朝7時から温かいソルロンタンが楽しめます。まずはスープをひと口。お好みで塩を少しずつ加えてください。",
+        "zhHans": "早上7点就能喝到热腾腾的雪浓汤。先尝一口原汤，再按口味慢慢加盐。",
+        "zhHant": "早上7點就能喝到熱騰騰的雪濃湯。先嚐一口原湯，再依口味慢慢加鹽。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "07:00–15:00",
+            "17:00–21:00"
+          ],
+          "tue": [
+            "07:00–15:00",
+            "17:00–21:00"
+          ],
+          "wed": [
+            "07:00–15:00",
+            "17:00–21:00"
+          ],
+          "thu": [
+            "07:00–15:00",
+            "17:00–21:00"
+          ],
+          "fri": [
+            "07:00–15:00",
+            "17:00–21:00"
+          ],
+          "sat": [
+            "07:00–15:00",
+            "17:00–21:00"
+          ],
+          "sun": [
+            "07:00–15:00"
+          ]
+        },
+        "sourceUrl": "https://naver.me/FTXweO2j",
+        "checkedDate": "2026-12-18",
+        "specialHoursNotes": {
+          "ko": "2026년 12월 25일과 2027년 1월 1일은 휴무입니다.",
+          "en": "Closed on Dec 25, 2026 and Jan 1, 2027.",
+          "ja": "2026年12月25日と2027年1月1日は休業です。",
+          "zhHans": "2026年12月25日和2027年1月1日休息。",
+          "zhHant": "2026年12月25日及2027年1月1日公休。"
+        }
+      }
     }
   ]
 }
