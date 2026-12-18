@@ -10864,6 +10864,73 @@
           "zhHant": "週日最後點餐時間標為22:00，建議出發前確認最新營業時間。"
         }
       }
+    },
+    {
+      "name": "큰손분식당",
+      "enName": "Keunson Bunsikdang",
+      "jaName": "クンソンブンシクタン",
+      "zhHansName": "Keunson 亚洲小馆",
+      "zhHantName": "Keunson 亞洲小館",
+      "desc": "Shanghai-style stir-fried pork · Rice noodles · Gimbap",
+      "descs": {
+        "ko": "상하이 고기볶음 · 쌀국수 · 김밥",
+        "en": "Shanghai-style stir-fried pork · Rice noodles · Gimbap",
+        "ja": "上海風豚肉炒め・ライスヌードル・キンパ",
+        "zhHans": "上海风味炒猪肉 · 米粉 · 韩式紫菜包饭",
+        "zhHant": "上海風味炒豬肉 · 米粉 · 韓式紫菜包飯"
+      },
+      "category": "food",
+      "lat": 37.5777625,
+      "lng": 127.02529687,
+      "address": "서울 동대문구 한빛로 21 1층",
+      "icon": "🍴",
+      "naverUrl": "https://naver.me/GWi5BfRs",
+      "naverLinkStatus": "verified-share-link",
+      "googleUrl": "https://www.google.com/maps/place/%ED%81%B0%EC%86%90%EB%B6%84%EC%8B%9D%EB%8B%B9/data=!3m1!4b1!4m4!3m3!1s0x357cbd003e42616d:0x5bef9a3942e7106f!16s%2Fg%2F11yjpk4tsd!20s8Q99H2HG%2B443",
+      "googleLinkStatus": "verified-place-link",
+      "pinVerification": "google-maps-plus-code",
+      "pinSourceUrl": "https://www.google.com/maps/place/%ED%81%B0%EC%86%90%EB%B6%84%EC%8B%9D%EB%8B%B9/data=!3m1!4b1!4m4!3m3!1s0x357cbd003e42616d:0x5bef9a3942e7106f!16s%2Fg%2F11yjpk4tsd!20s8Q99H2HG%2B443",
+      "sourceUrl": "https://naver.me/GWi5BfRs",
+      "tip": {
+        "ko": "처음이라면 간장으로 볶은 돼지고기 요리 ‘상하이 고기볶음’을 추천해요. 둘이서 나눠 드신다면 통계란 김밥도 곁들여 보세요.",
+        "en": "Try the signature Shanghai-style pork stir-fried in soy sauce. If you’re sharing, add a roll of egg gimbap.",
+        "ja": "看板メニューは豚肉を醤油で炒めた「上海風豚肉炒め」。お二人なら、卵たっぷりのキンパも一緒にどうぞ。",
+        "zhHans": "推荐招牌的上海风味酱油炒猪肉。两个人一起吃的话，可以再点一份鸡蛋紫菜包饭。",
+        "zhHant": "推薦招牌的上海風味醬油炒豬肉。兩個人一起吃的話，可以再點一份雞蛋紫菜飯捲。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "11:00–15:00",
+            "17:00–20:30"
+          ],
+          "tue": [
+            "11:00–15:00",
+            "17:00–20:30"
+          ],
+          "wed": [
+            "11:00–15:00",
+            "17:00–20:30"
+          ],
+          "thu": [
+            "11:00–15:00",
+            "17:00–20:30"
+          ],
+          "fri": [
+            "11:00–15:00",
+            "17:00–20:30"
+          ],
+          "sat": [
+            "11:30–15:00",
+            "16:30–20:30"
+          ],
+          "sun": []
+        },
+        "sourceUrl": "https://naver.me/GWi5BfRs",
+        "checkedDate": "2026-12-18",
+        "lastOrder": "20:25"
+      }
     }
   ]
 }
