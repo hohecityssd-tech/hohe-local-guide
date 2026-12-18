@@ -10931,6 +10931,134 @@
         "checkedDate": "2026-12-18",
         "lastOrder": "20:25"
       }
+    },
+    {
+      "name": "고른햇살",
+      "enName": "Goreun Haetsal",
+      "jaName": "コルンヘッサル",
+      "zhHansName": "Goreun Haetsal 紫菜包饭",
+      "zhHantName": "Goreun Haetsal 紫菜飯捲",
+      "descs": {
+        "ko": "참치김밥 · 치즈라볶이",
+        "en": "Tuna gimbap · Spicy rice cakes with ramen and cheese",
+        "ja": "ツナキンパ・チーズラッポッキ",
+        "zhHans": "金枪鱼紫菜包饭 · 芝士辣炒年糕拉面",
+        "zhHant": "鮪魚紫菜飯捲 · 起司辣炒年糕拉麵"
+      },
+      "desc": "Tuna gimbap · Spicy rice cakes with ramen and cheese",
+      "category": "food",
+      "lat": 37.5870125,
+      "lng": 127.0294219,
+      "address": "서울 성북구 개운사길 14",
+      "icon": "🍴",
+      "naverUrl": "https://naver.me/FHlgRxzX",
+      "naverLinkStatus": "verified-share-link",
+      "googleUrl": "https://www.google.com/maps/place/%EA%B3%A0%EB%A5%B8%ED%96%87%EC%82%B4/data=!3m1!4b1!4m4!3m3!1s0x357cbcbb2dacf1b1:0xfd2b6ca7c5972c9d!16s%2Fg%2F1vwlm2cp!20s8Q99H2PH%2BRQ3",
+      "googleLinkStatus": "verified-place-link",
+      "pinVerification": "google-maps-plus-code",
+      "pinSourceUrl": "https://www.google.com/maps/place/%EA%B3%A0%EB%A5%B8%ED%96%87%EC%82%B4/data=!3m1!4b1!4m4!3m3!1s0x357cbcbb2dacf1b1:0xfd2b6ca7c5972c9d!16s%2Fg%2F1vwlm2cp!20s8Q99H2PH%2BRQ3",
+      "sourceUrl": "https://naver.me/FHlgRxzX",
+      "tip": {
+        "ko": "둘이서 참치김밥과 치즈라볶이를 하나씩 주문해 보세요. 김밥을 매콤한 라볶이 소스에 살짝 찍어 먹으면 맛있어요.",
+        "en": "For two, order a tuna gimbap and a cheese rabokki to share. Try dipping a slice of gimbap in the spicy sauce.",
+        "ja": "2人ならツナキンパとチーズラッポッキを1つずつ頼んでシェア。キンパをピリ辛のソースに少しつけてみてください。",
+        "zhHans": "两个人可以点一份金枪鱼紫菜包饭和一份芝士辣炒年糕拉面。试试把紫菜包饭蘸一点辣酱汁。",
+        "zhHant": "兩個人可以點一份鮪魚紫菜飯捲和一份起司辣炒年糕拉麵一起吃。試試把飯捲沾一點甜辣醬汁。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "06:00–22:30"
+          ],
+          "tue": [
+            "06:00–22:30"
+          ],
+          "wed": [
+            "06:00–22:30"
+          ],
+          "thu": [
+            "06:00–22:30"
+          ],
+          "fri": [
+            "06:00–22:30"
+          ],
+          "sat": [
+            "06:00–22:30"
+          ],
+          "sun": [
+            "06:00–22:30"
+          ]
+        },
+        "sourceUrl": "https://naver.me/FHlgRxzX",
+        "checkedDate": "2026-12-18"
+      }
+    },
+    {
+      "name": "이공김밥 안암본점",
+      "enName": "Igong Gimbap · Anam Main Branch",
+      "jaName": "イゴンキンパ 安岩本店",
+      "zhHansName": "Igong 紫菜包饭 安岩总店",
+      "zhHantName": "Igong 紫菜飯捲 安岩總店",
+      "descs": {
+        "ko": "참치폭탄김밥 · 제육김밥 · 더블돈가스김밥",
+        "en": "Gimbap with extra tuna, spicy pork or double pork cutlet",
+        "ja": "ツナたっぷりのキンパ・ピリ辛豚肉キンパ・ダブルとんかつキンパ",
+        "zhHans": "超多金枪鱼、辣炒猪肉或双层炸猪排紫菜包饭",
+        "zhHant": "滿滿鮪魚、辣炒豬肉或雙層炸豬排紫菜飯捲"
+      },
+      "desc": "Gimbap with extra tuna, spicy pork or double pork cutlet",
+      "category": "food",
+      "lat": 37.5823375,
+      "lng": 127.0284531,
+      "address": "서울 성북구 안암로 61-6 1층",
+      "icon": "🍴",
+      "naverUrl": "https://naver.me/FgHDIDhz",
+      "naverLinkStatus": "verified-share-link",
+      "googleUrl": "https://www.google.com/maps/place/%EC%9D%B4%EA%B3%B5%EA%B9%80%EB%B0%A5/data=!3m1!4b1!4m4!3m3!1s0x357cbd769e069939:0xcdc538fc848dcf32!16s%2Fg%2F11g046mgq4!20s8Q99H2JH%2BW9P",
+      "googleLinkStatus": "verified-place-link",
+      "pinVerification": "google-maps-plus-code",
+      "pinSourceUrl": "https://www.google.com/maps/place/%EC%9D%B4%EA%B3%B5%EA%B9%80%EB%B0%A5/data=!3m1!4b1!4m4!3m3!1s0x357cbd769e069939:0xcdc538fc848dcf32!16s%2Fg%2F11g046mgq4!20s8Q99H2JH%2BW9P",
+      "sourceUrl": "https://naver.me/FgHDIDhz",
+      "tip": {
+        "ko": "참치가 듬뿍 들어간 ‘참치폭탄김밥’이 대표 메뉴예요. 가볍게 드시고 싶다면 ‘작은참치김밥’을 골라 보세요.",
+        "en": "The signature roll is packed with tuna (참치폭탄김밥). For a lighter meal, look for the smaller tuna roll (작은참치김밥).",
+        "ja": "名物はツナがぎっしり詰まった「참치폭탄김밥」。軽めに食べたいときは小さめの「작은참치김밥」がおすすめです。",
+        "zhHans": "招牌「참치폭탄김밥」塞满了金枪鱼。想少吃一点，可以选小份的「작은참치김밥」。",
+        "zhHant": "招牌「참치폭탄김밥」包了滿滿的鮪魚。想吃少一點，可以選小份的「작은참치김밥」。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "09:30–14:30",
+            "16:00–20:40"
+          ],
+          "tue": [
+            "09:30–14:30",
+            "16:00–20:40"
+          ],
+          "wed": [
+            "09:30–14:30",
+            "16:00–20:40"
+          ],
+          "thu": [
+            "09:30–14:30",
+            "16:00–20:40"
+          ],
+          "fri": [],
+          "sat": [
+            "09:30–14:30",
+            "16:00–20:40"
+          ],
+          "sun": [
+            "09:30–14:30",
+            "16:00–20:40"
+          ]
+        },
+        "sourceUrl": "https://naver.me/FgHDIDhz",
+        "checkedDate": "2026-12-18"
+      }
     }
   ]
 }
