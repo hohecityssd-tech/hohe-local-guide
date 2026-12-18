@@ -498,7 +498,7 @@
   </div>
 </div>
 
-<script src="./guide-filters.js?v=bottom1"></script>
+<script src="./guide-filters.js?v=picks1218"></script>
 <script src="./analytics.js?v=anon1216"></script>
 <script>
 let places = [];
@@ -1199,7 +1199,7 @@ const hotelPickLabel = {
   zhHans:"经理精选",
   zhHant:"經理精選"
 }[locale];
-const hasHotelPick = place => likePlaceId(place) === "p-37575084-127026637";
+const hasHotelPick = place => place.hotelPick === true;
 function displayHotelPick(place){
   const isHotelPick = hasHotelPick(place);
   hotelPickBadge.textContent = isHotelPick ? hotelPickLabel : "";

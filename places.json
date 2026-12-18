@@ -151,7 +151,8 @@
         "ja": "スタッフが焼いてくれる骨付きサムギョプサルがおすすめ。夕方以降は待ち時間がある場合があります。",
         "zhHans": "推荐由店员帮忙烤制的带骨五花肉，晚餐时段可能需要排队。",
         "zhHant": "推薦由店員幫忙烤製的帶骨五花肉，晚餐時段可能需要排隊。"
-      }
+      },
+      "hotelPick": true
     },
     {
       "name": "엔드롱",
@@ -296,7 +297,8 @@
         "ja": "数々の大会で受賞歴のある実力派バリスタが営むカフェ。こだわりのコーヒーはもちろん、季節限定ドリンクもおすすめです。",
         "zhHans": "由多次在比赛中获奖的实力派咖啡师经营。推荐高水准的咖啡，也别错过季节限定饮品。",
         "zhHant": "由多次在比賽中獲獎的實力派咖啡師經營。推薦高水準的咖啡，也別錯過季節限定飲品。"
-      }
+      },
+      "hotelPick": true
     },
     {
       "name": "재벌국수",
@@ -1513,7 +1515,8 @@
             "zhHant": "프릳츠 장충점 · 照片 5"
           }
         }
-      ]
+      ],
+      "hotelPick": true
     },
     {
       "name": "성수동대림창고갤러리",
@@ -1771,7 +1774,8 @@
             "zhHant": "咖啡豆與掛耳咖啡陳列"
           }
         }
-      ]
+      ],
+      "hotelPick": true
     },
     {
       "name": "로우키 헤이그라운드점",
@@ -1978,7 +1982,8 @@
             "zhHant": "프릳츠 원서점 · 照片 2"
           }
         }
-      ]
+      ],
+      "hotelPick": true
     },
     {
       "name": "타일러",
@@ -5360,7 +5365,8 @@
           "zhHans": "较早资料曾标示周三休息，建议到店前确认最新营业日。",
           "zhHant": "較早資料曾標示週三休息，建議到店前確認最新營業日。"
         }
-      }
+      },
+      "hotelPick": true
     },
     {
       "name": "닷노트",
@@ -8222,7 +8228,8 @@
             "zhHant": "Hebe Coffee · 店內"
           }
         }
-      ]
+      ],
+      "hotelPick": true
     },
     {
       "name": "테라로사 청계광장점",
@@ -8921,7 +8928,8 @@
             "zhHant": "PEER COFFEE Seongsu · 入口"
           }
         }
-      ]
+      ],
+      "hotelPick": true
     },
     {
       "name": "결",
@@ -9252,7 +9260,8 @@
             "zhHant": "PONT Coffee Yongsan · 店內"
           }
         }
-      ]
+      ],
+      "hotelPick": true
     },
     {
       "name": "익선동 한옥거리",
@@ -9571,7 +9580,8 @@
         "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/woo-lae-oak",
         "checkedDate": "2026-11-16",
         "lastOrder": "20:20"
-      }
+      },
+      "hotelPick": true
     },
     {
       "name": "마복림할머니집",
@@ -10101,7 +10111,8 @@
           "zhHans": "米其林标示13:30结束营业，其他资料有15:00的说法，请提前确认。",
           "zhHant": "米其林標示13:30結束營業，其他資料有15:00的說法，請提前確認。"
         }
-      }
+      },
+      "hotelPick": true
     },
     {
       "name": "능동미나리 신용산점",
@@ -11121,7 +11132,8 @@
         "sourceUrl": "https://naver.me/F0z2mGnm",
         "checkedDate": "2026-12-18",
         "lastOrder": "21:30"
-      }
+      },
+      "hotelPick": true
     },
     {
       "name": "나마스테 동묘점",
@@ -11260,6 +11272,68 @@
           "zhHant": "2026年12月25日及2027年1月1日公休。"
         }
       }
+    },
+    {
+      "name": "언페이지",
+      "enName": "Unpage",
+      "jaName": "アンページ（Unpage）",
+      "zhHansName": "Unpage 汉南店",
+      "zhHantName": "Unpage 漢南店",
+      "descs": {
+        "ko": "스페셜티 필터커피 · 더블 라떼",
+        "en": "Specialty Filter Coffee · Double Latte",
+        "ja": "スペシャルティコーヒー・ダブルラテ",
+        "zhHans": "精品手冲咖啡 · 双倍拿铁",
+        "zhHant": "精品手沖咖啡 · 雙倍拿鐵"
+      },
+      "desc": "Specialty Filter Coffee · Double Latte",
+      "category": "cafe",
+      "lat": 37.5374414,
+      "lng": 127.0030306,
+      "address": "서울 용산구 한남대로27가길 13 2층",
+      "icon": "☕",
+      "naverUrl": "https://naver.me/FkaT2iJ5",
+      "naverLinkStatus": "verified-share-link",
+      "googleUrl": "https://www.google.com/maps/search/?api=1&query=Unpage&query_place_id=ChIJOW_uCQCjfDURWJx7Yz45UCw",
+      "googleLinkStatus": "verified-place-id",
+      "googleVerifiedAt": "2026-12-18",
+      "pinVerification": "roaster-route-map-center",
+      "pinSourceUrl": "https://roasterroute.com/ko/korea/unpage/",
+      "sourceUrl": "https://naver.me/FkaT2iJ5",
+      "tip": {
+        "ko": "2층 바에서 좋아하는 향이나 산미를 알려주세요. 여러 로스터리의 원두 중 취향에 맞는 필터커피를 추천받아 보세요.",
+        "en": "Head up to the bar on the second floor. Tell the barista which flavors you like and ask for a pour-over from one of the featured roasters.",
+        "ja": "2階のカウンターで好みの香りや酸味を伝えてみてください。複数のロースターの豆から、お好みに合う一杯を選んでもらえます。",
+        "zhHans": "到二楼吧台，告诉咖啡师你喜欢的香气和酸度，请他们从多家烘焙商的豆子中为你推荐一杯手冲咖啡。",
+        "zhHant": "到二樓吧台，告訴咖啡師你喜歡的香氣和酸度，請他們從多家烘豆坊的豆子中為你推薦一杯手沖咖啡。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [],
+          "tue": [
+            "11:00–18:00"
+          ],
+          "wed": [
+            "11:00–18:00"
+          ],
+          "thu": [
+            "11:00–18:00"
+          ],
+          "fri": [
+            "11:00–19:00"
+          ],
+          "sat": [
+            "11:00–19:00"
+          ],
+          "sun": [
+            "11:00–18:00"
+          ]
+        },
+        "sourceUrl": "https://naver.me/FkaT2iJ5",
+        "checkedDate": "2026-12-18"
+      },
+      "hotelPick": true
     }
   ]
 }
