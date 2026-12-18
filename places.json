@@ -1671,11 +1671,11 @@
       "pinVerification": "address-geocoded",
       "pinSourceUrl": "https://jusoga.com/b/1120011500103020016005045/",
       "tip": {
-        "ko": "커피 취향을 바리스타에게 알려주고 원두를 추천받아보세요. 핸드드립을 좋아한다면 특히 추천해요.",
-        "en": "Tell the barista your flavor preferences and ask for a bean recommendation—especially if you enjoy pour-over coffee.",
-        "ja": "好みの味をバリスタに伝えて豆を選んでもらいましょう。ハンドドリップ好きに特におすすめです。",
-        "zhHans": "告诉咖啡师你喜欢的风味，请他们推荐咖啡豆。尤其适合喜欢手冲的人。",
-        "zhHant": "告訴咖啡師你喜歡的風味，請他們推薦咖啡豆。尤其適合喜歡手沖的人。"
+        "ko": "아메리카노는 무난하지만, 이곳에서는 핸드드립 커피를 강력 추천해요. 바리스타에게 취향에 맞는 원두를 추천받아 보세요. 대기 시간이 길어질 수 있어요.",
+        "en": "The Americano is fine, but we highly recommend the pour-over here. Ask the barista to suggest beans that suit your taste. The wait can be long.",
+        "ja": "アメリカーノは無難な味ですが、ここではハンドドリップが断然おすすめです。バリスタに好みを伝えて、豆を選んでもらってみてください。待ち時間が長くなることもあります。",
+        "zhHans": "美式咖啡中规中矩，但我们强烈推荐这里的手冲咖啡。可以请咖啡师根据你的口味推荐咖啡豆。等候时间可能会比较长。",
+        "zhHant": "美式咖啡中規中矩，但我們強烈推薦這裡的手沖咖啡。可以請咖啡師依照你的口味推薦咖啡豆。等候時間可能會比較長。"
       },
       "hours": {
         "timeZone": "Asia/Seoul",
