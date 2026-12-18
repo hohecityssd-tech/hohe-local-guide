@@ -1418,7 +1418,7 @@ function paint(){
    if(i===3)btn.textContent=document.body.className==='E'?'엄선':'✦ 엄선';
    if(document.body.className==='E')btn.insertAdjacentHTML("afterbegin",icons[i]);
    btn.removeAttribute("data-count");
-   if(i>0&&btn.getAttribute("aria-pressed")==="true")btn.dataset.count=[...document.querySelectorAll(".place-marker:not(.filtered-out)")].length;
+   if(i>0&&btn.getAttribute("aria-pressed")==="true")btn.dataset.count=document.querySelector("#filterSummary").title.split(" · ").pop();
  });
 }
 window.changeLayout=mode=>{
