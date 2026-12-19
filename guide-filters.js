@@ -1,14 +1,27 @@
 // Categories are independent of the marker icon. Keep the canonical places.json names here.
 const guideFilterTags = {
+  hot: ["나정순할매쭈꾸미","용두동 쭈꾸미 본점","마복림할머니집","정면","유자유김치떡볶이 본점","비양지식당","효제루","철철복집","은주정","계림"],
+  mild: ["육전제면소","안목 성수","필동면옥","우래옥","오일제","계월","광화문국밥","옥천옥","동우설렁탕 본점","서령 본점","무교동 북어국집","애성회관","영춘옥","철철복집","교다이야","진주회관"],
+  groupMeal: ["신솔돈","육전식당 신설동본점","나정순할매쭈꾸미","동신곱창 신설동본점","미옥숯불구이","오팔식당 신설역점","용두동 쭈꾸미 본점","소문난성수감자탕","로코스비비큐 경리단길본점","달맞이광장바베큐 본점","마복림할머니집","바토스","금돼지식당","할매집","우육미","원할머니보쌈족발 본점","삼성통닭 본점","나그네파전","다로베 서울숲점","꿉당 성수점","홍연","은주정","계림"],
+  drinks: ["신솔돈","육전식당 신설동본점","나정순할매쭈꾸미","동신곱창 신설동본점","미옥숯불구이","용두동 쭈꾸미 본점","루루피피글루글루","로코스비비큐 경리단길본점","바토스","원조순희네빈대떡","금돼지식당","할매집","원할머니보쌈족발 본점","삼성통닭 본점","나그네파전","호반","세스크 멘슬","충무집","꿉당 성수점","부촌육회"],
+  light: ["재벌국수","오모 브런치 바","원조순희네빈대떡","큰손분식당","고른햇살","이공김밥 안암본점","킹수제만두","트라타 고대본점","프로마치 안암점"],
+  world: ["바토스","맷돌","호라파","나마스테 동묘점","트라타 고대본점"],
+  west: ["오모 브런치 바","루루피피글루글루","뇨끼룸","로코스비비큐 경리단길본점","쌤쌤쌤 용산점","프로마치 안암점","세스크 멘슬","다로베 서울숲점"],
+  cn: ["킹수제만두","효제루","홍연"],
+  jp: ["진작다이닝 성수점","백소정 안암본점","오레노 라멘 본점","교다이야","회현식당","헤키"],
+  offal: ["동신곱창 신설동본점","호반","부촌육회"],
+  pork: ["할매집","원할머니보쌈족발 본점"],
+  chicken: ["계월","삼성통닭 본점","계림"],
+  rice: ["비비밀","진작다이닝 성수점","오일제","회현식당","부촌육회"],
+  stew: ["오팔식당 신설역점","비양지식당","은주정","계림"],
+  soup: ["안목 성수","소문난성수감자탕","오일제","능동미나리 신용산점","계월","안암","할매집","광화문국밥","옥천옥","동우설렁탕 본점","어머니대성집","무교동 북어국집","애성회관","영춘옥","철철복집"],
   coffee: ["갗bar","오모 브런치 바","SOJI BREAD&COFFEE","힐즈앤유로파"],
   // Curated specialty brewing, not every cafe selling a filter coffee.
   drip: ["엔드롱","헤베커피","로우키 성수점","폰트 용산점","언페이지"],
   bbq: ["꿉당 성수점","은주정","신솔돈","육전식당 신설동본점","동신곱창 신설동본점","미옥숯불구이","오팔식당 신설역점","달맞이광장바베큐 본점","금돼지식당","우육미"],
   noodles: ["서령 본점","효제루","깡통만두","오레노 라멘 본점","교다이야","진주회관","재벌국수","육전제면소","필동면옥","우래옥","명동교자 본점","삼청동수제비","고사리 익스프레스 신당","정면","큰손분식당"],
-  soup: ["무교동 북어국집","애성회관","영춘옥","철철복집","은주정","계림","동우설렁탕 본점","비양지식당","어머니대성집","오팔식당 신설역점","안목 성수","소문난성수감자탕","오일제","능동미나리 신용산점","계월","안암","할매집","광화문국밥","옥천옥"],
   street: ["유자유김치떡볶이 본점","나그네파전","마복림할머니집","원조순희네빈대떡","큰손분식당","고른햇살","이공김밥 안암본점"],
   seafood: ["무교동 북어국집","충무집","효제루","철철복집","회현식당","나정순할매쭈꾸미","용두동 쭈꾸미 본점","진작다이닝 성수점"],
-  world: ["세스크 멘슬","다로베 서울숲점","효제루","홍연","오레노 라멘 본점","교다이야","회현식당","헤키","백소정 안암본점","트라타 고대본점","프로마치 안암점","킹수제만두","오모 브런치 바","루루피피글루글루","뇨끼룸","진작다이닝 성수점","로코스비비큐 경리단길본점","바토스","쌤쌤쌤 용산점","맷돌","호라파","나마스테 동묘점"],
   classics: ["호반","서령 본점","무교동 북어국집","충무집","애성회관","꿉당 성수점","깡통만두","영춘옥","철철복집","진주회관","부촌육회","은주정","계림","유자유김치떡볶이 본점","동우설렁탕 본점","비양지식당","삼성통닭 본점","나그네파전","어머니대성집","신솔돈","육전식당 신설동본점","비비밀","나정순할매쭈꾸미","오팔식당 신설역점","용두동 쭈꾸미 본점","소문난성수감자탕","필동면옥","우래옥","마복림할머니집","명동교자 본점","원조순희네빈대떡","삼청동수제비","금돼지식당","할매집","광화문국밥","원할머니보쌈족발 본점","이공김밥 안암본점","옥천옥"],
   solo: ["서령 본점","무교동 북어국집","애성회관","효제루","깡통만두","영춘옥","오레노 라멘 본점","교다이야","회현식당","진주회관","부촌육회","헤키","동우설렁탕 본점","백소정 안암본점","트라타 고대본점","프로마치 안암점","어머니대성집","킹수제만두","비비밀","재벌국수","육전제면소","안목 성수","소문난성수감자탕","필동면옥","명동교자 본점","고사리 익스프레스 신당","오일제","계월","정면","안암","광화문국밥","고른햇살","이공김밥 안암본점","나마스테 동묘점","옥천옥"],
   // Based on the guide's regular service windows. These are not open-now filters.
@@ -18,6 +31,27 @@ const guideFilterTags = {
 };
 
 const guideLabels = {
+  titleFood:["Restaurant filters","식당 필터","飲食店の絞り込み","餐厅筛选","餐廳篩選"],
+  less:["Less","접기","閉じる","收起","收合"],
+  expand:["More","더보기","もっと見る","更多","更多"],
+  taste:["Food preferences","음식 취향","味の好み","口味偏好","口味偏好"],
+  features:["Highlights","식당 특징","お店の特徴","餐厅特色","餐廳特色"],
+  occasion:["What kind of meal?","어떤 식사를 원하세요?","どんな食事にしますか？","想怎么吃？","想怎麼吃？"],
+  hot:["Spicy options","매운 메뉴","辛い料理あり","有辣菜","有辣菜"],
+  mild:["Mild options","맵지 않은 메뉴","辛くない料理あり","有不辣的菜","有不辣的菜"],
+  groupMeal:["Group dining","여럿이 함께","グループで","多人聚餐","多人聚餐"],
+  drinks:["With drinks","술과 함께","お酒と一緒に","小酌配餐","小酌配餐"],
+  light:["Light bite","가벼운 한 끼","軽めの食事","简餐","輕食"],
+  world:["Other cuisines","기타 세계음식","その他の各国料理","其他各国料理","其他各國料理"],
+  west:["Western","양식","洋食","西餐","西餐"],
+  cn:["Chinese","중식","中華料理","中餐","中式"],
+  jp:["Japanese","일식","日本料理","日料","日式"],
+  offal:["Raw beef, sundae & offal","육회·순대·내장","ユッケ・スンデ・ホルモン","生拌牛肉、血肠和内脏","生拌牛肉、血腸和內臟"],
+  pork:["Jokbal & bossam","족발·보쌈","豚足・ポッサム","猪蹄和包肉","豬腳和包肉"],
+  chicken:["Chicken","치킨·닭요리","鶏料理","鸡肉料理","雞肉料理"],
+  rice:["Rice & set meals","밥·정식","ご飯・定食","米饭和套餐","米飯和套餐"],
+  stew:["Stews & hot pots","찌개·전골","チゲ・鍋","炖菜和火锅","燉菜和火鍋"],
+  soup:["Soups","국밥·탕","スープ・クッパ","汤饭","湯飯"],
   all:["All","전체","すべて","全部","全部"],
   food:["Food","음식","グルメ","美食","美食"],
   coffee:["Coffee","커피","カフェ","咖啡","咖啡"],
@@ -34,10 +68,8 @@ const guideLabels = {
   menus:["Menu · Match any","메뉴 · 하나라도 해당","メニュー（いずれか）","菜品 · 符合任一项","餐點 · 符合任一項"],
   bbq:["Korean BBQ","한국식 고기구이","韓国焼肉","韩式烤肉","韓式烤肉"],
   noodles:["Noodles","면요리","麺料理","面食","麵食"],
-  soup:["Soup & Stew","국밥·탕·찌개","スープ・鍋","汤饭和炖锅","湯飯和鍋物"],
   street:["Street Food","분식·길거리 음식","屋台グルメ・軽食","街头小吃","街頭小吃"],
   seafood:["Seafood","해산물","海鮮","海鲜","海鮮"],
-  world:["International","세계음식","各国料理","各国料理","各國料理"],
   needs:["Preferences · Match all","조건 · 모두 해당","条件（すべて満たす）","偏好 · 符合所有条件","偏好 · 符合所有條件"],
   classics:["Korean Must-Try","한국 대표 음식","韓国の定番","韩国必吃","韓國必吃"],
   solo:["Solo Dining","혼밥","ひとりごはん","一人食","一人用餐"],
@@ -53,6 +85,22 @@ const guideLabels = {
 };
 
 function initGuideFilters({map, places, markers, locale, hasHotelPick, hotelPickLabel, closeSheet, categoryIcon}){
+  const style=document.createElement("style");
+  style.textContent=`
+#filterBody .mealTiles>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:16px}
+#filterBody .mealTiles h3{font-size:17px;margin:16px 0 12px}
+#filterBody .mealTiles button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;border-radius:13px;min-height:72px;padding:8px}
+#filterBody button[hidden]{display:none}
+#filterBody details{border-top:1px solid var(--line)}
+#filterBody summary{display:flex;align-items:center;justify-content:space-between;font-size:15px;font-weight:700;cursor:pointer;padding:15px 4px 15px 0;list-style:none}
+#filterBody summary::-webkit-details-marker{display:none}
+#filterBody summary:after{content:"";width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);margin:0 4px 4px}
+#filterBody details[open] summary:after{transform:rotate(225deg);margin-top:8px}
+#filterBody details section{padding-bottom:16px}
+#filterBody details+section{border-top:1px solid var(--line)}
+#filterBody details button{padding:8px 11px;min-height:40px}
+`;
+  document.head.append(style);
   const lang = ["en","ko","ja","zhHans","zhHant"].indexOf(locale);
   const label = key => guideLabels[key][lang] || guideLabels[key][0];
   const byId = id => document.getElementById(id);
@@ -60,8 +108,8 @@ function initGuideFilters({map, places, markers, locale, hasHotelPick, hotelPick
   const dialog = byId("filterDialog"), body = byId("filterBody");
   const more = byId("filterBtn"), apply = byId("filterApply");
   const categories = ["all","food","coffee","picks","bakery","bar","shop","spot","experience","transport","hotel"];
-  const menus = ["bbq","noodles","soup","street","seafood","world"];
-  const needs = ["classics","solo","breakfast","late","guides"];
+  const menus = ["bbq","noodles","soup","street","seafood","stew","rice","chicken","pork","offal","jp","cn","west","world"];
+  const needs = ["classics","solo","breakfast","late","guides","light","drinks","groupMeal","hot","mild"];
   const fresh = (mode="all") => ({mode, tags:[]});
   const tagged = (p,key) => guideFilterTags[key].includes(p.name);
   let active = fresh(), draft;
@@ -129,10 +177,14 @@ function initGuideFilters({map, places, markers, locale, hasHotelPick, hotelPick
     if(mode!=="all") revealNearest(matches);
   }
   function updateDraft(){
-    for(const btn of body.querySelectorAll("button")){
+    for(const btn of body.querySelectorAll("button[data-key]")){
       const key=btn.dataset.key;
       const selected=key===draft.mode || draft.tags.includes(key);
       btn.setAttribute("aria-pressed",String(selected));
+    }
+    for(const fold of body.querySelectorAll("details")){
+      const n=fold.querySelectorAll('[aria-pressed="true"]').length;
+      fold.firstElementChild.textContent=label(fold.dataset.title)+(n?" · "+n:"");
     }
     const count=results(draft).length;
     apply.textContent=count?label("show").replace("#",count):label("none");
@@ -153,7 +205,7 @@ function initGuideFilters({map, places, markers, locale, hasHotelPick, hotelPick
       btn.onclick=()=>{
         if(category){
           if(draft.mode===key) return;
-          draft=fresh(key);
+          draft=fresh(key);body.scrollTop=0;
           renderOptions();
           body.querySelector('[data-key="'+key+'"]').focus({preventScroll:true});
         }else{
@@ -165,18 +217,53 @@ function initGuideFilters({map, places, markers, locale, hasHotelPick, hotelPick
     }
     section.append(heading,row);
     body.append(section);
+    return section;
   }
   function renderOptions(){
     body.replaceChildren();
-    group("category",categories,true);
+    byId("filterTitle").textContent=label(draft.mode==="food"?"titleFood":"filter");
     if(draft.mode==="food"){
-      group("menus",menus);
-      group("needs",needs);
+      const tiles=group("occasion",["solo","breakfast","late","light","drinks","groupMeal"]);
+      tiles.className="mealTiles";
+      const paths=[
+        "M2 11h20a10 10 0 0 1-20 0M9 21h6M10 11l9-9M14 11l8-7",
+        "M2 17h20M5 21h14M6 17a6 6 0 0 1 12 0M12 3v3M3 8l2 2M21 8l-2 2",
+        "M10 2a10 10 0 1 0 12 12A9 9 0 0 1 10 2Z",
+        "M5 11C-3 2 27 2 19 11v10H5Z",
+        "M4 8h13v13H4ZM17 10h4v7h-4M8 12v5M13 12v5M4 8Q1 3 7 4Q10 0 13 4Q19 3 17 8",
+        "M9 7a3 3 0 1 0 6 0a3 3 0 1 0-6 0M6 21v-2a6 6 0 0 1 12 0v2ZM5 7a2 2 0 1 0 0 4M19 7a2 2 0 1 1 0 4M5 14q-4 0-4 6h2M19 14q4 0 4 6h-2"
+      ];
+      tiles.querySelectorAll("button").forEach((b,i)=>b.insertAdjacentHTML("afterbegin",'<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[i]+'"/></svg>'));
       const note=document.createElement("p");
       note.id="filterHours";
       note.textContent=label("note");
       body.append(note);
+      function fold(title,keys,open=false){
+        const d=document.createElement("details");
+        d.dataset.title=title;
+        d.open=open;
+        const head=document.createElement("summary");
+        const section=group(title,keys);
+        section.firstChild.remove();
+        d.append(head,section);
+        body.append(d);
+        return section.lastChild;
+      }
+      const row=fold("menus",menus,true);
+      const extra=Array.from(row.children).slice(5);
+      const toggle=document.createElement("button");
+      function expand(on){
+        for(const b of extra)b.hidden=!on;
+        toggle.textContent=on?label("less"):"+ "+label("expand");
+        toggle.setAttribute("aria-expanded",String(on));
+      }
+      toggle.onclick=()=>expand(extra[0].hidden);
+      expand(extra.some(b=>draft.tags.includes(b.dataset.key)));
+      row.append(toggle);
+      fold("features",["classics","guides"]);
+      fold("taste",["mild","hot"]);
     }
+    group("category",categories,true);
     if(draft.mode==="coffee") group("coffee",["drip"]);
     updateDraft();
   }
@@ -197,7 +284,7 @@ function initGuideFilters({map, places, markers, locale, hasHotelPick, hotelPick
   byId("filterClose").setAttribute("aria-label",label("close"));
   byId("filterClose").onclick=()=>dialog.close();
   byId("filterReset").textContent=label("reset");
-  byId("filterReset").onclick=()=>{draft=fresh();renderOptions();body.scrollTop=0};
+  byId("filterReset").onclick=()=>{draft=fresh(draft.mode==="food"?"food":"all");renderOptions();body.scrollTop=0};
   more.onclick=()=>{
     closeSheet();
     draft={mode:active.mode,tags:[...active.tags]};
