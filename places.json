@@ -11396,6 +11396,743 @@
         "sourceUrl": "https://naver.me/5GpYSi2k",
         "checkedDate": "2026-12-18"
       }
+    },
+    {
+      "name": "유자유김치떡볶이 본점",
+      "enName": "Yujayu Kimchi Tteokbokki Main Branch",
+      "jaName": "ユジャユ キムチトッポッキ 本店",
+      "zhHansName": "Yujayu 泡菜炒年糕总店",
+      "zhHantName": "Yujayu 泡菜炒年糕總店",
+      "descs": {
+        "ko": "김치떡볶이 전문점",
+        "en": "Kimchi tteokbokki",
+        "ja": "キムチトッポッキ専門店",
+        "zhHans": "泡菜炒年糕专门店",
+        "zhHant": "泡菜炒年糕專門店"
+      },
+      "desc": "Kimchi tteokbokki",
+      "category": "food",
+      "lat": 37.5839625,
+      "lng": 127.029296875,
+      "address": "서울 성북구 고려대로24길 48 2층",
+      "icon": "🍴",
+      "naverUrl": "https://naver.me/513N6rEu",
+      "naverLinkStatus": "verified-share-link",
+      "googleUrl": "https://www.google.com/maps/place/%EC%9C%A0%EC%9E%90%EC%9C%A0%EA%B9%80%EC%B9%98%EB%96%A1%EB%B3%B6%EC%9D%B4+%EB%B3%B8%EC%A0%90/data=!3m1!4b1!4m4!3m3!1s0x357cbd63685a8767:0x6d1a014697f5b636!16s%2Fg%2F11gycf7nwq!20s8Q99H2MH%2BHPM",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinVerification": "google-maps-plus-code",
+      "pinSourceUrl": "https://www.google.com/maps/place/%EC%9C%A0%EC%9E%90%EC%9C%A0%EA%B9%80%EC%B9%98%EB%96%A1%EB%B3%B6%EC%9D%B4+%EB%B3%B8%EC%A0%90/data=!3m1!4b1!4m4!3m3!1s0x357cbd63685a8767:0x6d1a014697f5b636!16s%2Fg%2F11gycf7nwq!20s8Q99H2MH%2BHPM",
+      "sourceUrl": "https://naver.me/513N6rEu",
+      "tip": {
+        "ko": "떡볶이 양념에 김치의 새콤한 맛이 어우러지는 김치떡볶이를 드셔 보세요.",
+        "en": "Try the kimchi tteokbokki. Tangy kimchi balances the spicy sauce on the chewy rice cakes.",
+        "ja": "ピリ辛のたれにキムチの酸味がよく合う、キムチトッポッキがおすすめです。",
+        "zhHans": "推荐泡菜炒年糕，泡菜的酸味和香辣的酱汁很搭。",
+        "zhHant": "推薦泡菜炒年糕，泡菜的酸味和香辣的醬汁很搭。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "10:30–03:00 (+1)"
+          ],
+          "tue": [
+            "10:30–03:00 (+1)"
+          ],
+          "wed": [
+            "10:30–03:00 (+1)"
+          ],
+          "thu": [
+            "10:30–03:00 (+1)"
+          ],
+          "fri": [
+            "10:30–03:00 (+1)"
+          ],
+          "sat": [
+            "10:30–03:00 (+1)"
+          ],
+          "sun": [
+            "10:30–03:00 (+1)"
+          ]
+        },
+        "sourceUrl": "https://naver.me/513N6rEu",
+        "checkedDate": "2026-12-19"
+      }
+    },
+    {
+      "name": "동우설렁탕 본점",
+      "enName": "Dongwoo Seolleongtang Main Branch",
+      "jaName": "トンウソルロンタン 本店",
+      "zhHansName": "Dongwoo 雪浓汤总店",
+      "zhHantName": "Dongwoo 雪濃湯總店",
+      "descs": {
+        "ko": "설렁탕 · 수육",
+        "en": "Ox bone soup · Sliced beef",
+        "ja": "ソルロンタン・牛スユク",
+        "zhHans": "雪浓汤 · 白切牛肉",
+        "zhHant": "雪濃湯 · 白切牛肉"
+      },
+      "desc": "Ox bone soup · Sliced beef",
+      "category": "food",
+      "lat": 37.5883375,
+      "lng": 127.029046875,
+      "address": "서울 성북구 개운사길 45",
+      "icon": "🍴",
+      "naverUrl": "https://naver.me/5wWe9E1M",
+      "naverLinkStatus": "verified-share-link",
+      "googleUrl": "https://www.google.com/maps/place/%EB%8F%99%EC%9A%B0%EC%84%A4%EB%A0%81%ED%83%95/data=!3m1!4b1!4m4!3m3!1s0x357cbcc7e7221609:0xf92025b0b6df84e4!16s%2Fg%2F1thvqn2z!20s8Q99H2QH%2B8JM",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinVerification": "google-maps-plus-code",
+      "pinSourceUrl": "https://www.google.com/maps/place/%EB%8F%99%EC%9A%B0%EC%84%A4%EB%A0%81%ED%83%95/data=!3m1!4b1!4m4!3m3!1s0x357cbcc7e7221609:0xf92025b0b6df84e4!16s%2Fg%2F1thvqn2z!20s8Q99H2QH%2B8JM",
+      "sourceUrl": "https://naver.me/5wWe9E1M",
+      "tip": {
+        "ko": "설렁탕 한 그릇에, 둘이서라면 수육도 한 접시 주문해 나눠 드세요.",
+        "en": "Order a bowl of seolleongtang each and share a plate of suyuk, tender slices of simmered beef.",
+        "ja": "ソルロンタンは一人一杯。二人なら牛スユク（ゆで牛肉）も一皿頼んでシェアしてみてください。",
+        "zhHans": "推荐每人一碗雪浓汤，两个人的话再点一盘白切牛肉分享。",
+        "zhHant": "推薦每人一碗雪濃湯，兩個人的話再點一盤白切牛肉分享。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "10:00–15:00",
+            "17:00–21:00"
+          ],
+          "tue": [
+            "10:00–15:00",
+            "17:00–21:00"
+          ],
+          "wed": [
+            "10:00–15:00",
+            "17:00–21:00"
+          ],
+          "thu": [
+            "10:00–15:00",
+            "17:00–21:00"
+          ],
+          "fri": [
+            "10:00–15:00",
+            "17:00–21:00"
+          ],
+          "sat": [
+            "10:00–21:00"
+          ],
+          "sun": []
+        },
+        "sourceUrl": "https://naver.me/5wWe9E1M",
+        "checkedDate": "2026-12-19",
+        "lastOrder": "20:30"
+      }
+    },
+    {
+      "name": "비양지식당",
+      "enName": "Biyangji Sikdang",
+      "jaName": "ピヤンジ食堂",
+      "zhHansName": "Biyangji 食堂",
+      "zhHantName": "Biyangji 食堂",
+      "descs": {
+        "ko": "묵은지 돼지찌개 · 옛 양지설렁탕 자리",
+        "en": "Aged kimchi stew · Former Yangji Seolleongtang location",
+        "ja": "熟成キムチチゲ・旧ヤンジソルロンタンの場所",
+        "zhHans": "陈泡菜锅 · 原 Yangji 雪浓汤店址",
+        "zhHant": "陳泡菜鍋 · 原 Yangji 雪濃湯店址"
+      },
+      "desc": "Aged kimchi stew · Former Yangji Seolleongtang location",
+      "category": "food",
+      "lat": 37.5864625,
+      "lng": 127.024765625,
+      "address": "서울 성북구 고려대로 47",
+      "icon": "🍴",
+      "naverUrl": "https://naver.me/FFGMAr1z",
+      "naverLinkStatus": "verified-share-link",
+      "googleUrl": "https://www.google.com/maps/place/%EB%B9%84%EC%96%91%EC%A7%80%EC%8B%9D%EB%8B%B9/data=!3m1!4b1!4m4!3m3!1s0x357cbcba0901a989:0xcbe6b967c9affac!16s%2Fg%2F11g0kjbgj_!20s8Q99H2PF%2BHWJ",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinVerification": "google-maps-plus-code",
+      "pinSourceUrl": "https://www.google.com/maps/place/%EB%B9%84%EC%96%91%EC%A7%80%EC%8B%9D%EB%8B%B9/data=!3m1!4b1!4m4!3m3!1s0x357cbcba0901a989:0xcbe6b967c9affac!16s%2Fg%2F11g0kjbgj_!20s8Q99H2PF%2BHWJ",
+      "sourceUrl": "https://naver.me/FFGMAr1z",
+      "tip": {
+        "ko": "묵은지 돼지김치찌개를 추천해요. 메뉴판에서 ‘묵은지 돼지찌개’를 찾으세요.",
+        "en": "Try the pork stew with aged kimchi. Look for 묵은지 돼지찌개 on the menu.",
+        "ja": "熟成キムチと豚肉のチゲがおすすめ。メニューの「묵은지 돼지찌개」が目印です。",
+        "zhHans": "推荐陈泡菜猪肉锅，菜单上写的是「묵은지 돼지찌개」。",
+        "zhHant": "推薦陳泡菜豬肉鍋，菜單上寫的是「묵은지 돼지찌개」。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "10:00–15:00",
+            "17:00–21:00"
+          ],
+          "tue": [
+            "10:00–15:00",
+            "17:00–21:00"
+          ],
+          "wed": [
+            "10:00–15:00",
+            "17:00–21:00"
+          ],
+          "thu": [
+            "10:00–15:00",
+            "17:00–21:00"
+          ],
+          "fri": [
+            "10:00–15:00",
+            "17:00–21:00"
+          ],
+          "sat": [
+            "10:00–15:00",
+            "17:00–20:30"
+          ],
+          "sun": []
+        },
+        "sourceUrl": "https://naver.me/FFGMAr1z",
+        "checkedDate": "2026-12-19"
+      }
+    },
+    {
+      "name": "삼성통닭 본점",
+      "enName": "Samsung Tongdak Main Branch",
+      "jaName": "サムソンチキン 本店",
+      "zhHansName": "三星炸鸡总店",
+      "zhHantName": "三星炸雞總店",
+      "descs": {
+        "ko": "한국식 치킨",
+        "en": "Korean fried chicken",
+        "ja": "韓国フライドチキン",
+        "zhHans": "韩式炸鸡",
+        "zhHant": "韓式炸雞"
+      },
+      "desc": "Korean fried chicken",
+      "category": "food",
+      "lat": 37.5834375,
+      "lng": 127.029359375,
+      "address": "서울 성북구 고려대로24길 60 1층",
+      "icon": "🍴",
+      "naverUrl": "https://naver.me/xSFaOeFD",
+      "naverLinkStatus": "verified-share-link",
+      "googleUrl": "https://www.google.com/maps/place/%EC%82%BC%EC%84%B1%ED%86%B5%EB%8B%AD+%EB%B3%B8%EC%A0%90/data=!3m1!4b1!4m4!3m3!1s0x357cbca53382d43f:0x527bbead474703a!16s%2Fg%2F1th5xrkk!20s8Q99H2MH%2B9PH",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinVerification": "google-maps-plus-code",
+      "pinSourceUrl": "https://www.google.com/maps/place/%EC%82%BC%EC%84%B1%ED%86%B5%EB%8B%AD+%EB%B3%B8%EC%A0%90/data=!3m1!4b1!4m4!3m3!1s0x357cbca53382d43f:0x527bbead474703a!16s%2Fg%2F1th5xrkk!20s8Q99H2MH%2B9PH",
+      "sourceUrl": "https://naver.me/xSFaOeFD",
+      "tip": {
+        "ko": "마늘 향을 좋아한다면 마늘통닭을 추천해요.",
+        "en": "If you love garlic, go for the garlic fried chicken (마늘통닭).",
+        "ja": "にんにく好きなら、ガーリックチキン（마늘통닭）がおすすめです。",
+        "zhHans": "喜欢蒜香的话，推荐蒜香炸鸡（마늘통닭）。",
+        "zhHant": "喜歡蒜香的話，推薦蒜香炸雞（마늘통닭）。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "14:00–03:00 (+1)"
+          ],
+          "tue": [
+            "14:00–03:00 (+1)"
+          ],
+          "wed": [
+            "14:00–03:00 (+1)"
+          ],
+          "thu": [
+            "14:00–03:00 (+1)"
+          ],
+          "fri": [
+            "14:00–03:00 (+1)"
+          ],
+          "sat": [
+            "14:00–03:00 (+1)"
+          ],
+          "sun": [
+            "14:00–24:00"
+          ]
+        },
+        "sourceUrl": "https://naver.me/xSFaOeFD",
+        "checkedDate": "2026-12-19"
+      }
+    },
+    {
+      "name": "나그네파전",
+      "enName": "Nageune Pajeon",
+      "jaName": "ナグネパジョン",
+      "zhHansName": "Nageune 葱饼",
+      "zhHantName": "Nageune 蔥餅",
+      "descs": {
+        "ko": "파전 · 막걸리",
+        "en": "Scallion pancakes · Korean rice wine",
+        "ja": "ねぎチヂミ・マッコリ",
+        "zhHans": "韩式葱饼 · 米酒",
+        "zhHant": "韓式蔥餅 · 米酒"
+      },
+      "desc": "Scallion pancakes · Korean rice wine",
+      "category": "food",
+      "lat": 37.5859625,
+      "lng": 127.030828125,
+      "address": "서울 성북구 고려대로28길 7-4 1층",
+      "icon": "🍴",
+      "naverUrl": "https://naver.me/502MQhlf",
+      "naverLinkStatus": "verified-share-link",
+      "googleUrl": "https://www.google.com/maps/place/%EB%82%98%EA%B7%B8%EB%84%A4%ED%8C%8C%EC%A0%84/data=!3m1!4b1!4m4!3m3!1s0x357cbd0634219ef5:0xd6286dc6607f9eef!16s%2Fg%2F11n5ddf11g!20s8Q99H2PJ%2B98P",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinVerification": "google-maps-plus-code",
+      "pinSourceUrl": "https://www.google.com/maps/place/%EB%82%98%EA%B7%B8%EB%84%A4%ED%8C%8C%EC%A0%84/data=!3m1!4b1!4m4!3m3!1s0x357cbd0634219ef5:0xd6286dc6607f9eef!16s%2Fg%2F11n5ddf11g!20s8Q99H2PJ%2B98P",
+      "sourceUrl": "https://naver.me/502MQhlf",
+      "tip": {
+        "ko": "갓 부친 파전에 막걸리 한 잔을 곁들여 보세요.",
+        "en": "Pair a hot scallion pancake (pajeon) with a glass of makgeolli, a lightly sparkling Korean rice wine.",
+        "ja": "焼きたてのねぎチヂミにマッコリを一杯合わせてみてください。",
+        "zhHans": "推荐刚出锅的韩式葱饼配一杯马格利米酒。",
+        "zhHant": "推薦剛起鍋的韓式蔥餅配一杯馬格利米酒。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "16:30–23:00"
+          ],
+          "tue": [
+            "16:30–23:00"
+          ],
+          "wed": [
+            "16:30–23:00"
+          ],
+          "thu": [
+            "16:30–23:00"
+          ],
+          "fri": [
+            "16:30–23:00"
+          ],
+          "sat": [
+            "16:30–23:00"
+          ],
+          "sun": []
+        },
+        "sourceUrl": "https://naver.me/502MQhlf",
+        "checkedDate": "2026-12-19"
+      }
+    },
+    {
+      "name": "늘안암",
+      "enName": "Neul Anam",
+      "jaName": "ヌルアナム",
+      "zhHansName": "Neul Anam 韩式酒馆",
+      "zhHantName": "Neul Anam 韓式酒館",
+      "descs": {
+        "ko": "한식주점 · 전통주",
+        "en": "Korean pub · Traditional drinks",
+        "ja": "韓国居酒屋・伝統酒",
+        "zhHans": "韩式酒馆 · 传统酒",
+        "zhHant": "韓式酒館 · 傳統酒"
+      },
+      "desc": "Korean pub · Traditional drinks",
+      "category": "bar",
+      "lat": 37.5853125,
+      "lng": 127.030296875,
+      "address": "서울 성북구 고려대로24가길 13-2 1층",
+      "icon": "🍸",
+      "naverUrl": "https://naver.me/GALRORda",
+      "naverLinkStatus": "verified-share-link",
+      "googleUrl": "https://www.google.com/maps/place/%EB%8A%98%EC%95%88%EC%95%94/data=!3m1!4b1!4m4!3m3!1s0x357cbd2330981d4f:0x6d713f265d628d2d!16s%2Fg%2F11qmmc8t62!20s8Q99H2PJ%2B44F",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinVerification": "google-maps-plus-code",
+      "pinSourceUrl": "https://www.google.com/maps/place/%EB%8A%98%EC%95%88%EC%95%94/data=!3m1!4b1!4m4!3m3!1s0x357cbd2330981d4f:0x6d713f265d628d2d!16s%2Fg%2F11qmmc8t62!20s8Q99H2PJ%2B44F",
+      "sourceUrl": "https://naver.me/GALRORda",
+      "tip": {
+        "ko": "한식 안주에 어울리는 전통주를 추천받아 보세요. 방문 전 인스타그램 @neul.anam에서 휴무일을 확인하세요.",
+        "en": "Ask which traditional Korean drink pairs well with your dish. Check @neul.anam on Instagram for closures before visiting.",
+        "ja": "料理に合う韓国の伝統酒をお店の方に聞いてみてください。お休みは来店前にInstagramの @neul.anam でご確認ください。",
+        "zhHans": "请店员推荐一款搭配韩式下酒菜的传统酒。到店前请在 Instagram @neul.anam 查看休息日。",
+        "zhHant": "請店員推薦一款搭配韓式下酒菜的傳統酒。到店前請在 Instagram @neul.anam 查看公休日。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "17:00–24:00"
+          ],
+          "tue": [
+            "17:00–24:00"
+          ],
+          "wed": [
+            "17:00–24:00"
+          ],
+          "thu": [
+            "17:00–24:00"
+          ],
+          "fri": [
+            "17:00–24:00"
+          ],
+          "sat": [],
+          "sun": []
+        },
+        "sourceUrl": "https://naver.me/GALRORda",
+        "checkedDate": "2026-12-19",
+        "closedDates": [
+          "2026-12-21",
+          "2026-12-23",
+          "2026-12-25",
+          "2026-12-26",
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-31",
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03",
+          "2027-01-04",
+          "2027-01-05",
+          "2027-01-06",
+          "2027-01-07",
+          "2027-01-08"
+        ],
+        "lastOrder": "23:00"
+      }
+    },
+    {
+      "name": "백소정 안암본점",
+      "enName": "Baeksojeong Anam Main Branch",
+      "jaName": "ペクソジョン 安岩本店",
+      "zhHansName": "Baeksojeong 安岩总店",
+      "zhHantName": "Baeksojeong 安岩總店",
+      "descs": {
+        "ko": "일식 돈카츠",
+        "en": "Japanese pork cutlets",
+        "ja": "とんかつ",
+        "zhHans": "日式炸猪排",
+        "zhHant": "日式炸豬排"
+      },
+      "desc": "Japanese pork cutlets",
+      "category": "food",
+      "lat": 37.5876875,
+      "lng": 127.029453125,
+      "address": "서울 성북구 개운사길 30 2층",
+      "icon": "🍴",
+      "naverUrl": "https://naver.me/5A3pYaFO",
+      "naverLinkStatus": "verified-share-link",
+      "googleUrl": "https://www.google.com/maps/place/%EB%B0%B1%EC%86%8C%EC%A0%95+%EC%95%88%EC%95%94%EC%A0%90/data=!3m1!4b1!4m4!3m3!1s0x357cbde0b344e275:0x5074c37616025a6d!16s%2Fg%2F11j4v7v18c!20s8Q99H2QH%2B3QG",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinVerification": "google-maps-plus-code",
+      "pinSourceUrl": "https://www.google.com/maps/place/%EB%B0%B1%EC%86%8C%EC%A0%95+%EC%95%88%EC%95%94%EC%A0%90/data=!3m1!4b1!4m4!3m3!1s0x357cbde0b344e275:0x5074c37616025a6d!16s%2Fg%2F11j4v7v18c!20s8Q99H2QH%2B3QG",
+      "sourceUrl": "https://naver.me/5A3pYaFO",
+      "tip": {
+        "ko": "바삭한 돈카츠를 추천해요. 첫 한 점은 소스 없이 드셔 보세요.",
+        "en": "Try the tonkatsu. Take the first bite without sauce to enjoy the crisp coating.",
+        "ja": "とんかつがおすすめ。最初の一切れはソースをつけず、衣のサクサク感を楽しんでください。",
+        "zhHans": "推荐日式炸猪排，第一口先不蘸酱，尝尝酥脆的外皮。",
+        "zhHant": "推薦日式炸豬排，第一口先不沾醬，嚐嚐酥脆的外皮。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "11:00–15:00",
+            "17:00–21:00"
+          ],
+          "tue": [
+            "11:00–15:00",
+            "17:00–21:00"
+          ],
+          "wed": [
+            "11:00–15:00",
+            "17:00–21:00"
+          ],
+          "thu": [
+            "11:00–15:00",
+            "17:00–21:00"
+          ],
+          "fri": [
+            "11:00–15:00",
+            "17:00–21:00"
+          ],
+          "sat": [
+            "11:00–15:00",
+            "17:00–21:00"
+          ],
+          "sun": [
+            "11:00–15:00",
+            "17:00–21:00"
+          ]
+        },
+        "sourceUrl": "https://naver.me/5A3pYaFO",
+        "checkedDate": "2026-12-19",
+        "lastOrder": "20:00"
+      }
+    },
+    {
+      "name": "트라타 고대본점",
+      "enName": "Trata Korea University Main Branch",
+      "jaName": "トラタ 高麗大本店",
+      "zhHansName": "Trata 高丽大学总店",
+      "zhHantName": "Trata 高麗大學總店",
+      "descs": {
+        "ko": "멕시칸 · 부리또와 타코",
+        "en": "Mexican food · Burritos and tacos",
+        "ja": "メキシコ料理・ブリトーとタコス",
+        "zhHans": "墨西哥菜 · 卷饼和塔可",
+        "zhHant": "墨西哥料理 · 捲餅和塔可"
+      },
+      "desc": "Mexican food · Burritos and tacos",
+      "category": "food",
+      "lat": 37.5857375,
+      "lng": 127.030609375,
+      "address": "서울 성북구 고려대로28길 14",
+      "icon": "🍴",
+      "naverUrl": "https://naver.me/5iTd9Yd6",
+      "naverLinkStatus": "verified-share-link",
+      "googleUrl": "https://www.google.com/maps/place/%EC%83%90%EB%9F%AC%EB%93%9C%EB%A1%9C%EC%9A%B0+%EC%95%A4+%ED%8A%B8%EB%9D%BC%ED%83%80+%EA%B3%A0%EB%8C%80%EB%B3%B8%EC%A0%90/data=!3m1!4b1!4m4!3m3!1s0x357cbd001fd16d91:0xa391d91c0fc5ea84!16s%2Fg%2F11wbcfb6nl!20s8Q99H2PJ%2B76X",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinVerification": "google-maps-plus-code",
+      "pinSourceUrl": "https://www.google.com/maps/place/%EC%83%90%EB%9F%AC%EB%93%9C%EB%A1%9C%EC%9A%B0+%EC%95%A4+%ED%8A%B8%EB%9D%BC%ED%83%80+%EA%B3%A0%EB%8C%80%EB%B3%B8%EC%A0%90/data=!3m1!4b1!4m4!3m3!1s0x357cbd001fd16d91:0xa391d91c0fc5ea84!16s%2Fg%2F11wbcfb6nl!20s8Q99H2PJ%2B76X",
+      "sourceUrl": "https://naver.me/5iTd9Yd6",
+      "tip": {
+        "ko": "든든한 한 끼로는 부리또를, 여럿이 나눠 먹을 때는 타코를 추천해요.",
+        "en": "Go for a burrito for a filling meal, or order tacos to share.",
+        "ja": "しっかり食べたいときはブリトー、みんなでシェアするならタコスがおすすめです。",
+        "zhHans": "想吃饱就选墨西哥卷饼，几个人一起吃则推荐塔可。",
+        "zhHant": "想吃飽就選墨西哥捲餅，幾個人一起吃則推薦塔可。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "11:00–15:00",
+            "16:30–22:00"
+          ],
+          "tue": [
+            "11:00–15:00",
+            "16:30–22:00"
+          ],
+          "wed": [
+            "11:00–15:00",
+            "16:30–22:00"
+          ],
+          "thu": [
+            "11:00–15:00",
+            "16:30–22:00"
+          ],
+          "fri": [
+            "11:00–15:00",
+            "16:30–22:00"
+          ],
+          "sat": [
+            "11:00–15:00",
+            "16:30–21:00"
+          ],
+          "sun": [
+            "11:00–15:00",
+            "16:30–21:00"
+          ]
+        },
+        "sourceUrl": "https://naver.me/5iTd9Yd6",
+        "checkedDate": "2026-12-19"
+      }
+    },
+    {
+      "name": "프로마치 안암점",
+      "enName": "Fromaqi Anam",
+      "jaName": "プロマチ 安岩店",
+      "zhHansName": "Fromaqi 安岩店",
+      "zhHantName": "Fromaqi 安岩店",
+      "descs": {
+        "ko": "파니니 · 수프",
+        "en": "Panini · Soup",
+        "ja": "パニーニ・スープ",
+        "zhHans": "意式热压三明治 · 汤",
+        "zhHant": "義式熱壓三明治 · 湯"
+      },
+      "desc": "Panini · Soup",
+      "category": "food",
+      "lat": 37.5853625,
+      "lng": 127.030140625,
+      "address": "서울 성북구 고려대로24가길 13 1층",
+      "icon": "🍴",
+      "naverUrl": "https://naver.me/xDJubitA",
+      "naverLinkStatus": "verified-share-link",
+      "googleUrl": "https://www.google.com/maps/place/%ED%94%84%EB%A1%9C%EB%A7%88%EC%B9%98+%EC%95%88%EC%95%94%EC%A0%90/data=!3m1!4b1!4m4!3m3!1s0x357cbca546f9aae1:0xc64d116a19430316!16s%2Fg%2F11g8jh01pq!20s8Q99H2PJ%2B43R",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinVerification": "google-maps-plus-code",
+      "pinSourceUrl": "https://www.google.com/maps/place/%ED%94%84%EB%A1%9C%EB%A7%88%EC%B9%98+%EC%95%88%EC%95%94%EC%A0%90/data=!3m1!4b1!4m4!3m3!1s0x357cbca546f9aae1:0xc64d116a19430316!16s%2Fg%2F11g8jh01pq!20s8Q99H2PJ%2B43R",
+      "sourceUrl": "https://naver.me/xDJubitA",
+      "tip": {
+        "ko": "따뜻한 파니니를 토마토 수프에 살짝 찍어 드셔 보세요.",
+        "en": "Order a warm panini with tomato soup and dip a corner into the soup.",
+        "ja": "温かいパニーニをトマトスープに少し浸して食べてみてください。",
+        "zhHans": "推荐热压三明治配番茄汤，蘸着汤吃更美味。",
+        "zhHant": "推薦熱壓三明治配番茄湯，沾著湯吃更美味。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "11:00–21:00"
+          ],
+          "tue": [
+            "11:00–21:00"
+          ],
+          "wed": [
+            "11:00–21:00"
+          ],
+          "thu": [
+            "11:00–21:00"
+          ],
+          "fri": [
+            "11:00–21:00"
+          ],
+          "sat": [
+            "11:00–20:00"
+          ],
+          "sun": []
+        },
+        "sourceUrl": "https://naver.me/xDJubitA",
+        "checkedDate": "2026-12-19",
+        "closedDates": [
+          "2027-01-01"
+        ]
+      }
+    },
+    {
+      "name": "디어브레드 고대점",
+      "enName": "Dear Bread Korea University",
+      "jaName": "ディアブレッド 高麗大店",
+      "zhHansName": "Dear Bread 高丽大学店",
+      "zhHantName": "Dear Bread 高麗大學店",
+      "descs": {
+        "ko": "고려대 근처 베이커리",
+        "en": "Bakery near Korea University",
+        "ja": "高麗大学近くのベーカリー",
+        "zhHans": "高丽大学附近的面包店",
+        "zhHant": "高麗大學附近的麵包店"
+      },
+      "desc": "Bakery near Korea University",
+      "category": "bakery",
+      "lat": 37.5872875,
+      "lng": 127.028703125,
+      "address": "서울 성북구 개운사1길 29",
+      "icon": "🥐",
+      "naverUrl": "https://naver.me/FxFtqJTD",
+      "naverLinkStatus": "verified-share-link",
+      "googleUrl": "https://www.google.com/maps/place/%EB%94%94%EC%96%B4%EB%B8%8C%EB%A0%88%EB%93%9C+%EC%95%88%EC%95%94%EB%B3%B8%EC%A0%90/data=!3m1!4b1!4m4!3m3!1s0x357cbdcd58ed4aeb:0xa0518ec1dd077a12!16s%2Fg%2F11f3b3_kxz!20s8Q99H2PH%2BWF8",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinVerification": "google-maps-plus-code",
+      "pinSourceUrl": "https://www.google.com/maps/place/%EB%94%94%EC%96%B4%EB%B8%8C%EB%A0%88%EB%93%9C+%EC%95%88%EC%95%94%EB%B3%B8%EC%A0%90/data=!3m1!4b1!4m4!3m3!1s0x357cbdcd58ed4aeb:0xa0518ec1dd077a12!16s%2Fg%2F11f3b3_kxz!20s8Q99H2PH%2BWF8",
+      "sourceUrl": "https://naver.me/FxFtqJTD",
+      "tip": {
+        "ko": "아침 식사로 먹을 빵을 고른다면 치아바타나 포카치아를 추천해요.",
+        "en": "For breakfast, try the bakery’s ciabatta or focaccia.",
+        "ja": "朝食用のパンなら、チャバタやフォカッチャがおすすめです。",
+        "zhHans": "早餐面包推荐恰巴塔或佛卡夏。",
+        "zhHant": "早餐麵包推薦巧巴達或佛卡夏。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "09:00–20:00"
+          ],
+          "tue": [
+            "09:00–20:00"
+          ],
+          "wed": [
+            "09:00–20:00"
+          ],
+          "thu": [
+            "09:00–20:00"
+          ],
+          "fri": [
+            "09:00–20:00"
+          ],
+          "sat": [
+            "09:00–20:00"
+          ],
+          "sun": []
+        },
+        "sourceUrl": "https://naver.me/FxFtqJTD",
+        "checkedDate": "2026-12-19",
+        "closedDates": [
+          "2026-12-25",
+          "2027-01-01"
+        ]
+      }
+    },
+    {
+      "name": "어머니대성집",
+      "enName": "Eomeoni Daeseongjip",
+      "jaName": "オモニテソンジプ",
+      "zhHansName": "Eomeoni 大成屋",
+      "zhHantName": "Eomeoni 大成屋",
+      "descs": {
+        "ko": "해장국 · 수육",
+        "en": "Hearty Korean soup · Sliced boiled meat",
+        "ja": "ヘジャングク・スユク",
+        "zhHans": "醒酒汤 · 白切肉",
+        "zhHant": "醒酒湯 · 白切肉"
+      },
+      "desc": "Hearty Korean soup · Sliced boiled meat",
+      "category": "food",
+      "lat": 37.5774375,
+      "lng": 127.028546875,
+      "address": "서울 동대문구 왕산로11길 4",
+      "icon": "🍴",
+      "naverUrl": "https://naver.me/x67yPoRJ",
+      "naverLinkStatus": "verified-share-link",
+      "googleUrl": "https://www.google.com/maps/place/%EC%96%B4%EB%A8%B8%EB%8B%88+%EB%8C%80%EC%84%B1%EC%A7%91/data=!3m1!4b1!4m4!3m3!1s0x357cbcb216b6a1f5:0x7c6f081c118e1942!16s%2Fg%2F1tf_l7sy!20s8Q99H2GH%2BXCF",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinVerification": "google-maps-plus-code",
+      "pinSourceUrl": "https://www.google.com/maps/place/%EC%96%B4%EB%A8%B8%EB%8B%88+%EB%8C%80%EC%84%B1%EC%A7%91/data=!3m1!4b1!4m4!3m3!1s0x357cbcb216b6a1f5:0x7c6f081c118e1942!16s%2Fg%2F1tf_l7sy!20s8Q99H2GH%2BXCF",
+      "sourceUrl": "https://naver.me/x67yPoRJ",
+      "tip": {
+        "ko": "해장국과 수육을 함께 추천해요. 해장국에는 소의 피를 굳힌 선지가 들어가요.",
+        "en": "Try the haejangguk with a side of suyuk (sliced boiled meat). The soup contains beef blood curd.",
+        "ja": "ヘジャングクにスユク（ゆで肉）を添えるのがおすすめ。スープには牛の血を固めたソンジが入っています。",
+        "zhHans": "推荐醒酒汤配白切肉。汤里有牛血块。",
+        "zhHant": "推薦醒酒湯配白切肉。湯裡有牛血塊。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "18:00–24:00"
+          ],
+          "tue": [
+            "00:00–15:00",
+            "18:00–24:00"
+          ],
+          "wed": [
+            "00:00–15:00",
+            "18:00–24:00"
+          ],
+          "thu": [
+            "00:00–15:00",
+            "18:00–24:00"
+          ],
+          "fri": [
+            "00:00–15:00",
+            "18:00–24:00"
+          ],
+          "sat": [
+            "00:00–15:00",
+            "18:00–24:00"
+          ],
+          "sun": [
+            "00:00–15:00"
+          ]
+        },
+        "sourceUrl": "https://naver.me/x67yPoRJ",
+        "checkedDate": "2026-12-19"
+      }
     }
   ]
 }

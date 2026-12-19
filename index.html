@@ -501,7 +501,7 @@
   </div>
 </div>
 
-<script src="./guide-filters.js?v=king1218"></script>
+<script src="./guide-filters.js?v=anam1219"></script>
 <script src="./analytics.js?v=anon1216"></script>
 <script>
 let places = [];
@@ -880,7 +880,8 @@ function renderHours(place){
   };
 
   hoursTodayLabel.textContent = hoursUi.today;
-  hoursTodayValue.textContent = isMonthlyClosingDay ? hoursUi.closed : formatted(todayKey);
+  const closedToday = hours.closedDates?.includes(new Intl.DateTimeFormat("sv-SE", {timeZone}).format(now));
+  hoursTodayValue.textContent = closedToday ? ({ko:"휴무",en:"Closed",ja:"休業",zhHans:"休息",zhHant:"公休"}[locale] || "Closed") : isMonthlyClosingDay ? hoursUi.closed : formatted(todayKey);
   weeklyHoursSummary.textContent = hoursUi.weekly;
   const extraParts = [];
   if(hours.breakTime) extraParts.push(hoursUi.breakTime + ": " + hours.breakTime);
@@ -1318,6 +1319,10 @@ map.on("load", async ()=>{
     // These two shops occupy the same building. Keep their true coordinates,
     // but separate the 36px icons by a few pixels so both remain tappable.
     const overlappingMarkerOffsets = {
+      "나그네파전": [16, -14],
+      "트라타 고대본점": [-8, 0],
+      "늘안암": [18, 14],
+      "프로마치 안암점": [-23, 4],
       "젠틀몬스터 성수": [-21, 0],
       "하우스 노웨어 서울": [21, 0]
     };
