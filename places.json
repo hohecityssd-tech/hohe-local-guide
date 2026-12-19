@@ -12133,6 +12133,1355 @@
         "sourceUrl": "https://naver.me/x67yPoRJ",
         "checkedDate": "2026-12-19"
       }
+    },
+    {
+      "name": "호반",
+      "enName": "Hoban",
+      "jaName": "ホバン",
+      "zhHansName": "Hoban",
+      "zhHantName": "Hoban",
+      "descs": {
+        "ko": "모둠순대",
+        "en": "Korean blood sausage",
+        "ja": "スンデ盛り合わせ",
+        "zhHans": "韩式血肠拼盘",
+        "zhHant": "韓式血腸拼盤"
+      },
+      "desc": "Korean blood sausage",
+      "category": "food",
+      "lat": 37.57330297185448,
+      "lng": 126.98914058023996,
+      "address": "서울 종로구 삼일대로26길 20 1층",
+      "icon": "🍴",
+      "naverUrl": "https://map.naver.com/p/entry/place/37285489",
+      "naverLinkStatus": "verified-place-link",
+      "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%98%B8%EB%B0%98%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%82%BC%EC%9D%BC%EB%8C%80%EB%A1%9C26%EA%B8%B8%2020%201%EC%B8%B5&query_place_id=ChIJAeFDq8SifDURIszU4yeJnC0",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinSourceUrl": "https://polle.com/place/2bB4jM/%ED%98%B8%EB%B0%98",
+      "sourceUrl": "https://polle.com/place/2bB4jM/%ED%98%B8%EB%B0%98",
+      "tip": {
+        "ko": "모둠순대로 다양한 식감을 맛보세요. 세 분이라면 우설도 함께 나눠 드셔 보세요.",
+        "en": "Share a platter of Korean blood sausage. For three, add the beef tongue.",
+        "ja": "食感の違いを楽しめるスンデの盛り合わせ。3人なら牛タンもぜひ。",
+        "zhHans": "拼盘可尝到不同口感的血肠，三人还可加点牛舌。",
+        "zhHant": "拼盤可嚐到不同口感的血腸，三人還可加點牛舌。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "12:00–22:00"
+          ],
+          "tue": [
+            "12:00–22:00"
+          ],
+          "wed": [
+            "12:00–22:00"
+          ],
+          "thu": [
+            "12:00–22:00"
+          ],
+          "fri": [
+            "12:00–22:00"
+          ],
+          "sat": [
+            "12:00–22:00"
+          ],
+          "sun": []
+        },
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=oFt7VQgJPD1x",
+        "checkedDate": "2026-12-19"
+      }
+    },
+    {
+      "name": "세스크 멘슬",
+      "enName": "Xesc Menzl",
+      "jaName": "セスクメンスル",
+      "zhHansName": "Xesc Menzl",
+      "zhHantName": "Xesc Menzl",
+      "descs": {
+        "ko": "수제 햄과 소시지",
+        "en": "House-made charcuterie",
+        "ja": "自家製ハムとソーセージ",
+        "zhHans": "手工火腿和香肠",
+        "zhHant": "手工火腿和香腸"
+      },
+      "desc": "House-made charcuterie",
+      "category": "food",
+      "lat": 37.54106114410519,
+      "lng": 127.05641052104988,
+      "address": "서울 성동구 성수이로14길 7 1층",
+      "icon": "🍴",
+      "naverUrl": "https://map.naver.com/p/entry/place/1057225152",
+      "naverLinkStatus": "verified-place-link",
+      "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B8%EC%8A%A4%ED%81%AC%20%EB%A9%98%EC%8A%AC%20%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EC%84%B1%EC%88%98%EC%9D%B4%EB%A1%9C14%EA%B8%B8%207%201%EC%B8%B5&query_place_id=ChIJqy2pRv-lfDURZrXH4vfV3p4",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinSourceUrl": "https://polle.com/place/13Bmvn/%EC%84%B8%EC%8A%A4%ED%81%AC%20%EB%A9%98%EC%8A%AC",
+      "sourceUrl": "https://polle.com/place/13Bmvn/%EC%84%B8%EC%8A%A4%ED%81%AC%20%EB%A9%98%EC%8A%AC",
+      "tip": {
+        "ko": "두 분이라면 ‘보끼’로 수제 햄마다 다른 훈연 향을 비교해 보세요.",
+        "en": "For two, order the 보끼 platter and compare the smoky flavors of the house-made hams.",
+        "ja": "2人なら「보끼」で自家製ハムの燻製香の違いを楽しんで。",
+        "zhHans": "两人可点「보끼」拼盘，比较各种手工火腿的烟熏香。",
+        "zhHant": "兩人可點「보끼」拼盤，比較各種手工火腿的煙燻香。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [],
+          "tue": [
+            "11:00–23:00"
+          ],
+          "wed": [
+            "11:00–23:00"
+          ],
+          "thu": [
+            "11:00–23:00"
+          ],
+          "fri": [
+            "11:00–23:00"
+          ],
+          "sat": [
+            "11:00–23:00"
+          ],
+          "sun": [
+            "11:00–23:00"
+          ]
+        },
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=IgWpZwm9bn3X",
+        "checkedDate": "2026-12-19"
+      }
+    },
+    {
+      "name": "다로베 서울숲점",
+      "enName": "Darobe Seoul Forest",
+      "jaName": "ダロベ ソウルの森店",
+      "zhHansName": "Darobe Seoul Forest",
+      "zhHantName": "Darobe Seoul Forest",
+      "descs": {
+        "ko": "화덕 피자",
+        "en": "Wood-fired pizza",
+        "ja": "薪窯ピザ",
+        "zhHans": "柴火窑烤披萨",
+        "zhHant": "柴火窯烤披薩"
+      },
+      "desc": "Wood-fired pizza",
+      "category": "food",
+      "lat": 37.548218988546665,
+      "lng": 127.04313442659908,
+      "address": "서울 성동구 서울숲길 51 그리드 성수 1층",
+      "icon": "🍴",
+      "naverUrl": "https://map.naver.com/p/entry/place/1569901520",
+      "naverLinkStatus": "verified-place-link",
+      "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8B%A4%EB%A1%9C%EB%B2%A0%20%EC%84%9C%EC%9A%B8%EC%88%B2%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%8F%99%EA%B5%AC%20%EC%84%9C%EC%9A%B8%EC%88%B2%EA%B8%B8%2051%20%EA%B7%B8%EB%A6%AC%EB%93%9C%20%EC%84%B1%EC%88%98%201%EC%B8%B5&query_place_id=ChIJ5-VQh56kfDURo0Rzj_CrwBE",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinSourceUrl": "https://polle.com/place/2oseck/%EB%8B%A4%EB%A1%9C%EB%B2%A0",
+      "sourceUrl": "https://polle.com/place/2oseck/%EB%8B%A4%EB%A1%9C%EB%B2%A0",
+      "tip": {
+        "ko": "다로베 피자는 얇은 도우와 폭신한 가장자리가 매력이에요. 뚝섬역에서 더 가까워요.",
+        "en": "Try the Darobe pizza for its thin center and airy crust. Ttukseom is the closest station.",
+        "ja": "薄い生地とふっくらした耳が魅力のダロベピザ。最寄りはトゥクソム駅です。",
+        "zhHans": "招牌披萨饼底薄、边缘松软。从纛岛站走更近。",
+        "zhHant": "招牌披薩餅底薄、邊緣鬆軟。從纛島站走更近。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [],
+          "tue": [
+            "11:30–15:00",
+            "17:00–21:30"
+          ],
+          "wed": [
+            "11:30–15:00",
+            "17:00–21:30"
+          ],
+          "thu": [
+            "11:30–15:00",
+            "17:00–21:30"
+          ],
+          "fri": [
+            "11:30–15:00",
+            "17:00–21:30"
+          ],
+          "sat": [
+            "11:30–15:00",
+            "17:00–21:30"
+          ],
+          "sun": [
+            "11:30–15:00",
+            "17:00–21:30"
+          ]
+        },
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=HgXvPcEb0F8k",
+        "checkedDate": "2026-12-19",
+        "lastOrder": "20:00",
+        "verification": "conflicting-sources"
+      }
+    },
+    {
+      "name": "서령 본점",
+      "enName": "Seoryeong Main Branch",
+      "jaName": "ソリョン 本店",
+      "zhHansName": "Seoryeong Main Branch",
+      "zhHantName": "Seoryeong Main Branch",
+      "descs": {
+        "ko": "평양냉면",
+        "en": "Pyongyang cold noodles",
+        "ja": "平壌冷麺",
+        "zhHans": "平壤冷面",
+        "zhHant": "平壤冷麵"
+      },
+      "desc": "Pyongyang cold noodles",
+      "category": "food",
+      "lat": 37.55854114194193,
+      "lng": 126.97541118913954,
+      "address": "서울 중구 소월로 10 단암빌딩 1층",
+      "icon": "🍴",
+      "naverUrl": "https://map.naver.com/p/entry/place/1304551192",
+      "naverLinkStatus": "verified-place-link",
+      "googleUrl": "https://www.google.com/maps?cid=8678235102882570878",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinSourceUrl": "https://polle.com/place/1Way38/%EC%84%9C%EB%A0%B9",
+      "sourceUrl": "https://polle.com/place/1Way38/%EC%84%9C%EB%A0%B9",
+      "tip": {
+        "ko": "서령 순면은 육수부터 한 모금 드신 뒤 면을 풀어 메밀 향을 즐겨보세요.",
+        "en": "Order the Seoryeong sunmyeon. Sip the broth first, then loosen the noodles to enjoy the buckwheat aroma.",
+        "ja": "ソリョン純麺はまずスープを一口。麺をほぐしてそばの香りを楽しんで。",
+        "zhHans": "点招牌纯荞麦冷面，先喝一口汤，再拌开面条品尝荞麦香。",
+        "zhHant": "點招牌純蕎麥冷麵，先喝一口湯，再拌開麵條品嚐蕎麥香。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "11:00–21:30"
+          ],
+          "tue": [
+            "11:00–21:30"
+          ],
+          "wed": [
+            "11:00–21:30"
+          ],
+          "thu": [
+            "11:00–21:30"
+          ],
+          "fri": [
+            "11:00–21:30"
+          ],
+          "sat": [
+            "11:00–21:30"
+          ],
+          "sun": [
+            "11:00–21:30"
+          ]
+        },
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=hAebbrQ1gHyi",
+        "checkedDate": "2026-12-19",
+        "lastOrder": "20:30"
+      }
+    },
+    {
+      "name": "무교동 북어국집",
+      "enName": "Mugyo-dong Bugeogukjip",
+      "jaName": "武橋洞プゴクチプ",
+      "zhHansName": "Mugyo-dong Bugeogukjip",
+      "zhHantName": "Mugyo-dong Bugeogukjip",
+      "descs": {
+        "ko": "북어해장국",
+        "en": "Dried pollock soup",
+        "ja": "干しスケトウダラのスープ",
+        "zhHans": "干明太鱼汤",
+        "zhHant": "乾明太魚湯"
+      },
+      "desc": "Dried pollock soup",
+      "category": "food",
+      "lat": 37.56774836264461,
+      "lng": 126.9798516535926,
+      "address": "서울 중구 을지로1길 38 1층",
+      "icon": "🍴",
+      "naverUrl": "https://map.naver.com/p/entry/place/11619941",
+      "naverLinkStatus": "verified-place-link",
+      "googleUrl": "https://www.google.com/maps?cid=2577025229985867372",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinSourceUrl": "https://polle.com/place/2zVQ0G/%EB%AC%B4%EA%B5%90%EB%8F%99%20%EB%B6%81%EC%96%B4%EA%B5%AD%EC%A7%91",
+      "sourceUrl": "https://polle.com/place/2zVQ0G/%EB%AC%B4%EA%B5%90%EB%8F%99%20%EB%B6%81%EC%96%B4%EA%B5%AD%EC%A7%91",
+      "tip": {
+        "ko": "아침엔 북어국에 새우젓을 조금씩 넣어 간을 맞추고 오이지를 곁들여 보세요.",
+        "en": "For breakfast, season the pollock soup with a little salted shrimp and try the crunchy cucumber pickles.",
+        "ja": "朝は干しダラのスープにアミの塩辛を少しずつ。きゅうりの漬物もよく合います。",
+        "zhHans": "早餐来碗干明太鱼汤，加少许虾酱调味，配爽脆的腌黄瓜。",
+        "zhHant": "早餐來碗乾明太魚湯，加少許蝦醬調味，配爽脆的醃黃瓜。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "07:00–20:00"
+          ],
+          "tue": [
+            "07:00–20:00"
+          ],
+          "wed": [
+            "07:00–20:00"
+          ],
+          "thu": [
+            "07:00–20:00"
+          ],
+          "fri": [
+            "07:00–20:00"
+          ],
+          "sat": [
+            "07:00–15:00"
+          ],
+          "sun": [
+            "07:00–15:00"
+          ]
+        },
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=y1YCSnBe9TWq",
+        "checkedDate": "2026-12-19",
+        "verification": "conflicting-sources"
+      }
+    },
+    {
+      "name": "충무집",
+      "enName": "Chungmujip",
+      "jaName": "チュンムジプ",
+      "zhHansName": "Chungmujip",
+      "zhHantName": "Chungmujip",
+      "descs": {
+        "ko": "통영식 해산물",
+        "en": "Tongyeong seafood",
+        "ja": "統営の海鮮料理",
+        "zhHans": "统营海鲜料理",
+        "zhHant": "統營海鮮料理"
+      },
+      "desc": "Tongyeong seafood",
+      "category": "food",
+      "lat": 37.567371332102695,
+      "lng": 126.98200243980381,
+      "address": "서울 중구 을지로3길 30-14 1층",
+      "icon": "🍴",
+      "naverUrl": "https://map.naver.com/p/entry/place/11718809",
+      "naverLinkStatus": "verified-place-link",
+      "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B6%A9%EB%AC%B4%EC%A7%91%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EC%9D%84%EC%A7%80%EB%A1%9C3%EA%B8%B8%2030-14%201%EC%B8%B5&query_place_id=ChIJf_MfeO6ifDURu84vOBJIpBs",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinSourceUrl": "https://polle.com/place/4JjLAV/%EC%B6%A9%EB%AC%B4%EC%A7%91",
+      "sourceUrl": "https://polle.com/place/4JjLAV/%EC%B6%A9%EB%AC%B4%EC%A7%91",
+      "tip": {
+        "ko": "갈치조림에 통영식 멍게밥을 곁들여 보세요. 멍게밥은 단독 주문이 어려워요.",
+        "en": "Pair the braised cutlassfish with sea squirt rice, a Tongyeong specialty served as an add-on.",
+        "ja": "太刀魚の煮付けに統営名物のホヤご飯を追加してみてください。ホヤご飯は単品注文不可です。",
+        "zhHans": "炖带鱼配统营特色海鞘饭，海鞘饭需搭配主菜点。",
+        "zhHant": "燉白帶魚配統營特色海鞘飯，海鞘飯需搭配主菜點。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "11:30–15:00",
+            "17:00–22:00"
+          ],
+          "tue": [
+            "11:30–15:00",
+            "17:00–22:00"
+          ],
+          "wed": [
+            "11:30–15:00",
+            "17:00–22:00"
+          ],
+          "thu": [
+            "11:30–15:00",
+            "17:00–22:00"
+          ],
+          "fri": [
+            "11:30–15:00",
+            "17:00–22:00"
+          ],
+          "sat": [
+            "11:30–15:00",
+            "17:00–20:00"
+          ],
+          "sun": []
+        },
+        "sourceUrl": "https://www.ktriptips.com/kor/food/4161494",
+        "checkedDate": "2026-12-19"
+      }
+    },
+    {
+      "name": "애성회관",
+      "enName": "Aeseong Hoegwan",
+      "jaName": "エソン会館",
+      "zhHansName": "Aeseong Hoegwan",
+      "zhHantName": "Aeseong Hoegwan",
+      "descs": {
+        "ko": "한우곰탕",
+        "en": "Korean beef soup",
+        "ja": "韓牛コムタン",
+        "zhHans": "韩牛清汤饭",
+        "zhHant": "韓牛清湯飯"
+      },
+      "desc": "Korean beef soup",
+      "category": "food",
+      "lat": 37.562438624585745,
+      "lng": 126.97892004924152,
+      "address": "서울 중구 남대문로5길 23 세창빌딩 1층",
+      "icon": "🍴",
+      "naverUrl": "https://map.naver.com/p/entry/place/32770171",
+      "naverLinkStatus": "verified-place-link",
+      "googleUrl": "https://www.google.com/maps?cid=13687055620991101998",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinSourceUrl": "https://polle.com/place/1xuvrq/%EC%95%A0%EC%84%B1%ED%9A%8C%EA%B4%80",
+      "sourceUrl": "https://polle.com/place/1xuvrq/%EC%95%A0%EC%84%B1%ED%9A%8C%EA%B4%80",
+      "tip": {
+        "ko": "한우곰탕에 고기를 넉넉히 드시려면 ‘특’으로 주문해 보세요.",
+        "en": "For extra Korean beef in your soup, ask for the larger portion marked 특.",
+        "ja": "韓牛コムタンのお肉をたっぷり味わうなら「특（特）」がおすすめ。",
+        "zhHans": "想多吃点韩牛，点菜单上标有「특」的加量版。",
+        "zhHant": "想多吃點韓牛，點菜單上標有「특」的加量版。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "10:00–15:30",
+            "17:00–21:00"
+          ],
+          "tue": [
+            "10:00–15:30",
+            "17:00–21:00"
+          ],
+          "wed": [
+            "10:00–15:30",
+            "17:00–21:00"
+          ],
+          "thu": [
+            "10:00–15:30",
+            "17:00–21:00"
+          ],
+          "fri": [
+            "10:00–15:30",
+            "17:00–21:00"
+          ],
+          "sat": [
+            "10:00–15:30",
+            "17:00–20:00"
+          ],
+          "sun": []
+        },
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=7hVyqU2qXf1W",
+        "checkedDate": "2026-12-19"
+      }
+    },
+    {
+      "name": "효제루",
+      "enName": "Hyojeru",
+      "jaName": "ヒョジェル",
+      "zhHansName": "Hyojeru",
+      "zhHantName": "Hyojeru",
+      "descs": {
+        "ko": "해물짬뽕과 탕수육",
+        "en": "Spicy seafood noodles",
+        "ja": "海鮮チャンポンと酢豚",
+        "zhHans": "海鲜辣汤面和糖醋肉",
+        "zhHant": "海鮮辣湯麵和糖醋肉"
+      },
+      "desc": "Spicy seafood noodles",
+      "category": "food",
+      "lat": 37.5726881681784,
+      "lng": 127.00219370857995,
+      "address": "서울 종로구 대학로 18 1층",
+      "icon": "🍴",
+      "naverUrl": "https://map.naver.com/p/entry/place/1523773931",
+      "naverLinkStatus": "verified-place-link",
+      "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%9A%A8%EC%A0%9C%EB%A3%A8%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EB%8C%80%ED%95%99%EB%A1%9C%2018%201%EC%B8%B5&query_place_id=ChIJr1DzDsGjfDURuYBJZ3tWKhU",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinSourceUrl": "https://polle.com/place/3I2Kwx/%ED%9A%A8%EC%A0%9C%EB%A3%A8",
+      "sourceUrl": "https://polle.com/place/3I2Kwx/%ED%9A%A8%EC%A0%9C%EB%A3%A8",
+      "tip": {
+        "ko": "해물짬뽕의 매콤한 국물에 바삭하고 달콤한 탕수육을 곁들여 보세요.",
+        "en": "Balance the spicy seafood noodle soup with crisp sweet-and-sour pork to share.",
+        "ja": "辛い海鮮チャンポンには、サクッと甘酸っぱい酢豚をシェアして。",
+        "zhHans": "海鲜辣汤面配一份酥脆酸甜的糖醋肉，适合一起分享。",
+        "zhHant": "海鮮辣湯麵配一份酥脆酸甜的糖醋肉，適合一起分享。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "11:00–15:00",
+            "17:00–21:00"
+          ],
+          "tue": [
+            "11:00–15:00",
+            "17:00–21:00"
+          ],
+          "wed": [
+            "11:00–15:00",
+            "17:00–21:00"
+          ],
+          "thu": [
+            "11:00–15:00",
+            "17:00–21:00"
+          ],
+          "fri": [
+            "11:00–15:00",
+            "17:00–21:00"
+          ],
+          "sat": [],
+          "sun": []
+        },
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=Z9QaHOVpLFod",
+        "checkedDate": "2026-12-19",
+        "lastOrder": "13:30 / 19:30"
+      }
+    },
+    {
+      "name": "꿉당 성수점",
+      "enName": "Kkubdang Seongsu",
+      "jaName": "クプタン 聖水店",
+      "zhHansName": "Kkubdang Seongsu",
+      "zhHantName": "Kkubdang Seongsu",
+      "descs": {
+        "ko": "코쿠미 목살",
+        "en": "Grilled pork collar",
+        "ja": "豚肩ロース焼き",
+        "zhHans": "炭烤猪肩颈肉",
+        "zhHant": "炭烤豬肩頸肉"
+      },
+      "desc": "Grilled pork collar",
+      "category": "food",
+      "lat": 37.54322767821278,
+      "lng": 127.05764151826742,
+      "address": "서울 성동구 성수이로20길 10 경협회관 104호",
+      "icon": "🍴",
+      "naverUrl": "https://map.naver.com/p/entry/place/1739440199",
+      "naverLinkStatus": "verified-place-link",
+      "googleUrl": "https://www.google.com/maps?cid=16204548897865048625",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinSourceUrl": "https://polle.com/place/1fBGzz/%EA%BF%89%EB%8B%B9",
+      "sourceUrl": "https://polle.com/place/1fBGzz/%EA%BF%89%EB%8B%B9",
+      "tip": {
+        "ko": "코쿠미 목살은 첫 점을 소스 없이 드셔 보세요. 두툼한 고기의 육즙을 느끼기 좋아요.",
+        "en": "Try the first bite of thick-cut Kokumi pork collar without sauce to taste the juices.",
+        "ja": "厚切りのコクミモクサルは、最初の一切れをタレなしで味わってみてください。",
+        "zhHans": "厚切的招牌猪肩颈肉，第一口先不蘸酱，品尝肉汁的鲜甜。",
+        "zhHant": "厚切的招牌豬肩頸肉，第一口先不沾醬，品嚐肉汁的鮮甜。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "15:00–23:00"
+          ],
+          "tue": [
+            "15:00–23:00"
+          ],
+          "wed": [
+            "15:00–23:00"
+          ],
+          "thu": [
+            "15:00–23:00"
+          ],
+          "fri": [
+            "15:00–23:00"
+          ],
+          "sat": [
+            "12:00–23:00"
+          ],
+          "sun": [
+            "12:00–23:00"
+          ]
+        },
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=eVSXdzJKBlzz",
+        "checkedDate": "2026-12-19",
+        "lastOrder": "22:15"
+      }
+    },
+    {
+      "name": "깡통만두",
+      "enName": "Kkangtong Mandu",
+      "jaName": "カントンマンドゥ",
+      "zhHansName": "Kkangtong Mandu",
+      "zhHantName": "Kkangtong Mandu",
+      "descs": {
+        "ko": "칼만두",
+        "en": "Knife-cut noodles and dumplings",
+        "ja": "手打ち麺と餃子",
+        "zhHans": "刀切面和饺子",
+        "zhHant": "刀切麵和餃子"
+      },
+      "desc": "Knife-cut noodles and dumplings",
+      "category": "food",
+      "lat": 37.57815006491617,
+      "lng": 126.98609139994916,
+      "address": "서울 종로구 북촌로2길 5-6 1층",
+      "icon": "🍴",
+      "naverUrl": "https://map.naver.com/p/entry/place/11863403",
+      "naverLinkStatus": "verified-place-link",
+      "googleUrl": "https://www.google.com/maps?cid=15419032134988940523",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinSourceUrl": "https://polle.com/place/3eEe8h/%EA%B9%A1%ED%86%B5%EB%A7%8C%EB%91%90",
+      "sourceUrl": "https://polle.com/place/3eEe8h/%EA%B9%A1%ED%86%B5%EB%A7%8C%EB%91%90",
+      "tip": {
+        "ko": "칼만두 한 그릇이면 칼국수와 만두를 함께 맛볼 수 있어요.",
+        "en": "Order kalmandu for hand-cut noodles and dumplings in one bowl of broth.",
+        "ja": "カルマンドゥなら、カルグクスと餃子を一杯で味わえます。",
+        "zhHans": "点「칼만두」，一碗汤里就有手切面和饺子。",
+        "zhHant": "點「칼만두」，一碗湯裡就有手切麵和餃子。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "11:30–15:30",
+            "17:00–21:00"
+          ],
+          "tue": [
+            "11:30–15:30",
+            "17:00–21:00"
+          ],
+          "wed": [
+            "11:30–15:30",
+            "17:00–21:00"
+          ],
+          "thu": [
+            "11:30–15:30",
+            "17:00–21:00"
+          ],
+          "fri": [
+            "11:30–15:30",
+            "17:00–21:00"
+          ],
+          "sat": [
+            "11:30–20:00"
+          ],
+          "sun": []
+        },
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=Te0e56ZL6lxA",
+        "checkedDate": "2026-12-19"
+      }
+    },
+    {
+      "name": "영춘옥",
+      "enName": "Yeongchunok",
+      "jaName": "ヨンチュノク",
+      "zhHansName": "Yeongchunok",
+      "zhHantName": "Yeongchunok",
+      "descs": {
+        "ko": "곰탕과 꼬리곰탕",
+        "en": "Beef and oxtail soups",
+        "ja": "コムタンと牛テールスープ",
+        "zhHans": "牛肉汤和牛尾汤",
+        "zhHant": "牛肉湯和牛尾湯"
+      },
+      "desc": "Beef and oxtail soups",
+      "category": "food",
+      "lat": 37.57135922277871,
+      "lng": 126.99152791015679,
+      "address": "서울 종로구 돈화문로5가길 13",
+      "icon": "🍴",
+      "naverUrl": "https://map.naver.com/p/entry/place/11712508",
+      "naverLinkStatus": "verified-place-link",
+      "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%98%81%EC%B6%98%EC%98%A5%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EB%8F%88%ED%99%94%EB%AC%B8%EB%A1%9C5%EA%B0%80%EA%B8%B8%2013&query_place_id=ChIJ2c4g_d2ifDUR_4RLSsQ4PtE",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinSourceUrl": "https://polle.com/place/1rvDjR/%EC%98%81%EC%B6%98%EC%98%A5",
+      "sourceUrl": "https://polle.com/place/1rvDjR/%EC%98%81%EC%B6%98%EC%98%A5",
+      "tip": {
+        "ko": "처음엔 기본 곰탕을, 뼈에 붙은 살을 발라 드시려면 꼬리곰탕을 골라보세요.",
+        "en": "Start with the classic beef soup, or choose oxtail if you like picking tender meat off the bone.",
+        "ja": "初めてなら定番のコムタンを。骨付き肉が好きなら牛テールスープもおすすめ。",
+        "zhHans": "初次来可点招牌牛肉汤，喜欢啃骨边肉就选牛尾汤。",
+        "zhHant": "初次來可點招牌牛肉湯，喜歡啃骨邊肉就選牛尾湯。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "00:00–24:00"
+          ],
+          "tue": [
+            "00:00–24:00"
+          ],
+          "wed": [
+            "00:00–24:00"
+          ],
+          "thu": [
+            "00:00–24:00"
+          ],
+          "fri": [
+            "00:00–24:00"
+          ],
+          "sat": [
+            "00:00–24:00"
+          ],
+          "sun": [
+            "00:00–24:00"
+          ]
+        },
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=UvhFuVUiB5mH",
+        "checkedDate": "2026-12-19"
+      }
+    },
+    {
+      "name": "홍연",
+      "enName": "Hong Yuan · The Westin Josun Seoul",
+      "jaName": "紅縁 ウェスティン朝鮮ソウル",
+      "zhHansName": "Hong Yuan · The Westin Josun Seoul",
+      "zhHantName": "Hong Yuan · The Westin Josun Seoul",
+      "descs": {
+        "ko": "광둥 요리와 딤섬",
+        "en": "Cantonese dining and dim sum",
+        "ja": "広東料理と点心",
+        "zhHans": "粤菜与点心",
+        "zhHant": "粵菜與點心"
+      },
+      "desc": "Cantonese dining and dim sum",
+      "category": "food",
+      "lat": 37.564484115397036,
+      "lng": 126.98018442435256,
+      "address": "서울 중구 소공로 106 웨스틴 조선 서울 LL층",
+      "icon": "🍴",
+      "naverUrl": "https://map.naver.com/p/entry/place/21193546",
+      "naverLinkStatus": "verified-place-link",
+      "googleUrl": "https://www.google.com/maps?cid=7712866944621971712",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinSourceUrl": "https://polle.com/place/1H8dEM/%ED%99%8D%EC%97%B0",
+      "sourceUrl": "https://polle.com/place/1H8dEM/%ED%99%8D%EC%97%B0",
+      "tip": {
+        "ko": "금선 점심 코스를 예약할 때 새우 딤섬 하가우가 포함되는지 확인해 보세요.",
+        "en": "When booking the Geumseon lunch course, ask if it includes har gow (shrimp dumplings).",
+        "ja": "金膳ランチコースの予約時に、海老蒸し餃子が含まれるか確認してみてください。",
+        "zhHans": "预订金膳午餐套餐时，可先问问当天是否有虾饺。",
+        "zhHant": "預訂金膳午餐套餐時，可先問問當天是否有蝦餃。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "12:00–15:00",
+            "18:00–22:00"
+          ],
+          "tue": [
+            "12:00–15:00",
+            "18:00–22:00"
+          ],
+          "wed": [
+            "12:00–15:00",
+            "18:00–22:00"
+          ],
+          "thu": [
+            "12:00–15:00",
+            "18:00–22:00"
+          ],
+          "fri": [
+            "12:00–15:00",
+            "18:00–22:00"
+          ],
+          "sat": [
+            "12:00–15:00",
+            "18:00–22:00"
+          ],
+          "sun": [
+            "12:00–15:00",
+            "18:00–22:00"
+          ]
+        },
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=1ZopVGgjNEZk",
+        "checkedDate": "2026-12-19",
+        "lastOrder": "14:30 / 21:30"
+      }
+    },
+    {
+      "name": "철철복집",
+      "enName": "Cheolcheol Bokjip",
+      "jaName": "チョルチョルポクチプ",
+      "zhHansName": "Cheolcheol Bokjip",
+      "zhHantName": "Cheolcheol Bokjip",
+      "descs": {
+        "ko": "복지리와 복매운탕",
+        "en": "Pufferfish soup",
+        "ja": "ふぐのスープ",
+        "zhHans": "河豚汤",
+        "zhHant": "河豚湯"
+      },
+      "desc": "Pufferfish soup",
+      "category": "food",
+      "lat": 37.56736060851533,
+      "lng": 126.98133819082706,
+      "address": "서울 중구 을지로3길 29 1층",
+      "icon": "🍴",
+      "naverUrl": "https://map.naver.com/p/entry/place/19873576",
+      "naverLinkStatus": "verified-place-link",
+      "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B2%A0%EC%B2%A0%EB%B3%B5%EC%A7%91%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EC%9D%84%EC%A7%80%EB%A1%9C3%EA%B8%B8%2029%201%EC%B8%B5&query_place_id=ChIJl8YYfO6ifDURbF3ySeflJmc",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinSourceUrl": "https://polle.com/place/4NH2HV/%EC%B2%A0%EC%B2%A0%EB%B3%B5%EC%A7%91",
+      "sourceUrl": "https://polle.com/place/4NH2HV/%EC%B2%A0%EC%B2%A0%EB%B3%B5%EC%A7%91",
+      "tip": {
+        "ko": "맑은 국물은 복지리, 얼큰한 국물은 복매운탕으로 주문하세요.",
+        "en": "For a clear pufferfish broth, order bokjiri. For a spicy version, ask for bokmaeuntang.",
+        "ja": "澄んだふぐスープならポクチリ、辛いものならポクメウンタンをどうぞ。",
+        "zhHans": "清汤河豚点「복지리」，喜欢辣汤就点「복매운탕」。",
+        "zhHant": "清湯河豚點「복지리」，喜歡辣湯就點「복매운탕」。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "11:30–14:30",
+            "16:30–22:00"
+          ],
+          "tue": [
+            "11:30–14:30",
+            "16:30–22:00"
+          ],
+          "wed": [
+            "11:30–14:30",
+            "16:30–22:00"
+          ],
+          "thu": [
+            "11:30–14:30",
+            "16:30–22:00"
+          ],
+          "fri": [
+            "11:30–14:30",
+            "16:30–22:00"
+          ],
+          "sat": [
+            "11:30–14:30",
+            "16:30–22:00"
+          ],
+          "sun": []
+        },
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=6TIkRriByvkW",
+        "checkedDate": "2026-12-19",
+        "lastOrder": "21:00"
+      }
+    },
+    {
+      "name": "오레노 라멘 본점",
+      "enName": "Oreno Ramen Main Branch",
+      "jaName": "オレノラーメン 本店",
+      "zhHansName": "Oreno Ramen Main Branch",
+      "zhHantName": "Oreno Ramen Main Branch",
+      "descs": {
+        "ko": "닭 육수 라멘",
+        "en": "Chicken paitan ramen",
+        "ja": "鶏白湯ラーメン",
+        "zhHans": "鸡白汤拉面",
+        "zhHant": "雞白湯拉麵"
+      },
+      "desc": "Chicken paitan ramen",
+      "category": "food",
+      "lat": 37.54725778648594,
+      "lng": 126.91783705771476,
+      "address": "서울 마포구 독막로8길 16 1층",
+      "icon": "🍴",
+      "naverUrl": "https://map.naver.com/p/entry/place/814481697",
+      "naverLinkStatus": "verified-place-link",
+      "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%98%A4%EB%A0%88%EB%85%B8%20%EB%9D%BC%EB%A9%98%20%EB%B3%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%85%EB%A7%89%EB%A1%9C8%EA%B8%B8%2016%201%EC%B8%B5&query_place_id=ChIJqYTmWtGYfDURryq7AaODZoc",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinSourceUrl": "https://polle.com/place/5B0lI8/%EC%98%A4%EB%A0%88%EB%85%B8%20%EB%9D%BC%EB%A9%98",
+      "sourceUrl": "https://polle.com/place/5B0lI8/%EC%98%A4%EB%A0%88%EB%85%B8%20%EB%9D%BC%EB%A9%98",
+      "tip": {
+        "ko": "진한 닭 육수의 토리빠이탄이 대표 메뉴예요. 매콤한 맛은 카라빠이탄을 고르세요.",
+        "en": "Try the signature tori paitan for a rich chicken broth, or kara paitan for a spicy kick.",
+        "ja": "濃厚な鶏白湯が看板メニュー。辛いものが好きなら辛白湯をどうぞ。",
+        "zhHans": "招牌鸡白汤浓郁醇厚，喜欢辣味可选辣白汤。",
+        "zhHant": "招牌雞白湯濃郁醇厚，喜歡辣味可選辣白湯。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "11:00–22:00"
+          ],
+          "tue": [
+            "11:00–22:00"
+          ],
+          "wed": [
+            "11:00–22:00"
+          ],
+          "thu": [
+            "11:00–22:00"
+          ],
+          "fri": [
+            "11:00–22:00"
+          ],
+          "sat": [
+            "11:00–22:00"
+          ],
+          "sun": [
+            "11:00–22:00"
+          ]
+        },
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=wJpwvXzEFYVj",
+        "checkedDate": "2026-12-19",
+        "lastOrder": "21:30"
+      }
+    },
+    {
+      "name": "교다이야",
+      "enName": "Kyodaiya",
+      "jaName": "兄弟家",
+      "zhHansName": "Kyodaiya",
+      "zhHantName": "Kyodaiya",
+      "descs": {
+        "ko": "수타 우동",
+        "en": "Handmade udon",
+        "ja": "手打ちうどん",
+        "zhHans": "手打乌冬面",
+        "zhHant": "手打烏龍麵"
+      },
+      "desc": "Handmade udon",
+      "category": "food",
+      "lat": 37.5468557732086,
+      "lng": 126.91320686613611,
+      "address": "서울 마포구 성지길 39 1층",
+      "icon": "🍴",
+      "naverUrl": "https://map.naver.com/p/entry/place/36864685",
+      "naverLinkStatus": "verified-place-link",
+      "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B5%90%EB%8B%A4%EC%9D%B4%EC%95%BC%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%84%B1%EC%A7%80%EA%B8%B8%2039%201%EC%B8%B5&query_place_id=ChIJn5sM9u6efDURMountCMxj_Y",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinSourceUrl": "https://polle.com/place/2jkNbk/%EA%B5%90%EB%8B%A4%EC%9D%B4%EC%95%BC",
+      "sourceUrl": "https://polle.com/place/2jkNbk/%EA%B5%90%EB%8B%A4%EC%9D%B4%EC%95%BC",
+      "tip": {
+        "ko": "덴뿌라우동으로 튀김까지 즐기거나 가케우동으로 면과 국물에 집중해 보세요.",
+        "en": "Order tempura udon for crisp fritters, or kake udon to focus on the noodles and broth.",
+        "ja": "揚げ物も楽しむなら天ぷらうどん、麺とだしを味わうならかけうどんがおすすめ。",
+        "zhHans": "想吃炸物就点天妇罗乌冬面，想细品面条和汤底就点清汤乌冬面。",
+        "zhHant": "想吃炸物就點天婦羅烏龍麵，想細品麵條和湯底就點清湯烏龍麵。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [],
+          "tue": [
+            "11:00–15:00",
+            "17:00–20:30"
+          ],
+          "wed": [
+            "11:00–15:00",
+            "17:00–20:30"
+          ],
+          "thu": [
+            "11:00–15:00",
+            "17:00–20:30"
+          ],
+          "fri": [
+            "11:00–15:00",
+            "17:00–20:30"
+          ],
+          "sat": [
+            "11:00–15:00",
+            "17:00–20:30"
+          ],
+          "sun": [
+            "11:00–15:00",
+            "17:00–20:30"
+          ]
+        },
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=FnqoA13qRDU4",
+        "checkedDate": "2026-12-19"
+      }
+    },
+    {
+      "name": "회현식당",
+      "enName": "Hoehyeon Sikdang",
+      "jaName": "会賢食堂",
+      "zhHansName": "Hoehyeon Sikdang",
+      "zhHantName": "Hoehyeon Sikdang",
+      "descs": {
+        "ko": "제철 생선정식",
+        "en": "Seasonal fish set lunch",
+        "ja": "旬の魚定食",
+        "zhHans": "时令鱼定食",
+        "zhHant": "時令魚定食"
+      },
+      "desc": "Seasonal fish set lunch",
+      "category": "food",
+      "lat": 37.557010484726796,
+      "lng": 126.97768394736326,
+      "address": "서울 중구 퇴계로2길 9-8 1층",
+      "icon": "🍴",
+      "naverUrl": "https://map.naver.com/p/entry/place/1789189624",
+      "naverLinkStatus": "verified-place-link",
+      "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%9A%8C%ED%98%84%EC%8B%9D%EB%8B%B9%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%ED%87%B4%EA%B3%84%EB%A1%9C2%EA%B8%B8%209-8%201%EC%B8%B5&query_place_id=ChIJqWCbg-6jfDURorq5g1aJGeM",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinSourceUrl": "https://polle.com/place/1uzSYM/%ED%9A%8C%ED%98%84%EC%8B%9D%EB%8B%B9",
+      "sourceUrl": "https://polle.com/place/1uzSYM/%ED%9A%8C%ED%98%84%EC%8B%9D%EB%8B%B9",
+      "tip": {
+        "ko": "점심 생선정식으로 구이와 조림을 함께 맛보세요. 생선은 계절에 따라 달라져요.",
+        "en": "The lunch set pairs grilled and simmered fish with rice. The fish changes with the seasons.",
+        "ja": "ランチの魚定食は焼き魚と煮魚を一度に楽しめます。魚は季節替わりです。",
+        "zhHans": "午市鱼定食可同时品尝烤鱼和炖鱼，鱼种随季节变化。",
+        "zhHant": "午間魚定食可同時品嚐烤魚和燉魚，魚種隨季節變化。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "11:30–15:00",
+            "17:30–21:00"
+          ],
+          "tue": [
+            "11:30–15:00",
+            "17:30–21:00"
+          ],
+          "wed": [
+            "11:30–15:00",
+            "17:30–21:00"
+          ],
+          "thu": [
+            "11:30–15:00",
+            "17:30–21:00"
+          ],
+          "fri": [
+            "11:30–15:00",
+            "17:30–21:00"
+          ],
+          "sat": [],
+          "sun": []
+        },
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=epJ4fstzgKq1",
+        "checkedDate": "2026-12-19"
+      }
+    },
+    {
+      "name": "진주회관",
+      "enName": "Jinju Hoegwan",
+      "jaName": "晋州会館",
+      "zhHansName": "Jinju Hoegwan",
+      "zhHantName": "Jinju Hoegwan",
+      "descs": {
+        "ko": "콩국수",
+        "en": "Cold noodles in soy milk",
+        "ja": "豆乳冷麺",
+        "zhHans": "豆浆冷面",
+        "zhHant": "豆漿冷麵"
+      },
+      "desc": "Cold noodles in soy milk",
+      "category": "food",
+      "lat": 37.56248361843001,
+      "lng": 126.9745289525913,
+      "address": "서울 중구 세종대로11길 26",
+      "icon": "🍴",
+      "naverUrl": "https://map.naver.com/p/entry/place/11679660",
+      "naverLinkStatus": "verified-place-link",
+      "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A7%84%EC%A3%BC%ED%9A%8C%EA%B4%80%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EC%84%B8%EC%A2%85%EB%8C%80%EB%A1%9C11%EA%B8%B8%2026&query_place_id=ChIJUVggIgCjfDURTUZ-WMMLdR8",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinSourceUrl": "https://polle.com/place/3vb0lO/%EC%A7%84%EC%A3%BC%ED%9A%8C%EA%B4%80",
+      "sourceUrl": "https://polle.com/place/3vb0lO/%EC%A7%84%EC%A3%BC%ED%9A%8C%EA%B4%80",
+      "tip": {
+        "ko": "진한 콩국수는 계절에 따라 판매 여부를 확인하세요. 따뜻한 섞어찌개도 있어요.",
+        "en": "Check whether the cold soy milk noodles are in season. For a hot meal, try the mixed stew (섞어찌개).",
+        "ja": "濃厚な豆乳冷麺は季節により要確認。温かい料理ならミックスチゲもあります。",
+        "zhHans": "浓豆浆冷面有季节限制，点餐前请先确认。想吃热食可以试试什锦锅。",
+        "zhHant": "濃豆漿冷麵有季節限制，點餐前請先確認。想吃熱食可以試試什錦鍋。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "11:00–21:00"
+          ],
+          "tue": [
+            "11:00–21:00"
+          ],
+          "wed": [
+            "11:00–21:00"
+          ],
+          "thu": [
+            "11:00–21:00"
+          ],
+          "fri": [
+            "11:00–21:00"
+          ],
+          "sat": [
+            "11:00–14:00",
+            "15:00–20:00"
+          ],
+          "sun": []
+        },
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=3Iupq3x5RoJ6",
+        "checkedDate": "2026-12-19"
+      }
+    },
+    {
+      "name": "부촌육회",
+      "enName": "Buchon Yukhoe Main Branch",
+      "jaName": "プチョンユッケ 本店",
+      "zhHansName": "Buchon Yukhoe Main Branch",
+      "zhHantName": "Buchon Yukhoe Main Branch",
+      "descs": {
+        "ko": "육회비빔밥",
+        "en": "Raw beef bibimbap",
+        "ja": "ユッケビビンバ",
+        "zhHans": "生牛肉拌饭",
+        "zhHant": "生牛肉拌飯"
+      },
+      "desc": "Raw beef bibimbap",
+      "category": "food",
+      "lat": 37.57038236765912,
+      "lng": 126.99992272835118,
+      "address": "서울 종로구 종로 200-12",
+      "icon": "🍴",
+      "naverUrl": "https://map.naver.com/p/entry/place/36428555",
+      "naverLinkStatus": "verified-place-link",
+      "googleUrl": "https://www.google.com/maps?cid=3621053671024990226",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinSourceUrl": "https://polle.com/place/34qiru/%EB%B6%80%EC%B4%8C%EC%9C%A1%ED%9A%8C",
+      "sourceUrl": "https://polle.com/place/34qiru/%EB%B6%80%EC%B4%8C%EC%9C%A1%ED%9A%8C",
+      "tip": {
+        "ko": "광장시장 본점에서 육회비빔밥을 드셔 보세요. 생소고기에 아삭한 배와 채소가 잘 어울려요.",
+        "en": "At the Gwangjang Market main shop, try bibimbap with raw beef, crisp pear and vegetables.",
+        "ja": "広蔵市場の本店では、生の牛肉に梨と野菜を合わせたユッケビビンバをぜひ。",
+        "zhHans": "在广藏市场本店尝尝生牛肉拌饭，脆梨和蔬菜让口感更清爽。",
+        "zhHant": "在廣藏市場本店嚐嚐生牛肉拌飯，脆梨和蔬菜讓口感更清爽。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "10:00–15:00",
+            "16:00–21:30"
+          ],
+          "tue": [
+            "10:00–15:00",
+            "16:00–21:30"
+          ],
+          "wed": [
+            "10:00–15:00",
+            "16:00–21:30"
+          ],
+          "thu": [
+            "10:00–15:00",
+            "16:00–21:30"
+          ],
+          "fri": [
+            "10:00–15:00",
+            "16:00–21:30"
+          ],
+          "sat": [
+            "10:00–21:30"
+          ],
+          "sun": [
+            "10:00–21:30"
+          ]
+        },
+        "sourceUrl": "https://gajaseoul.com/ko/store/buchon_yukhoe",
+        "checkedDate": "2026-12-19",
+        "lastOrder": "21:00",
+        "verification": "conflicting-sources"
+      }
+    },
+    {
+      "name": "은주정",
+      "enName": "Eunjujeong",
+      "jaName": "ウンジュジョン",
+      "zhHansName": "Eunjujeong",
+      "zhHantName": "Eunjujeong",
+      "descs": {
+        "ko": "김치찌개와 삼겹살",
+        "en": "Kimchi stew and pork belly",
+        "ja": "キムチチゲとサムギョプサル",
+        "zhHans": "泡菜锅和五花肉",
+        "zhHant": "泡菜鍋和五花肉"
+      },
+      "desc": "Kimchi stew and pork belly",
+      "category": "food",
+      "lat": 37.56868249432092,
+      "lng": 126.99975728159623,
+      "address": "서울 중구 창경궁로8길 32",
+      "icon": "🍴",
+      "naverUrl": "https://map.naver.com/p/entry/place/13097213",
+      "naverLinkStatus": "verified-place-link",
+      "googleUrl": "https://www.google.com/maps?cid=18336326587960953010",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinSourceUrl": "https://polle.com/place/1mTYiz/%EC%9D%80%EC%A3%BC%EC%A0%95",
+      "sourceUrl": "https://polle.com/place/1mTYiz/%EC%9D%80%EC%A3%BC%EC%A0%95",
+      "tip": {
+        "ko": "점심에는 김치찌개 속 돼지고기를 쌈 채소에 싸 드세요. 저녁에는 삼겹살이 함께 나와요.",
+        "en": "At lunch, wrap the pork from the kimchi stew in leafy greens. Dinner includes grilled pork belly.",
+        "ja": "昼はキムチチゲの豚肉を葉野菜で包んで。夜はサムギョプサルも付きます。",
+        "zhHans": "午餐用生菜包着泡菜锅里的猪肉吃，晚餐还有烤五花肉。",
+        "zhHant": "午餐用生菜包著泡菜鍋裡的豬肉吃，晚餐還有烤五花肉。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "10:30–22:00"
+          ],
+          "tue": [
+            "10:30–22:00"
+          ],
+          "wed": [
+            "10:30–22:00"
+          ],
+          "thu": [
+            "10:30–22:00"
+          ],
+          "fri": [
+            "10:30–22:00"
+          ],
+          "sat": [
+            "10:30–22:00"
+          ],
+          "sun": []
+        },
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=KVxliDL16kgC",
+        "checkedDate": "2026-12-19",
+        "lastOrder": "21:30"
+      }
+    },
+    {
+      "name": "헤키",
+      "enName": "Heki",
+      "jaName": "ヘキ",
+      "zhHansName": "Heki",
+      "zhHantName": "Heki",
+      "descs": {
+        "ko": "안심 돈카츠",
+        "en": "Pork tenderloin cutlet",
+        "ja": "ヒレかつ",
+        "zhHans": "炸猪里脊排",
+        "zhHant": "炸豬菲力排"
+      },
+      "desc": "Pork tenderloin cutlet",
+      "category": "food",
+      "lat": 37.55524057886489,
+      "lng": 126.9097897974161,
+      "address": "서울 마포구 동교로9길 33 1층",
+      "icon": "🍴",
+      "naverUrl": "https://map.naver.com/p/entry/place/1532303105",
+      "naverLinkStatus": "verified-place-link",
+      "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%97%A4%ED%82%A4%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C9%EA%B8%B8%2033%201%EC%B8%B5&query_place_id=ChIJfaG5YNuZfDURiluVlPV0wf8",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinSourceUrl": "https://polle.com/place/2S1atM/%ED%97%A4%ED%82%A4",
+      "sourceUrl": "https://polle.com/place/2S1atM/%ED%97%A4%ED%82%A4",
+      "tip": {
+        "ko": "얇고 바삭한 튀김옷과 부드러운 안심을 함께 즐기려면 히레카츠 정식을 추천해요.",
+        "en": "Try the hire-katsu set for tender pork fillet in a thin, crisp coating.",
+        "ja": "薄くサクッとした衣と柔らかいお肉を楽しめるヒレかつ定食がおすすめ。",
+        "zhHans": "推荐猪里脊炸排定食，外皮薄脆，肉质细嫩。",
+        "zhHant": "推薦炸豬菲力排定食，外皮薄脆，肉質細嫩。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [],
+          "tue": [],
+          "wed": [
+            "11:30–15:00",
+            "17:00–20:30"
+          ],
+          "thu": [
+            "11:30–15:00",
+            "17:00–20:30"
+          ],
+          "fri": [
+            "11:30–15:00",
+            "17:00–20:30"
+          ],
+          "sat": [
+            "11:30–21:00"
+          ],
+          "sun": [
+            "11:30–21:00"
+          ]
+        },
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=6mufoSr4FzxH",
+        "checkedDate": "2026-12-19"
+      }
+    },
+    {
+      "name": "계림",
+      "enName": "Gyelim Dakdoritang · Jongno",
+      "jaName": "ケリム 鐘路本店",
+      "zhHansName": "Gyelim Dakdoritang · Jongno",
+      "zhHantName": "Gyelim Dakdoritang · Jongno",
+      "descs": {
+        "ko": "마늘 닭도리탕",
+        "en": "Spicy garlic chicken stew",
+        "ja": "にんにくたっぷりの鶏鍋",
+        "zhHans": "蒜香辣炖鸡",
+        "zhHant": "蒜香辣燉雞"
+      },
+      "desc": "Spicy garlic chicken stew",
+      "category": "food",
+      "lat": 37.57017011687401,
+      "lng": 126.99450311589881,
+      "address": "서울 종로구 돈화문로4길 39",
+      "icon": "🍴",
+      "naverUrl": "https://map.naver.com/p/entry/place/33068253",
+      "naverLinkStatus": "verified-place-link",
+      "googleUrl": "https://www.google.com/maps?cid=18422914208732722207",
+      "googleLinkStatus": "verified-place-link",
+      "googleVerifiedAt": "2026-12-19",
+      "pinSourceUrl": "https://polle.com/place/5lrNTg/%EA%B3%84%EB%A6%BC",
+      "sourceUrl": "https://polle.com/place/5lrNTg/%EA%B3%84%EB%A6%BC",
+      "tip": {
+        "ko": "닭도리탕에 듬뿍 올라간 마늘이 익도록 끓인 뒤 국물에 면을 추가해 보세요.",
+        "en": "Let the mound of minced garlic simmer into the spicy chicken stew, then add noodles to the broth.",
+        "ja": "鶏鍋のにんにくに火が通るまで煮込んで、締めに麺を加えてみてください。",
+        "zhHans": "先让辣炖鸡上的蒜末煮出香味，最后加面吸饱汤汁。",
+        "zhHant": "先讓辣燉雞上的蒜末煮出香味，最後加麵吸飽湯汁。"
+      },
+      "hours": {
+        "timeZone": "Asia/Seoul",
+        "weekly": {
+          "mon": [
+            "11:30–15:30",
+            "16:30–21:45"
+          ],
+          "tue": [
+            "11:30–15:30",
+            "16:30–21:45"
+          ],
+          "wed": [
+            "11:30–15:30",
+            "16:30–21:45"
+          ],
+          "thu": [
+            "11:30–15:30",
+            "16:30–21:45"
+          ],
+          "fri": [
+            "11:30–15:30",
+            "16:30–21:45"
+          ],
+          "sat": [
+            "11:30–15:30",
+            "16:30–21:45"
+          ],
+          "sun": []
+        },
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=VClbGd32sPtI",
+        "checkedDate": "2026-12-19",
+        "lastOrder": "20:30",
+        "verification": "conflicting-sources"
+      }
     }
   ]
 }
