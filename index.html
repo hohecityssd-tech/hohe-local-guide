@@ -1126,6 +1126,8 @@ bookingLink.addEventListener("click",()=>{
 });
 
 
+// Temporarily pause public recommendations without changing stored votes or hotel picks.
+const PUBLIC_RECOMMENDATIONS_ENABLED = false;
 const likePlaceId = ({lat,lng})=>"p-"+Math.round(lat*1e6)+"-"+Math.round(lng*1e6);
 const likeCopy = {
   ko:["추천해요","추천 취소","불러오는 중","다시 시도","이 브라우저에서는 추천을 저장할 수 없어요."],
@@ -1160,7 +1162,7 @@ function paintLike(message=""){
   likeButton.title=name;
 }
 async function syncLike(next){
-  const place=likeId; if(!place)return;
+  const place=likeId; if(!PUBLIC_RECOMMENDATIONS_ENABLED || !place)return;
   const seq=++likeSeq;
   const write=typeof next==="boolean";
   const key=getLikeKey(write);
@@ -1184,7 +1186,7 @@ async function syncLike(next){
   }
 }
 function canRecommend(place){
-  return place.category !== "hotel" && place.category !== "transport";
+  return PUBLIC_RECOMMENDATIONS_ENABLED && place.category !== "hotel" && place.category !== "transport";
 }
 function displayLike(place){
   ++likeSeq; likeState=null;
