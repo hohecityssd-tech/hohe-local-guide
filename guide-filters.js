@@ -64,6 +64,12 @@ const guideLabels = {
   cafeBar:["Café & bar","카페 & 바","カフェ＆バー","咖啡兼酒吧","咖啡兼酒吧"],
   temple:["Temple food","사찰음식","精進料理","寺院料理","寺院料理"],
   veg:["Vegetarian options","채식 메뉴","ベジタリアン対応メニュー","素食选项","素食選項"],
+  visit:["Booking & orders","예약·주문 조건","予約・注文条件","预约与点单","預約與點餐"],
+  advance:["Booking required","예약 필수","要予約","须预约","須預約"],
+  conditional:["Some bookings required","일부 예약 필수","一部要予約","部分须预约","部分須預約"],
+  courseOnly:["Course only","코스 전용","コースのみ","仅套餐","僅套餐"],
+  alcohol:["Alcohol conditions","주류 주문 조건","酒類の注文条件","酒类要求","酒類要求"],
+  beverage:["Drink conditions","음료 주문 조건","ドリンク注文条件","饮品要求","飲品要求"],
   reserve:["Booking advised","예약 권장","予約推奨","建议预约","建議預約"],
   course:["Set courses","코스 요리","コース料理","套餐料理","套餐料理"],
   picks:["Picks","엄선","厳選","精选","精選"],
@@ -120,7 +126,7 @@ function initGuideFilters({map, places, markers, locale, hasHotelPick, hotelPick
   const more = byId("filterBtn"), apply = byId("filterApply");
   const categories = ["all","food","coffee","picks","bakery","bar","shop","spot","experience","transport","hotel"];
   const menus = ["bbq","noodles","soup","street","seafood","stew","rice","chicken","pork","offal","jp","cn","west","world"];
-  const needs = ["classics","solo","breakfast","late","guides","light","drinks","groupMeal","hot","mild","temple","veg","reserve","course"];
+  const needs = ["classics","solo","breakfast","late","guides","light","drinks","groupMeal","hot","mild","temple","veg","reserve","course","advance","conditional","courseOnly","alcohol","beverage"];
   const fresh = (mode="all") => ({mode, tags:[]});
   const tagged = (p,key) => p.guideTags?.includes(key) || guideFilterTags[key]?.includes(p.name);
   const soloDishes = {
@@ -289,11 +295,12 @@ function initGuideFilters({map, places, markers, locale, hasHotelPick, hotelPick
       toggle.onclick=()=>expand(extra[0].hidden);
       expand(extra.some(b=>draft.tags.includes(b.dataset.key)));
       row.append(toggle);
-      fold("features",["classics","guides","temple","veg","reserve","course"].filter(k=>places.some(p=>p.category==="food" && tagged(p,k))));
+      fold("features",["classics","guides","temple","veg"].filter(k=>places.some(p=>p.category==="food" && tagged(p,k))));
+      fold("visit",["advance","conditional","reserve","course","courseOnly","alcohol","beverage"].filter(k=>places.some(p=>p.category==="food" && tagged(p,k))));
       fold("taste",["mild","hot"]);
     }
     group("category",categories,true);
-    if(draft.mode==="coffee") group("coffee",["drip","dessert","tea","cafeBar"].filter(k=>places.some(p=>tagged(p,k))));
+    if(draft.mode==="coffee") group("coffee",["drip","dessert","tea","cafeBar","conditional","beverage","course"].filter(k=>places.some(p=>tagged(p,k))));
     updateDraft();
   }
   nav.setAttribute("aria-label",label("filter"));

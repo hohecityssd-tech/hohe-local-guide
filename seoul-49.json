@@ -28,39 +28,59 @@
     "sourceUrl": "https://polle.com/place/2YBZ4D/%EB%B0%94%EC%9C%84%20%ED%8C%8C%EC%8A%A4%ED%83%80%EB%B0%94",
     "naverUrl": "https://map.naver.com/p/search/%EB%B0%94%EC%9C%84%ED%8C%8C%EC%8A%A4%ED%83%80%EB%B0%94%20%EB%B3%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9D%B4%ED%83%9C%EC%9B%90%EB%A1%9C54%EA%B8%B8%2016-9",
     "naverLinkStatus": "address-search",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B0%94%EC%9C%84%ED%8C%8C%EC%8A%A4%ED%83%80%EB%B0%94%20%EB%B3%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9D%B4%ED%83%9C%EC%9B%90%EB%A1%9C54%EA%B8%B8%2016-9",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B0%94%EC%9C%84%ED%8C%8C%EC%8A%A4%ED%83%80%EB%B0%94%20%EB%B3%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9D%B4%ED%83%9C%EC%9B%90%EB%A1%9C54%EA%B8%B8%2016-9&query_place_id=ChIJYVO7DQCjfDURPPFW_6-nbkI",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
-        "mon": [],
+        "mon": [
+          "17:00–23:00"
+        ],
         "tue": [
-          "17:00–23:30"
+          "17:00–23:00"
         ],
         "wed": [
-          "17:00–23:30"
+          "17:00–23:00"
         ],
         "thu": [
-          "17:00–23:30"
+          "17:00–23:00"
         ],
         "fri": [
-          "17:00–23:30"
+          "17:00–23:00"
         ],
         "sat": [
-          "17:00–23:30"
+          "17:00–23:00"
         ],
-        "sun": []
+        "sun": [
+          "17:00–23:00"
+        ]
       },
-      "sourceUrl": "https://www.tabling.co.kr/place/677ccd9566de5f069881529c",
+      "sourceUrl": "https://www.diningcode.com/profile.php?rid=kBjJffFuv1hK",
       "checkedDate": "2026-12-21",
       "verification": "conflicting-sources"
     },
     "guideTags": [
       "west",
-      "reserve"
+      "reserve",
+      "beverage"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "visitNote": {
+      "ko": "1인 1음료 주문이 필요해요. 무알코올 음료도 가능합니다. 미리 예약하는 것을 권해요.",
+      "en": "One drink per person is required. Nonalcoholic drinks count. Booking is recommended.",
+      "ja": "1人1ドリンク制です。ノンアルコールも選べます。予約がおすすめです。",
+      "zhHans": "每人须点一杯饮品，可选无酒精饮品。建议提前预约。",
+      "zhHant": "每人須點一杯飲品，可選無酒精飲品。建議提前預約。"
+    },
+    "reviewSources": [
+      "https://secretseoul.com/2027-michelin-guide-new-restaurants/",
+      "https://www.diningcode.com/profile.php?rid=kBjJffFuv1hK",
+      "https://polle.com/place/2YBZ4D/%EB%B0%94%EC%9C%84%20%ED%8C%8C%EC%8A%A4%ED%83%80%EB%B0%94",
+      "https://www.siksinhot.com/P/1216915"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=kBjJffFuv1hK",
+    "drinkConfirmedByHotel": true
   },
   {
     "name": "바위파스타바 하우스 오브 신세계 강남점",
@@ -84,7 +104,7 @@
       "zhHans": "前往House of Shinsegae一层品尝时令鲜制意面。",
       "zhHant": "前往House of Shinsegae一樓品嚐季節鮮製義大利麵。"
     },
-    "address": "서울 서초구 신반포로 176",
+    "address": "서울 서초구 신반포로 176 하우스 오브 신세계 1층",
     "lat": 37.505552107774,
     "lng": 127.00356622372,
     "pinSourceUrl": "https://jusoga.com/b/1165010700100190003000001/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%EC%84%9C%EC%B4%88%EA%B5%AC-%EC%8B%A0%EB%B0%98%ED%8F%AC%EB%A1%9C-176-%EB%B0%98%ED%8F%AC%EB%8F%99",
@@ -123,10 +143,25 @@
       "verification": "preview"
     },
     "guideTags": [
-      "west"
+      "west",
+      "advance",
+      "course"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "visitNote": {
+      "ko": "예약제로 안내됩니다. 점심·저녁 모두 코스 중심이며 무알코올 음료 이용 후기가 있어요. 단품 가능 여부는 예약 시 확인하세요.",
+      "en": "Book in advance. Lunch and dinner focus on set courses. Guests report nonalcoholic options. Ask about à la carte when booking.",
+      "ja": "予約制。昼夜ともコース中心で、ノンアルコールの利用例があります。単品は予約時にご確認ください。",
+      "zhHans": "预约制。午晚餐以套餐为主，有无酒精饮品的用餐记录。请预约时确认能否单点。",
+      "zhHant": "預約制。午晚餐以套餐為主，有無酒精飲品的用餐紀錄。請預約時確認能否單點。"
+    },
+    "reviewSources": [
+      "https://www.diningcode.com/profile.php?rid=NNIOzujpFtgK",
+      "https://www.tabling.co.kr/place/677cd74b66de5f0698927ffc",
+      "https://www.shinsegae.com/store/restaurant.do?storeCd=SC00002"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=NNIOzujpFtgK"
   },
   {
     "name": "사루카메",
@@ -150,15 +185,15 @@
       "zhHans": "一个人推荐蛤蜊拉面，含贝类。",
       "zhHant": "一個人推薦蛤蜊拉麵，含貝類。"
     },
-    "address": "서울 마포구 연남로 15",
+    "address": "서울 마포구 연남로 15 1층",
     "lat": 37.561070474277,
     "lng": 126.922674156637,
     "pinSourceUrl": "https://wso.purpleo.kr/article/12916",
     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/sarukame",
     "naverUrl": "https://map.naver.com/p/search/%EC%82%AC%EB%A3%A8%EC%B9%B4%EB%A9%94%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%97%B0%EB%82%A8%EB%A1%9C%2015",
     "naverLinkStatus": "address-search",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%82%AC%EB%A3%A8%EC%B9%B4%EB%A9%94%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%97%B0%EB%82%A8%EB%A1%9C%2015",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%82%AC%EB%A3%A8%EC%B9%B4%EB%A9%94%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%97%B0%EB%82%A8%EB%A1%9C%2015&query_place_id=ChIJTQ3uYuiYfDURYKfjeAlpp-I",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
@@ -191,9 +226,10 @@
           "17:30–20:30"
         ]
       },
-      "sourceUrl": "https://www.tabling.co.kr/place/677ccb9b66de5f06987d8d51",
+      "sourceUrl": "https://www.diningcode.com/profile.php?rid=JWjtDbGUUZVE",
       "checkedDate": "2026-12-21",
-      "verification": "preview"
+      "verification": "preview",
+      "lastOrder": "14:30 / 20:00"
     },
     "guideTags": [
       "jp",
@@ -210,7 +246,9 @@
       ]
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "reviewSources": [],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=JWjtDbGUUZVE"
   },
   {
     "name": "푸글렌 서울",
@@ -277,7 +315,9 @@
       "cafeBar"
     ],
     "photos": [],
-    "icon": "🍸"
+    "icon": "🍸",
+    "reviewSources": [],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=ZNdr9GsNz3C1"
   },
   {
     "name": "빈브라더스 커피하우스 서울",
@@ -341,10 +381,23 @@
       "lastOrder": "21:00"
     },
     "guideTags": [
-      "drip"
+      "drip",
+      "conditional"
     ],
     "photos": [],
-    "icon": "☕"
+    "icon": "☕",
+    "visitNote": {
+      "ko": "6층 시즈널 커피 바는 예약제입니다. 일반 카페는 7층으로 가세요.",
+      "en": "Reserve the seasonal coffee bar on 6F. For regular café service, go to 7F.",
+      "ja": "6階のシーズナルコーヒーバーは予約制。通常のカフェは7階です。",
+      "zhHans": "六楼季节咖啡吧需预约，普通咖啡厅在七楼。",
+      "zhHant": "六樓季節咖啡吧需預約，一般咖啡廳在七樓。"
+    },
+    "reviewSources": [
+      "https://www.maisonkorea.com/food/2026/05/a-cafe-with-a-good-view/",
+      "https://dive.hyundaicard.com/web/content/contentView.hdc?contentId=16941"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=urCeNctBgQiW"
   },
   {
     "name": "제비다방",
@@ -375,8 +428,8 @@
     "sourceUrl": "https://www.ctrplus.com/jebi",
     "naverUrl": "https://map.naver.com/p/entry/place/30830770",
     "naverLinkStatus": "verified-place-link",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EB%B9%84%EB%8B%A4%EB%B0%A9%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%99%80%EC%9A%B0%EC%82%B0%EB%A1%9C%2024",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EB%B9%84%EB%8B%A4%EB%B0%A9%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%99%80%EC%9A%B0%EC%82%B0%EB%A1%9C%2024&query_place_id=ChIJq6yLN86YfDUR0xvMAxPYxVA",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
@@ -411,7 +464,9 @@
       "cafeBar"
     ],
     "photos": [],
-    "icon": "🍸"
+    "icon": "🍸",
+    "reviewSources": [],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=ZrLG99VjYPGF"
   },
   {
     "name": "이츠야",
@@ -442,8 +497,8 @@
     "sourceUrl": "https://www.tabling.co.kr/place/677cd17466de5f069887ed9c",
     "naverUrl": "https://map.naver.com/p/search/%EC%9D%B4%EC%B8%A0%EC%95%BC%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C6%EA%B8%B8%2099-9",
     "naverLinkStatus": "address-search",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9D%B4%EC%B8%A0%EC%95%BC%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C6%EA%B8%B8%2099-9",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9D%B4%EC%B8%A0%EC%95%BC%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C6%EA%B8%B8%2099-9&query_place_id=ChIJL3DkTs2ZfDURXvVY8myLgt8",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
@@ -451,21 +506,21 @@
         "tue": [],
         "wed": [],
         "thu": [
-          "11:00–15:00"
+          "11:10–15:00"
         ],
         "fri": [
-          "11:00–15:00"
+          "11:10–15:00"
         ],
         "sat": [
-          "11:00–15:00"
+          "11:10–15:00"
         ],
         "sun": [
-          "11:00–15:00"
+          "11:10–15:00"
         ]
       },
-      "sourceUrl": "https://www.tabling.co.kr/place/677cd17466de5f069887ed9c",
+      "sourceUrl": "https://www.diningcode.com/profile.php?rid=I4naqK276hDm",
       "checkedDate": "2026-12-21",
-      "verification": "preview"
+      "verification": "conflicting-sources"
     },
     "guideTags": [
       "jp",
@@ -479,7 +534,9 @@
       ]
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "reviewSources": [],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=I4naqK276hDm"
   },
   {
     "name": "우동 카덴 합정",
@@ -510,8 +567,8 @@
     "sourceUrl": "https://www.caden.co.kr/",
     "naverUrl": "https://map.naver.com/p/search/%EC%9A%B0%EB%8F%99%20%EC%B9%B4%EB%8D%B4%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C7%EC%95%88%EA%B8%B8%202-1",
     "naverLinkStatus": "address-search",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9A%B0%EB%8F%99%20%EC%B9%B4%EB%8D%B4%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C7%EC%95%88%EA%B8%B8%202-1",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9A%B0%EB%8F%99%20%EC%B9%B4%EB%8D%B4%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C7%EC%95%88%EA%B8%B8%202-1&query_place_id=ChIJnU2xadeYfDUR7rXklRNYAxE",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
@@ -556,7 +613,19 @@
       ]
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "visitNote": {
+      "ko": "우동 매장은 현장 대기 방식이에요. 이자카야 예약과 구분하세요.",
+      "en": "Join the udon queue on arrival. Izakaya bookings are separate.",
+      "ja": "うどん店は現地で順番待ち。居酒屋の予約とは別です。",
+      "zhHans": "乌冬面店现场排队，居酒屋预约另计。",
+      "zhHant": "烏龍麵店現場排隊，居酒屋預約另計。"
+    },
+    "reviewSources": [
+      "https://commaend.co.kr/%EC%A0%95%ED%98%B8%EC%98%81-%EC%8B%9D%EB%8B%B9-%EC%B9%B4%EB%8D%B4-%EC%98%88%EC%95%BD",
+      "https://www.menupan.com/restaurant/onepage.asp?acode=J104131"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=8ocsKTUtSIrx"
   },
   {
     "name": "하동관 명동본점",
@@ -631,7 +700,18 @@
       ]
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "visitNote": {
+      "ko": "예약 없이 도착 순서대로 입장하는 곳입니다.",
+      "en": "Seating is first come, first served.",
+      "ja": "予約なしの先着順です。",
+      "zhHans": "无需预约，按到店顺序入座。",
+      "zhHant": "無需預約，按到店順序入座。"
+    },
+    "reviewSources": [
+      "https://www.prettykeep.com/restaurant/hadongkwan-P000000090"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=Hb8688CMZCBd"
   },
   {
     "name": "양미옥 남대문점",
@@ -689,9 +769,10 @@
           "11:30–22:00"
         ]
       },
-      "sourceUrl": "https://www.tabling.co.kr/place/677ccb8766de5f06987d68c5",
+      "sourceUrl": "https://www.diningcode.com/profile.php?rid=gfuQTCywSZe5",
       "checkedDate": "2026-12-21",
-      "verification": "preview"
+      "verification": "preview",
+      "lastOrder": "21:00"
     },
     "guideTags": [
       "bbq",
@@ -700,7 +781,9 @@
       "drinks"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "reviewSources": [],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=gfuQTCywSZe5"
   },
   {
     "name": "옥동식 합정",
@@ -780,7 +863,9 @@
       ]
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "reviewSources": [],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=4fgdW6Inktww"
   },
   {
     "name": "누 로스팅 하우스",
@@ -804,15 +889,15 @@
       "zhHans": "告诉咖啡师喜欢的酸度和香气，请他推荐咖啡豆。",
       "zhHant": "告訴咖啡師喜歡的酸度和香氣，請他推薦咖啡豆。"
     },
-    "address": "서울 마포구 동교로22길 19",
+    "address": "서울 마포구 동교로22길 19 1층",
     "lat": 37.554613257982,
     "lng": 126.91883107178,
     "pinSourceUrl": "https://jusoga.com/b/1144012000103750001010456/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%EB%A7%88%ED%8F%AC%EA%B5%AC-%EB%8F%99%EA%B5%90%EB%A1%9C22%EA%B8%B8-19-%EC%84%9C%EA%B5%90%EB%8F%99",
     "sourceUrl": "https://www.diningcode.com/profile.php?rid=myk74N2AhemA",
     "naverUrl": "https://map.naver.com/p/search/%EB%88%84%20%EB%A1%9C%EC%8A%A4%ED%8C%85%20%ED%95%98%EC%9A%B0%EC%8A%A4%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C22%EA%B8%B8%2019",
     "naverLinkStatus": "address-search",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%88%84%20%EB%A1%9C%EC%8A%A4%ED%8C%85%20%ED%95%98%EC%9A%B0%EC%8A%A4%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C22%EA%B8%B8%2019",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%88%84%20%EB%A1%9C%EC%8A%A4%ED%8C%85%20%ED%95%98%EC%9A%B0%EC%8A%A4%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C22%EA%B8%B8%2019&query_place_id=ChIJn8bgPRGZfDURi_6n9wi7Sng",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
@@ -844,7 +929,9 @@
       "drip"
     ],
     "photos": [],
-    "icon": "☕"
+    "icon": "☕",
+    "reviewSources": [],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=myk74N2AhemA"
   },
   {
     "name": "아이덴티티커피랩",
@@ -868,15 +955,15 @@
       "zhHans": "告诉咖啡师喜欢的酸度和香气，请他推荐咖啡豆。",
       "zhHant": "告訴咖啡師喜歡的酸度和香氣，請他推薦咖啡豆。"
     },
-    "address": "서울 마포구 동교로 139",
+    "address": "서울 마포구 동교로 139 1층",
     "lat": 37.5553524,
     "lng": 126.9175078,
     "pinSourceUrl": "https://directindex.org/r/identity-coffeelab.co.kr",
     "sourceUrl": "https://www.identity-coffeelab.co.kr/COFFEE",
     "naverUrl": "https://map.naver.com/p/search/%EC%95%84%EC%9D%B4%EB%8D%B4%ED%8B%B0%ED%8B%B0%EC%BB%A4%ED%94%BC%EB%9E%A9%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C%20139",
     "naverLinkStatus": "address-search",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%95%84%EC%9D%B4%EB%8D%B4%ED%8B%B0%ED%8B%B0%EC%BB%A4%ED%94%BC%EB%9E%A9%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C%20139",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%95%84%EC%9D%B4%EB%8D%B4%ED%8B%B0%ED%8B%B0%EC%BB%A4%ED%94%BC%EB%9E%A9%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C%20139&query_place_id=ChIJL_w1oSaZfDURpZo6npCONBA",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
@@ -909,7 +996,9 @@
       "drip"
     ],
     "photos": [],
-    "icon": "☕"
+    "icon": "☕",
+    "reviewSources": [],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=0QVsPgCUF8wD"
   },
   {
     "name": "아트와떵",
@@ -927,61 +1016,74 @@
       "zhHant": "法餐與葡萄酒"
     },
     "tip": {
-      "ko": "예약할 때 글라스 와인과 주류 주문 조건을 확인해 보세요.",
-      "en": "Ask about wines by the glass and drink requirements when booking.",
-      "ja": "予約時にグラスワインとドリンクの注文条件をご確認ください。",
-      "zhHans": "预约时请确认杯装葡萄酒和酒水点单要求。",
-      "zhHant": "預約時請確認杯裝葡萄酒和酒水點餐要求。"
+      "ko": "와인을 마시지 않는다면 점심 이용 조건을 먼저 문의해 보세요.",
+      "en": "If you prefer to skip wine, ask about lunch when booking.",
+      "ja": "ワインを飲まない方はランチの条件をご確認ください。",
+      "zhHans": "不喝葡萄酒的话，建议先咨询午餐条件。",
+      "zhHant": "不喝葡萄酒的話，建議先詢問午餐條件。"
     },
-    "address": "서울 마포구 동교로50길 25",
+    "address": "서울 마포구 동교로50길 25 1층 101호",
     "lat": 37.5633428,
     "lng": 126.9273832,
     "pinSourceUrl": "https://findby.co.kr/details/03981-114404139126-st-652bed2d4e0223ae18ff0116",
     "sourceUrl": "https://www.diningcode.com/profile.php?rid=rqNsoUF47yAh",
     "naverUrl": "https://map.naver.com/p/search/%EC%95%84%ED%8A%B8%EC%99%80%EB%96%B5%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C50%EA%B8%B8%2025",
     "naverLinkStatus": "address-search",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%95%84%ED%8A%B8%EC%99%80%EB%96%B5%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C50%EA%B8%B8%2025",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%95%84%ED%8A%B8%EC%99%80%EB%96%B5%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C50%EA%B8%B8%2025&query_place_id=ChIJWx6v9Q6ZfDURGijuALGn4_g",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
         "mon": [],
         "tue": [
           "12:00–15:00",
-          "17:00–23:00"
+          "17:00–22:30"
         ],
         "wed": [
           "12:00–15:00",
-          "17:00–23:00"
+          "17:00–22:30"
         ],
         "thu": [
           "12:00–15:00",
-          "17:00–23:00"
+          "17:00–22:30"
         ],
         "fri": [
           "12:00–15:00",
-          "17:00–23:00"
+          "17:00–22:30"
         ],
         "sat": [
           "12:00–15:00",
-          "17:00–23:00"
+          "17:00–22:30"
         ],
         "sun": [
           "12:00–15:00",
-          "17:00–23:00"
+          "17:00–22:30"
         ]
       },
-      "sourceUrl": "https://www.tabling.co.kr/place/677cd28166de5f069889d753",
+      "sourceUrl": "https://www.diningcode.com/profile.php?rid=rqNsoUF47yAh",
       "checkedDate": "2026-12-21",
-      "verification": "preview"
+      "verification": "conflicting-sources"
     },
     "guideTags": [
       "west",
       "drinks",
-      "reserve"
+      "reserve",
+      "alcohol"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "visitNote": {
+      "ko": "저녁에는 와인 주문이 필요하며 잔으로도 가능합니다. 점심은 와인 없이 이용한 후기가 있어요.",
+      "en": "Dinner requires wine. A glass is enough. Guests report that wine is optional at lunch.",
+      "ja": "夜はワインの注文が必要で、グラスでも可。昼はワインなしの利用例があります。",
+      "zhHans": "晚餐需点葡萄酒，可按杯点。午餐有不点酒的用餐记录。",
+      "zhHant": "晚餐需點葡萄酒，可按杯點。午餐有不點酒的用餐紀錄。"
+    },
+    "reviewSources": [
+      "https://polle.com/punzis/posts/1400",
+      "https://www.diningcode.com/profile.php?rid=rqNsoUF47yAh"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=rqNsoUF47yAh"
   },
   {
     "name": "살사리까",
@@ -1005,7 +1107,7 @@
       "zhHans": "先尝莎莎酱，再少量加入塔可。",
       "zhHant": "先嚐莎莎醬，再少量加入塔可。"
     },
-    "address": "서울 마포구 양화로11길 22",
+    "address": "서울 마포구 양화로11길 22 1층",
     "lat": 37.5522323,
     "lng": 126.9155561,
     "pinSourceUrl": "https://findby.co.kr/details/04034-114404139418-st-652becb04e0223ae18fe1718",
@@ -1039,16 +1141,19 @@
           "11:30–22:00"
         ]
       },
-      "sourceUrl": "https://www.tabling.co.kr/restaurant/15139",
+      "sourceUrl": "https://www.diningcode.com/profile.php?rid=VE93DxCuuyCN",
       "checkedDate": "2026-12-21",
-      "verification": "preview"
+      "verification": "preview",
+      "lastOrder": "21:00"
     },
     "guideTags": [
       "world",
       "light"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "reviewSources": [],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=VE93DxCuuyCN"
   },
   {
     "name": "청진옥",
@@ -1106,9 +1211,10 @@
           "06:00–22:00"
         ]
       },
-      "sourceUrl": "https://www.tabling.co.kr/place/677cc7ae66de5f0698752d93",
+      "sourceUrl": "https://www.diningcode.com/profile.php?rid=JoJejHek5u8P",
       "checkedDate": "2026-12-21",
-      "verification": "preview"
+      "verification": "preview",
+      "lastOrder": "21:30"
     },
     "guideTags": [
       "soup",
@@ -1124,7 +1230,9 @@
       ]
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "reviewSources": [],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=JoJejHek5u8P"
   },
   {
     "name": "붓처스컷 광화문점",
@@ -1148,7 +1256,7 @@
       "zhHans": "分享丁骨牛排前请先问可选重量。",
       "zhHant": "分享丁骨牛排前請先問可選重量。"
     },
-    "address": "서울 중구 세종대로 136",
+    "address": "서울 중구 세종대로 136 서울파이낸스센터 B2",
     "lat": 37.568448428019,
     "lng": 126.97770168249,
     "pinSourceUrl": "https://jusoga.com/b/1114010100100970000023322/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%EC%A4%91%EA%B5%AC-%EC%84%B8%EC%A2%85%EB%8C%80%EB%A1%9C-136-%ED%83%9C%ED%8F%89%EB%A1%9C1%EA%B0%80",
@@ -1161,19 +1269,24 @@
       "timeZone": "Asia/Seoul",
       "weekly": {
         "mon": [
-          "11:30–22:00"
+          "11:30–15:00",
+          "17:00–22:00"
         ],
         "tue": [
-          "11:30–22:00"
+          "11:30–15:00",
+          "17:00–22:00"
         ],
         "wed": [
-          "11:30–22:00"
+          "11:30–15:00",
+          "17:00–22:00"
         ],
         "thu": [
-          "11:30–22:00"
+          "11:30–15:00",
+          "17:00–22:00"
         ],
         "fri": [
-          "11:30–22:00"
+          "11:30–15:00",
+          "17:00–22:00"
         ],
         "sat": [
           "11:30–22:00"
@@ -1182,17 +1295,31 @@
           "11:30–21:00"
         ]
       },
-      "sourceUrl": "https://www.tabling.co.kr/place/677cc7c766de5f0698755e9b",
+      "sourceUrl": "https://dinehill.co.kr/shop/%EB%B6%93%EC%B2%98%EC%8A%A4%EC%BB%B7-%EA%B4%91%ED%99%94%EB%AC%B8%EC%A0%90/",
       "checkedDate": "2026-12-21",
       "verification": "preview"
     },
     "guideTags": [
       "west",
       "groupMeal",
-      "drinks"
+      "drinks",
+      "reserve",
+      "course"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "reviewSources": [
+      "https://dinehill.co.kr/shop/%EB%B6%93%EC%B2%98%EC%8A%A4%EC%BB%B7-%EA%B4%91%ED%99%94%EB%AC%B8%EC%A0%90/",
+      "https://www.diningcode.com/profile.php?rid=fFO6HZLPKkZC"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=fFO6HZLPKkZC",
+    "visitNote": {
+      "ko": "점심 코스가 있습니다. 예약을 권하며, 코스만 가능한지는 확인되지 않았어요.",
+      "en": "Lunch courses are offered. Booking is advised. Check à la carte availability.",
+      "ja": "ランチコースあり。予約がおすすめです。単品の可否はご確認ください。",
+      "zhHans": "提供午餐套餐，建议预约。单点请先确认。",
+      "zhHant": "提供午餐套餐，建議預約。單點請先確認。"
+    }
   },
   {
     "name": "만리지화 본점",
@@ -1250,16 +1377,21 @@
           "11:00–21:30"
         ]
       },
-      "sourceUrl": "https://www.tabling.co.kr/place/677cd34566de5f06988b432d",
+      "sourceUrl": "https://www.diningcode.com/profile.php?rid=LGHcXOuoQyjs",
       "checkedDate": "2026-12-21",
-      "verification": "preview"
+      "verification": "preview",
+      "lastOrder": "21:00"
     },
     "guideTags": [
       "rice",
       "seafood"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "reviewSources": [
+      "https://www.siksinhot.com/P/1541687"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=LGHcXOuoQyjs"
   },
   {
     "name": "산촌 인사동",
@@ -1329,7 +1461,19 @@
       "course"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "reviewSources": [
+      "https://korean.visitseoul.net/restaurants/%EC%82%B0%EC%B4%8C-kr/KOP014518",
+      "https://www.ktriptips.com/kor/food/402970"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=JtndD0NkYklt",
+    "visitNote": {
+      "ko": "사찰음식 정식 코스가 있습니다. 단품을 원하시면 미리 문의하세요.",
+      "en": "A temple cuisine set is available. Ask ahead about individual dishes.",
+      "ja": "精進料理のコースあり。単品は事前にお問い合わせください。",
+      "zhHans": "提供寺院料理套餐，单点请先咨询。",
+      "zhHant": "提供寺院料理套餐，單點請先洽詢。"
+    }
   },
   {
     "name": "이태리재",
@@ -1399,10 +1543,22 @@
       "west",
       "seafood",
       "drinks",
-      "reserve"
+      "advance"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "visitNote": {
+      "ko": "예약제로 안내됩니다. 원하는 식사 시간을 미리 예약하세요.",
+      "en": "Reservations are required. Book your preferred seating in advance.",
+      "ja": "予約制です。ご希望の時間帯を事前にご予約ください。",
+      "zhHans": "预约制，请提前预订用餐时段。",
+      "zhHant": "預約制，請提前預訂用餐時段。"
+    },
+    "reviewSources": [
+      "https://www.siksinhot.com/P/371965",
+      "https://kr.trip.com/restaurant/south-korea/seoul/detail/italyjae-30609096/"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=81KK0diUPFvb"
   },
   {
     "name": "푸드떼",
@@ -1433,8 +1589,8 @@
     "sourceUrl": "https://korean.visitseoul.net/restaurants/foudethe/KOP1xysdm",
     "naverUrl": "https://map.naver.com/p/entry/place/1603381706",
     "naverLinkStatus": "verified-place-link",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%91%B8%EB%93%9C%EB%96%BC%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%9C%A8%EA%B3%A1%EB%A1%9C1%EA%B8%B8%2040-37",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%91%B8%EB%93%9C%EB%96%BC%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%9C%A8%EA%B3%A1%EB%A1%9C1%EA%B8%B8%2040-37&query_place_id=ChIJ-zPnSfijfDURiZMh7qo17V4",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
@@ -1467,7 +1623,12 @@
       "dessert"
     ],
     "photos": [],
-    "icon": "☕"
+    "icon": "☕",
+    "reviewSources": [
+      "https://korean.visitseoul.net/restaurants/foudethe_/48362",
+      "https://kr.trip.com/moments/detail/jongno-gu-2016460-128083748/"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=OeJHObUCIw5i"
   },
   {
     "name": "큰기와집",
@@ -1491,7 +1652,7 @@
       "zhHans": "酱油蟹用生蟹腌制，未经加热。",
       "zhHant": "醬油蟹用生蟹醃製，未經加熱。"
     },
-    "address": "서울 종로구 북촌로 22",
+    "address": "서울 종로구 북촌로 22 1층",
     "lat": 37.57873,
     "lng": 126.98543,
     "pinSourceUrl": "https://daejeon.ferrorium.com/p/food/11569662",
@@ -1532,16 +1693,19 @@
           "17:30–21:00"
         ]
       },
-      "sourceUrl": "https://www.tabling.co.kr/restaurant/12817",
+      "sourceUrl": "https://www.diningcode.com/profile.php?rid=CrpF0WCgkoXo",
       "checkedDate": "2026-12-21",
-      "verification": "preview"
+      "verification": "preview",
+      "lastOrder": "20:00"
     },
     "guideTags": [
       "seafood",
       "classics"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "reviewSources": [],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=CrpF0WCgkoXo"
   },
   {
     "name": "대장장이 화덕피자집",
@@ -1580,19 +1744,19 @@
         "mon": [],
         "tue": [
           "11:30–15:00",
-          "16:30–21:30"
+          "17:00–21:30"
         ],
         "wed": [
           "11:30–15:00",
-          "16:30–21:30"
+          "17:00–21:30"
         ],
         "thu": [
           "11:30–15:00",
-          "16:30–21:30"
+          "17:00–21:30"
         ],
         "fri": [
           "11:30–15:00",
-          "16:30–21:30"
+          "17:00–21:30"
         ],
         "sat": [
           "11:30–15:00",
@@ -1603,16 +1767,30 @@
           "16:30–21:30"
         ]
       },
-      "sourceUrl": "https://www.tabling.co.kr/place/677ccb6866de5f06987d31b1",
+      "sourceUrl": "https://stage-kr.visitseoul.net/restaurants/%EB%8C%80%EC%9E%A5%EC%9E%A5%EC%9D%B4%ED%99%94%EB%8D%95%ED%94%BC%EC%9E%90%EC%A7%91/KOP002495",
       "checkedDate": "2026-12-21",
-      "verification": "preview"
+      "verification": "preview",
+      "lastOrder": "20:40"
     },
     "guideTags": [
       "west",
-      "groupMeal"
+      "groupMeal",
+      "conditional"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "visitNote": {
+      "ko": "주말과 공휴일에는 늦어도 전날까지 예약해 주세요.",
+      "en": "For weekends and public holidays, book at least a day ahead.",
+      "ja": "土日・祝日は前日までに予約してください。",
+      "zhHans": "周末和节假日请至少提前一天预约。",
+      "zhHant": "週末及假日請至少提前一天預約。"
+    },
+    "reviewSources": [
+      "https://stage-kr.visitseoul.net/restaurants/%EB%8C%80%EC%9E%A5%EC%9E%A5%EC%9D%B4%ED%99%94%EB%8D%95%ED%94%BC%EC%9E%90%EC%A7%91/KOP002495",
+      "https://www.menupan.com/restaurant/onepage.asp?acode=R106583"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=ptdkgPyubwi5"
   },
   {
     "name": "을지면옥",
@@ -1643,40 +1821,41 @@
     "sourceUrl": "https://www.tabling.co.kr/place/677ccaa266de5f06987ba619",
     "naverUrl": "https://map.naver.com/p/search/%EC%9D%84%EC%A7%80%EB%A9%B4%EC%98%A5%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%82%BC%EC%9D%BC%EB%8C%80%EB%A1%9C30%EA%B8%B8%2012",
     "naverLinkStatus": "address-search",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9D%84%EC%A7%80%EB%A9%B4%EC%98%A5%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%82%BC%EC%9D%BC%EB%8C%80%EB%A1%9C30%EA%B8%B8%2012",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9D%84%EC%A7%80%EB%A9%B4%EC%98%A5%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%82%BC%EC%9D%BC%EB%8C%80%EB%A1%9C30%EA%B8%B8%2012&query_place_id=ChIJgamxSgCjfDURXl5INU25Y88",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
         "mon": [
           "11:00–14:50",
-          "17:00–21:00"
+          "17:00–20:50"
         ],
         "tue": [
           "11:00–14:50",
-          "17:00–21:00"
+          "17:00–20:50"
         ],
         "wed": [
           "11:00–14:50",
-          "17:00–21:00"
+          "17:00–20:50"
         ],
         "thu": [
           "11:00–14:50",
-          "17:00–21:00"
+          "17:00–20:50"
         ],
         "fri": [
           "11:00–14:50",
-          "17:00–21:00"
+          "17:00–20:50"
         ],
         "sat": [
           "11:00–14:50",
-          "17:00–21:00"
+          "17:00–20:50"
         ],
         "sun": []
       },
-      "sourceUrl": "https://www.tabling.co.kr/place/677ccaa266de5f06987ba619",
+      "sourceUrl": "https://www.diningcode.com/profile.php?rid=FMGj8hDNbC1r",
       "checkedDate": "2026-12-21",
-      "verification": "conflicting-sources"
+      "verification": "conflicting-sources",
+      "lastOrder": "14:30 / 20:30"
     },
     "guideTags": [
       "noodles",
@@ -1689,7 +1868,9 @@
       ]
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "reviewSources": [],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=FMGj8hDNbC1r"
   },
   {
     "name": "두가헌 레스토랑",
@@ -1758,10 +1939,23 @@
     "guideTags": [
       "west",
       "drinks",
-      "reserve"
+      "reserve",
+      "course"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "reviewSources": [
+      "https://www.ktriptips.com/kor/food/562425",
+      "https://www.koreatriptips.com/dining/562425.html"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=ePFYuTC1POnA",
+    "visitNote": {
+      "ko": "점심·저녁 코스가 있습니다. 예약을 권하며, 단품이나 와인 주문 조건은 미리 문의하세요.",
+      "en": "Lunch and dinner courses are available. Book ahead and ask about à la carte dining and wine requirements.",
+      "ja": "昼・夜ともにコースあり。予約をおすすめします。単品やワインの注文条件は要確認。",
+      "zhHans": "午晚餐均有套餐。建议预约并确认单点和葡萄酒要求。",
+      "zhHant": "午晚餐均有套餐。建議預約並確認單點和葡萄酒要求。"
+    }
   },
   {
     "name": "낭가",
@@ -1817,16 +2011,19 @@
           "12:00–23:00"
         ]
       },
-      "sourceUrl": "https://www.tabling.co.kr/place/677cd4cd66de5f06988e0f7f",
+      "sourceUrl": "https://www.diningcode.com/profile.php?rid=K5UyV9PaPkWu",
       "checkedDate": "2026-12-21",
-      "verification": "preview"
+      "verification": "preview",
+      "lastOrder": "22:00"
     },
     "guideTags": [
       "west",
       "drinks"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "reviewSources": [],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=K5UyV9PaPkWu"
   },
   {
     "name": "이스트만",
@@ -1857,8 +2054,8 @@
     "sourceUrl": "https://www.youtube.com/watch?v=bOPE9_J1_IU",
     "naverUrl": "https://map.naver.com/p/search/%EC%9D%B4%EC%8A%A4%ED%8A%B8%EB%A7%8C%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%A2%85%EB%A1%9C%20284",
     "naverLinkStatus": "address-search",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9D%B4%EC%8A%A4%ED%8A%B8%EB%A7%8C%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%A2%85%EB%A1%9C%20284",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9D%B4%EC%8A%A4%ED%8A%B8%EB%A7%8C%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%A2%85%EB%A1%9C%20284&query_place_id=ChIJp0gAYACjfDURnFkOBbubGg0",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
@@ -1893,7 +2090,9 @@
       "cafeBar"
     ],
     "photos": [],
-    "icon": "🍸"
+    "icon": "🍸",
+    "reviewSources": [],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=mfWvRkoq7B8H"
   },
   {
     "name": "연해장",
@@ -1917,15 +2116,15 @@
       "zhHans": "适合分享，请先确认最低起点份数。",
       "zhHant": "適合分享，請先確認最低點餐份數。"
     },
-    "address": "서울 중구 다산로44길 90",
+    "address": "서울 중구 다산로44길 90 1층",
     "lat": 37.56488,
     "lng": 127.02191,
     "pinSourceUrl": "https://daejeon.ferrorium.com/p/food/1325161415",
     "sourceUrl": "https://www.diningcode.com/profile.php?rid=4In9G6yTBOdq",
     "naverUrl": "https://map.naver.com/p/entry/place/1325161415",
     "naverLinkStatus": "verified-place-link",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%97%B0%ED%95%B4%EC%9E%A5%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EB%8B%A4%EC%82%B0%EB%A1%9C44%EA%B8%B8%2090",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%97%B0%ED%95%B4%EC%9E%A5%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EB%8B%A4%EC%82%B0%EB%A1%9C44%EA%B8%B8%2090&query_place_id=ChIJBehZUG6jfDUR41XB0YpJc5s",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
@@ -1959,10 +2158,22 @@
       "stew",
       "offal",
       "groupMeal",
-      "drinks"
+      "drinks",
+      "reserve"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "visitNote": {
+      "ko": "예약 필수로 안내하는 곳도 있어요. 당일 방문 전 예약 또는 현장 대기 가능 여부를 확인하세요.",
+      "en": "Some listings require a reservation. Check whether walk-ins can join the queue before going.",
+      "ja": "予約必須との案内もあります。当日の順番待ちが可能か事前にご確認ください。",
+      "zhHans": "部分资料标注需预约，出发前请确认能否现场排队。",
+      "zhHant": "部分資料標註需預約，出發前請確認能否現場排隊。"
+    },
+    "reviewSources": [
+      "https://www.siksinhot.com/P/1382306"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=4In9G6yTBOdq"
   },
   {
     "name": "대화정 진짜해장국",
@@ -1986,41 +2197,48 @@
       "zhHans": "这款早餐醒酒汤含凝固牛血。",
       "zhHant": "這款早餐醒酒湯含凝固牛血。"
     },
-    "address": "서울 중구 장충단로 249-20",
+    "address": "서울 중구 장충단로 249-20 1층",
     "lat": 37.56752662914,
     "lng": 127.00777174353,
     "pinSourceUrl": "https://jusoga.com/b/1114014800100180085013857/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%EC%A4%91%EA%B5%AC-%EC%9E%A5%EC%B6%A9%EB%8B%A8%EB%A1%9C-249-20-%EC%9D%84%EC%A7%80%EB%A1%9C6%EA%B0%80",
     "sourceUrl": "https://www.diningcode.com/profile.php?rid=szamW2FGIXqT",
     "naverUrl": "https://map.naver.com/p/entry/place/19412363",
     "naverLinkStatus": "verified-place-link",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%ED%99%94%EC%A0%95%20%EC%A7%84%EC%A7%9C%ED%95%B4%EC%9E%A5%EA%B5%AD%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EC%9E%A5%EC%B6%A9%EB%8B%A8%EB%A1%9C%20249-20",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%ED%99%94%EC%A0%95%20%EC%A7%84%EC%A7%9C%ED%95%B4%EC%9E%A5%EA%B5%AD%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EC%9E%A5%EC%B6%A9%EB%8B%A8%EB%A1%9C%20249-20&query_place_id=ChIJt9FDLSOjfDURZEey4raERa4",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
         "mon": [
-          "05:00–24:00"
+          "05:00–14:00",
+          "17:00–23:50"
         ],
         "tue": [
-          "05:00–24:00"
+          "05:00–14:00",
+          "17:00–23:50"
         ],
         "wed": [
-          "05:00–24:00"
+          "05:00–14:00",
+          "17:00–23:50"
         ],
         "thu": [
-          "05:00–24:00"
+          "05:00–14:00",
+          "17:00–23:50"
         ],
         "fri": [
-          "05:00–24:00"
+          "05:00–14:00",
+          "17:00–23:50"
         ],
         "sat": [
-          "05:00–24:00"
+          "05:00–14:00",
+          "17:00–23:50"
         ],
         "sun": [
-          "05:00–24:00"
+          "05:00–14:00",
+          "17:00–23:50"
         ]
       },
-      "sourceUrl": "https://www.tabling.co.kr/place/677ccb2766de5f06987cba6a",
+      "sourceUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EB%8C%80%ED%99%94%EC%A0%95-%EC%A7%84%EC%A7%9C%ED%95%B4%EC%9E%A5%EA%B5%AD",
       "checkedDate": "2026-12-21",
       "verification": "conflicting-sources"
     },
@@ -2036,7 +2254,9 @@
       ]
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "reviewSources": [],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=szamW2FGIXqT"
   },
   {
     "name": "을지다락",
@@ -2060,15 +2280,15 @@
       "zhHans": "喜欢辣味可选辣奶油意面。",
       "zhHant": "喜歡辣味可選辣奶油義大利麵。"
     },
-    "address": "서울 중구 수표로10길 19",
+    "address": "서울 중구 수표로10길 19 4층",
     "lat": 37.5637463,
     "lng": 126.9914329,
     "pinSourceUrl": "https://findby.co.kr/details/04555-111404103225-st-652c0cc3f27008be2c572b02",
     "sourceUrl": "https://www.diningcode.com/profile.php?rid=TB3jaKAVeYqk",
     "naverUrl": "https://map.naver.com/p/entry/place/1444910504",
     "naverLinkStatus": "verified-place-link",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9D%84%EC%A7%80%EB%8B%A4%EB%9D%BD%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EC%88%98%ED%91%9C%EB%A1%9C10%EA%B8%B8%2019",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9D%84%EC%A7%80%EB%8B%A4%EB%9D%BD%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EC%88%98%ED%91%9C%EB%A1%9C10%EA%B8%B8%2019&query_place_id=ChIJkYqJyyajfDUR8Pa-5P7OoqQ",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
@@ -2105,7 +2325,9 @@
       "hot"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "reviewSources": [],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=TB3jaKAVeYqk"
   },
   {
     "name": "사랑방칼국수",
@@ -2179,7 +2401,9 @@
       ]
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "reviewSources": [],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=RO0gRPbxk4xS"
   },
   {
     "name": "묵정",
@@ -2203,7 +2427,7 @@
       "zhHans": "可询问每道菜如何使用自制发酵酱。",
       "zhHant": "可詢問每道菜如何使用自製發酵醬。"
     },
-    "address": "서울 중구 퇴계로48길 17",
+    "address": "서울 중구 퇴계로48길 17 1층",
     "lat": 37.5618161,
     "lng": 127.0005226,
     "pinSourceUrl": "https://findby.co.kr/details/04619-111404103353-st-654b57e0f70d42d94c5e577e",
@@ -2233,16 +2457,29 @@
         ],
         "sun": []
       },
-      "sourceUrl": "https://www.tabling.co.kr/place/677cd8b166de5f069894f4e6",
+      "sourceUrl": "https://www.diningcode.com/profile.php?rid=QWc8yhpKP6uW",
       "checkedDate": "2026-12-21",
-      "verification": "preview"
+      "verification": "preview",
+      "lastOrder": "21:30"
     },
     "guideTags": [
       "guides",
       "reserve"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "visitNote": {
+      "ko": "사전 예약을 권합니다. 코스에서 단품으로 변경한 공지가 있어 방문일 메뉴를 확인하세요.",
+      "en": "Book ahead. The restaurant announced a return to à la carte service. Check the menu for your date.",
+      "ja": "事前予約がおすすめです。単品への切替告知があるので、訪問日のメニューをご確認ください。",
+      "zhHans": "建议提前预约。店家曾公告恢复单点，请确认当天菜单。",
+      "zhHant": "建議提前預約。店家曾公告恢復單點，請確認當天菜單。"
+    },
+    "reviewSources": [
+      "https://www.foodyas.com/KR/Jung-District/447810011745247/%EB%AC%B5%EC%A0%95",
+      "https://delistationkorea.com/chungmuro-hansik-mukjung/"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=QWc8yhpKP6uW"
   },
   {
     "name": "아틀리에폰드 한남",
@@ -2273,8 +2510,8 @@
     "sourceUrl": "https://atelierpond.kr/page/about.php",
     "naverUrl": "https://map.naver.com/p/search/%EC%95%84%ED%8B%80%EB%A6%AC%EC%97%90%ED%8F%B0%EB%93%9C%20%ED%95%9C%EB%82%A8%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9D%B4%ED%83%9C%EC%9B%90%EB%A1%9C54%EA%B8%B8%2019",
     "naverLinkStatus": "address-search",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%95%84%ED%8B%80%EB%A6%AC%EC%97%90%ED%8F%B0%EB%93%9C%20%ED%95%9C%EB%82%A8%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9D%B4%ED%83%9C%EC%9B%90%EB%A1%9C54%EA%B8%B8%2019",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%95%84%ED%8B%80%EB%A6%AC%EC%97%90%ED%8F%B0%EB%93%9C%20%ED%95%9C%EB%82%A8%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9D%B4%ED%83%9C%EC%9B%90%EB%A1%9C54%EA%B8%B8%2019&query_place_id=ChIJy0Wf1r6jfDURzIxFayc31Ww",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
@@ -2308,7 +2545,18 @@
       "dessert"
     ],
     "photos": [],
-    "icon": "☕"
+    "icon": "☕",
+    "visitNote": {
+      "ko": "매장 좌석을 이용하려면 예약 여부를 먼저 확인하세요. 포장과 조건이 다를 수 있어요.",
+      "en": "Check seating reservations before you go. Takeaway rules may differ.",
+      "ja": "店内利用の予約条件は事前にご確認ください。持ち帰りとは異なる場合があります。",
+      "zhHans": "堂食请先确认预约要求，外带规定可能不同。",
+      "zhHant": "內用請先確認預約要求，外帶規定可能不同。"
+    },
+    "reviewSources": [
+      "https://www.tabling.co.kr/place/677cd01766de5f0698856e93"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=s0PanY1MWsWQ"
   },
   {
     "name": "재인",
@@ -2332,15 +2580,15 @@
       "zhHans": "菜单随季节变化，可询问今日推荐。",
       "zhHant": "菜單隨季節變化，可詢問今日推薦。"
     },
-    "address": "서울 용산구 이태원로54길 48",
+    "address": "서울 용산구 이태원로54길 48 2층",
     "lat": 37.5363476,
     "lng": 127.0012867,
     "pinSourceUrl": "https://findby.co.kr/details/04400-111704106321-st-652c0aa8f27008be2c50f1d5",
     "sourceUrl": "https://imginn.com/p/DdbFZpAGG7Q/",
     "naverUrl": "https://map.naver.com/p/entry/place/1807223044",
     "naverLinkStatus": "verified-place-link",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9E%AC%EC%9D%B8%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9D%B4%ED%83%9C%EC%9B%90%EB%A1%9C54%EA%B8%B8%2048",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9E%AC%EC%9D%B8%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9D%B4%ED%83%9C%EC%9B%90%EB%A1%9C54%EA%B8%B8%2048&query_place_id=ChIJlWvn8vSZfDURnJAFQ1JJZTM",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
@@ -2367,10 +2615,22 @@
       "verification": "preview"
     },
     "guideTags": [
-      "dessert"
+      "dessert",
+      "beverage"
     ],
     "photos": [],
-    "icon": "☕"
+    "icon": "☕",
+    "visitNote": {
+      "ko": "매장에서는 1인 1음료 주문이 필요합니다. 디저트만 원하면 포장할 수 있어요.",
+      "en": "One drink per guest for dine-in. Desserts are available to go.",
+      "ja": "店内は1人1ドリンク制。デザートだけなら持ち帰りも可能です。",
+      "zhHans": "堂食每人需点一杯饮品，甜点可外带。",
+      "zhHant": "內用每人需點一杯飲品，甜點可外帶。"
+    },
+    "reviewSources": [
+      "https://daejeon.ferrorium.com/p/cafe/1807223044"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=JT0luuo8oGOa"
   },
   {
     "name": "제이엘 디저트바",
@@ -2401,8 +2661,8 @@
     "sourceUrl": "https://www.jldessertbar.com/",
     "naverUrl": "https://map.naver.com/p/entry/place/38658995",
     "naverLinkStatus": "verified-place-link",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EC%9D%B4%EC%97%98%20%EB%94%94%EC%A0%80%ED%8A%B8%EB%B0%94%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EB%8C%80%EC%82%AC%EA%B4%80%EB%A1%9C31%EA%B8%B8%207-2",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EC%9D%B4%EC%97%98%20%EB%94%94%EC%A0%80%ED%8A%B8%EB%B0%94%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EB%8C%80%EC%82%AC%EA%B4%80%EB%A1%9C31%EA%B8%B8%207-2&query_place_id=ChIJb9PFPgukfDURT6J33E66ybA",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
@@ -2429,10 +2689,24 @@
       "verification": "preview"
     },
     "guideTags": [
-      "dessert"
+      "dessert",
+      "course",
+      "beverage"
     ],
     "photos": [],
-    "icon": "☕"
+    "icon": "☕",
+    "visitNote": {
+      "ko": "단품과 코스 모두 이용 사례가 있어요. 매장 이용 시 1인 1음료와 테이블당 디저트 1종을 주문했다는 후기가 있습니다.",
+      "en": "À la carte and tasting menus are both reported. Guests mention one drink per person and one dessert per table as minimums.",
+      "ja": "単品とコースの利用例があります。店内は1人1ドリンク、1卓1品のデザート注文との口コミがあります。",
+      "zhHans": "有单点和套餐记录。顾客反馈堂食每人需点一杯饮品，每桌至少一份甜点。",
+      "zhHant": "有單點和套餐紀錄。顧客反映內用每人需點一杯飲品，每桌至少一份甜點。"
+    },
+    "reviewSources": [
+      "https://www.diningcode.com/profile.php?rid=Rqxo1wMYd72h",
+      "https://kr.trip.com/moments/detail/yongsan-gu-2016420-120445180/"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=Rqxo1wMYd72h"
   },
   {
     "name": "레에스티우",
@@ -2463,8 +2737,8 @@
     "sourceUrl": "https://www.diningcode.com/profile.php?rid=FFpDBloAUts6",
     "naverUrl": "https://map.naver.com/p/search/%EB%A0%88%EC%97%90%EC%8A%A4%ED%8B%B0%EC%9A%B0%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EB%8C%80%EC%82%AC%EA%B4%80%EB%A1%9C20%EA%B8%B8%205",
     "naverLinkStatus": "address-search",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%A0%88%EC%97%90%EC%8A%A4%ED%8B%B0%EC%9A%B0%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EB%8C%80%EC%82%AC%EA%B4%80%EB%A1%9C20%EA%B8%B8%205",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%A0%88%EC%97%90%EC%8A%A4%ED%8B%B0%EC%9A%B0%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EB%8C%80%EC%82%AC%EA%B4%80%EB%A1%9C20%EA%B8%B8%205&query_place_id=ChIJT3Wah96jfDURKjjOr2KWYF4",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
@@ -2500,10 +2774,23 @@
     },
     "guideTags": [
       "west",
-      "groupMeal"
+      "groupMeal",
+      "reserve",
+      "beverage"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "visitNote": {
+      "ko": "주류 또는 일반 음료 주문이 필요하다는 후기가 있어요.",
+      "en": "Guests report a drink minimum. Nonalcoholic drinks are an option.",
+      "ja": "ドリンク注文が必要との口コミがあり、ソフトドリンクも選べます。",
+      "zhHans": "顾客反馈需点饮品，可选无酒精饮料。",
+      "zhHant": "顧客反映需點飲品，可選無酒精飲料。"
+    },
+    "reviewSources": [
+      "https://www.diningcode.com/profile.php?rid=FFpDBloAUts6"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=FFpDBloAUts6"
   },
   {
     "name": "시칠리 한남",
@@ -2534,8 +2821,8 @@
     "sourceUrl": "https://www.tabling.co.kr/place/677ccfd766de5f069884f794",
     "naverUrl": "https://map.naver.com/p/entry/place/1277076141",
     "naverLinkStatus": "verified-place-link",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%8B%9C%EC%B9%A0%EB%A6%AC%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9D%B4%ED%83%9C%EC%9B%90%EB%A1%9C55%EA%B0%80%EA%B8%B8%2013",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%8B%9C%EC%B9%A0%EB%A6%AC%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9D%B4%ED%83%9C%EC%9B%90%EB%A1%9C55%EA%B0%80%EA%B8%B8%2013&query_place_id=ChIJ0VJr7jqjfDURjBAxWnGqpts",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
@@ -2562,17 +2849,31 @@
           "18:00–22:00"
         ]
       },
-      "sourceUrl": "https://www.tabling.co.kr/place/677ccfd766de5f069884f794",
+      "sourceUrl": "https://www.diningcode.com/profile.php?rid=HvetIXPCcwsk",
       "checkedDate": "2026-12-21",
-      "verification": "preview"
+      "verification": "conflicting-sources",
+      "lastOrder": "13:30 / 21:00"
     },
     "guideTags": [
       "west",
       "seafood",
-      "course"
+      "course",
+      "reserve",
+      "beverage"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "visitNote": {
+      "ko": "저녁 코스 이용 시 음료 주문이 필요했다는 후기가 있습니다. 무알코올 음료도 이용한 사례가 있어요.",
+      "en": "Dinner course guests report a drink minimum, with nonalcoholic options.",
+      "ja": "ディナーコースでは飲み物の注文が必要との口コミがあります。ノンアルコールの利用例もあります。",
+      "zhHans": "晚餐套餐有需点饮品的反馈，可选无酒精饮品。",
+      "zhHant": "晚餐套餐有需點飲品的回饋，可選無酒精飲品。"
+    },
+    "reviewSources": [
+      "https://www.diningcode.com/profile.php?rid=HvetIXPCcwsk"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=HvetIXPCcwsk"
   },
   {
     "name": "사피드서울",
@@ -2603,8 +2904,8 @@
     "sourceUrl": "https://www.diningcode.com/profile.php?rid=wcn9RYp9y4tp",
     "naverUrl": "https://map.naver.com/p/search/%EC%82%AC%ED%94%BC%EB%93%9C%EC%84%9C%EC%9A%B8%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9D%B4%ED%83%9C%EC%9B%90%EB%A1%9C27%EA%B8%B8%2034-1",
     "naverLinkStatus": "address-search",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%82%AC%ED%94%BC%EB%93%9C%EC%84%9C%EC%9A%B8%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9D%B4%ED%83%9C%EC%9B%90%EB%A1%9C27%EA%B8%B8%2034-1",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%82%AC%ED%94%BC%EB%93%9C%EC%84%9C%EC%9A%B8%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9D%B4%ED%83%9C%EC%9B%90%EB%A1%9C27%EA%B8%B8%2034-1&query_place_id=ChIJNwriSACjfDURJpn9bzI-ZTY",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
@@ -2634,10 +2935,22 @@
       "verification": "conflicting-sources"
     },
     "guideTags": [
-      "west"
+      "west",
+      "course"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "visitNote": {
+      "ko": "주말 점심에는 코스 외에 단품으로도 주문한 사례가 있어요.",
+      "en": "Weekend lunch guests report ordering à la carte as well as set courses.",
+      "ja": "週末ランチにはコースのほか単品の利用例もあります。",
+      "zhHans": "周末午餐有套餐和单点记录。",
+      "zhHant": "週末午餐有套餐和單點紀錄。"
+    },
+    "reviewSources": [
+      "https://www.diningcode.com/profile.php?rid=wcn9RYp9y4tp"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=wcn9RYp9y4tp"
   },
   {
     "name": "발우공양",
@@ -2661,7 +2974,7 @@
       "zhHans": "预约时确认人数和饮食限制，纯素者请核实食材。",
       "zhHant": "預約時確認人數和飲食限制，純素者請核實食材。"
     },
-    "address": "서울 종로구 우정국로 56",
+    "address": "서울 종로구 우정국로 56 템플스테이통합정보센터 5층",
     "lat": 37.57394119766,
     "lng": 126.98312474607,
     "pinSourceUrl": "https://jusoga.com/b/1111012900100710000000001/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%EC%A2%85%EB%A1%9C%EA%B5%AC-%EC%9A%B0%EC%A0%95%EA%B5%AD%EB%A1%9C-56-%EA%B2%AC%EC%A7%80%EB%8F%99",
@@ -2675,33 +2988,34 @@
       "weekly": {
         "mon": [
           "11:30–15:00",
-          "18:00–20:30"
+          "18:00–20:20"
         ],
         "tue": [
           "11:30–15:00",
-          "18:00–20:30"
+          "18:00–20:20"
         ],
         "wed": [
           "11:30–15:00",
-          "18:00–20:30"
+          "18:00–20:20"
         ],
         "thu": [
           "11:30–15:00",
-          "18:00–20:30"
+          "18:00–20:20"
         ],
         "fri": [
           "11:30–15:00",
-          "18:00–20:30"
+          "18:00–20:20"
         ],
         "sat": [
           "11:30–15:00",
-          "18:00–20:30"
+          "18:00–20:20"
         ],
         "sun": []
       },
-      "sourceUrl": "https://www.tabling.co.kr/place/677cc7af66de5f0698752f39",
+      "sourceUrl": "https://stage-kr.visitseoul.net/restaurants/%EB%B0%9C%EC%9A%B0-%EA%B3%B5%EC%96%91/KOP030871",
       "checkedDate": "2026-12-21",
-      "verification": "preview"
+      "verification": "preview",
+      "lastOrder": "19:10"
     },
     "guideTags": [
       "rice",
@@ -2709,10 +3023,25 @@
       "temple",
       "veg",
       "course",
-      "reserve"
+      "reserve",
+      "conditional",
+      "courseOnly"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "visitNote": {
+      "ko": "사찰음식 코스로 운영됩니다. 희식은 사전 예약이 필요하며, 다른 코스도 예약 후 방문을 권합니다.",
+      "en": "Temple cuisine is served as set courses. Reserve the Huisik course in advance. Booking is advised for other courses too.",
+      "ja": "精進料理のコース制です。喜食は事前予約が必要で、他のコースも予約がおすすめです。",
+      "zhHans": "寺院料理按套餐供应。喜食需提前预约，其他套餐也建议预约。",
+      "zhHant": "寺院料理按套餐供應。喜食需提前預約，其他套餐也建議預約。"
+    },
+    "reviewSources": [
+      "https://epicure.co.kr/detail?shopId=1018",
+      "https://access.visitkorea.or.kr/food/detail.do?cotId=df458652-71f7-4c21-9707-4997ca711bbe",
+      "https://gajaseoul.com/ko/store/balwugongyang"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=gFxIOnl6TMQV"
   },
   {
     "name": "피오니 홍대점",
@@ -2736,15 +3065,15 @@
       "zhHans": "推荐弘大店的草莓鲜奶油切片蛋糕。",
       "zhHant": "推薦弘大店的草莓鮮奶油切片蛋糕。"
     },
-    "address": "서울 마포구 독막로7길 51",
+    "address": "서울 마포구 독막로7길 51 1층",
     "lat": 37.550046099959,
     "lng": 126.91980428258,
     "pinSourceUrl": "https://jusoga.com/b/1144012000103950078010741/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%EB%A7%88%ED%8F%AC%EA%B5%AC-%EB%8F%85%EB%A7%89%EB%A1%9C7%EA%B8%B8-51-%EC%84%9C%EA%B5%90%EB%8F%99",
     "sourceUrl": "https://www.diningcode.com/profile.php?rid=XUNzARsMJz0Y",
     "naverUrl": "https://map.naver.com/p/entry/place/19866326",
     "naverLinkStatus": "verified-place-link",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%94%BC%EC%98%A4%EB%8B%88%20%ED%99%8D%EB%8C%80%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%85%EB%A7%89%EB%A1%9C7%EA%B8%B8%2051",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%94%BC%EC%98%A4%EB%8B%88%20%ED%99%8D%EB%8C%80%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%85%EB%A7%89%EB%A1%9C7%EA%B8%B8%2051&query_place_id=ChIJVYFelNqYfDURkNyoScOtYRs",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
@@ -2776,7 +3105,9 @@
       "dessert"
     ],
     "photos": [],
-    "icon": "☕"
+    "icon": "☕",
+    "reviewSources": [],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=XUNzARsMJz0Y"
   },
   {
     "name": "카레시 합정본점",
@@ -2800,33 +3131,33 @@
       "zhHans": "点汤咖喱时可选择辣度。",
       "zhHant": "點湯咖哩時可選擇辣度。"
     },
-    "address": "서울 마포구 독막로9길 31",
+    "address": "서울 마포구 독막로9길 31 1층",
     "lat": 37.5496982149354,
     "lng": 126.920162334991,
     "pinSourceUrl": "https://wso.purpleo.kr/article/12681",
     "sourceUrl": "https://www.siksinhot.com/P/996602",
     "naverUrl": "https://map.naver.com/p/search/%EC%B9%B4%EB%A0%88%EC%8B%9C%20%ED%95%A9%EC%A0%95%EB%B3%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%85%EB%A7%89%EB%A1%9C9%EA%B8%B8%2031",
     "naverLinkStatus": "address-search",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B9%B4%EB%A0%88%EC%8B%9C%20%ED%95%A9%EC%A0%95%EB%B3%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%85%EB%A7%89%EB%A1%9C9%EA%B8%B8%2031",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B9%B4%EB%A0%88%EC%8B%9C%20%ED%95%A9%EC%A0%95%EB%B3%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%85%EB%A7%89%EB%A1%9C9%EA%B8%B8%2031&query_place_id=ChIJJ-gpw9CYfDURETFlyfVb-Cc",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
         "mon": [],
         "tue": [
-          "12:00–15:30",
+          "11:30–15:30",
           "17:00–21:00"
         ],
         "wed": [
-          "12:00–15:30",
+          "11:30–15:30",
           "17:00–21:00"
         ],
         "thu": [
-          "12:00–15:30",
+          "11:30–15:30",
           "17:00–21:00"
         ],
         "fri": [
-          "12:00–15:30",
+          "11:30–15:30",
           "17:00–21:00"
         ],
         "sat": [
@@ -2855,7 +3186,19 @@
       ]
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "visitNote": {
+      "ko": "예약을 받지 않아 현장에서 순서대로 이용합니다.",
+      "en": "No reservations. Join the queue on arrival.",
+      "ja": "予約不可。当日お店でお待ちください。",
+      "zhHans": "不接受预约，请现场排队。",
+      "zhHant": "不接受預約，請現場排隊。"
+    },
+    "reviewSources": [
+      "https://www.siksinhot.com/P/996602",
+      "https://polle.com/place/2ARSF1/%EC%B9%B4%EB%A0%88%EC%8B%9C"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=ZPVf48tiL6iU"
   },
   {
     "name": "맛이차이나 상수",
@@ -2879,32 +3222,37 @@
       "zhHans": "适合分享，请先确认最低起点份数。",
       "zhHant": "適合分享，請先確認最低點餐份數。"
     },
-    "address": "서울 마포구 독막로 68",
+    "address": "서울 마포구 독막로 68 상수빌딩 2·3층",
     "lat": 37.547641123694,
     "lng": 126.92076592586,
     "pinSourceUrl": "https://jusoga.com/b/1144011500103210001026828/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%EB%A7%88%ED%8F%AC%EA%B5%AC-%EB%8F%85%EB%A7%89%EB%A1%9C-68-%EC%83%81%EC%88%98%EB%8F%99",
     "sourceUrl": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=66922",
     "naverUrl": "https://map.naver.com/p/search/%EB%A7%9B%EC%9D%B4%EC%B0%A8%EC%9D%B4%EB%82%98%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%85%EB%A7%89%EB%A1%9C%2068",
     "naverLinkStatus": "address-search",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%A7%9B%EC%9D%B4%EC%B0%A8%EC%9D%B4%EB%82%98%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%85%EB%A7%89%EB%A1%9C%2068",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%A7%9B%EC%9D%B4%EC%B0%A8%EC%9D%B4%EB%82%98%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%85%EB%A7%89%EB%A1%9C%2068&query_place_id=ChIJj5JaNNCYfDUR0_kln30LJGU",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
         "mon": [
-          "11:30–21:30"
+          "11:30–15:30",
+          "17:00–21:30"
         ],
         "tue": [
-          "11:30–21:30"
+          "11:30–15:30",
+          "17:00–21:30"
         ],
         "wed": [
-          "11:30–21:30"
+          "11:30–15:30",
+          "17:00–21:30"
         ],
         "thu": [
-          "11:30–21:30"
+          "11:30–15:30",
+          "17:00–21:30"
         ],
         "fri": [
-          "11:30–21:30"
+          "11:30–15:30",
+          "17:00–21:30"
         ],
         "sat": [
           "11:30–21:30"
@@ -2913,9 +3261,9 @@
           "11:30–21:30"
         ]
       },
-      "sourceUrl": "https://www.tabling.co.kr/place/677cc72d66de5f0698743424",
+      "sourceUrl": "https://www.diningcode.com/profile.php?rid=L0v1LqE4R8e4",
       "checkedDate": "2026-12-21",
-      "verification": "preview"
+      "verification": "conflicting-sources"
     },
     "guideTags": [
       "cn",
@@ -2923,7 +3271,9 @@
       "groupMeal"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "reviewSources": [],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=L0v1LqE4R8e4"
   },
   {
     "name": "진진",
@@ -2954,45 +3304,65 @@
     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/jin-jin",
     "naverUrl": "https://map.naver.com/p/search/%EC%A7%84%EC%A7%84%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%9B%94%EB%93%9C%EC%BB%B5%EB%B6%81%EB%A1%9C1%EA%B8%B8%2060",
     "naverLinkStatus": "address-search",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A7%84%EC%A7%84%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%9B%94%EB%93%9C%EC%BB%B5%EB%B6%81%EB%A1%9C1%EA%B8%B8%2060",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A7%84%EC%A7%84%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%9B%94%EB%93%9C%EC%BB%B5%EB%B6%81%EB%A1%9C1%EA%B8%B8%2060&query_place_id=ChIJDYsPLd-YfDURMi05lvgllVY",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
         "mon": [
-          "11:30–21:30"
+          "11:30–15:00",
+          "17:00–21:00"
         ],
         "tue": [
-          "11:30–21:30"
+          "11:30–15:00",
+          "17:00–21:00"
         ],
         "wed": [
-          "11:30–21:30"
+          "11:30–15:00",
+          "17:00–21:00"
         ],
         "thu": [
-          "11:30–21:30"
+          "11:30–15:00",
+          "17:00–21:00"
         ],
         "fri": [
-          "11:30–21:30"
+          "11:30–15:00",
+          "17:00–21:00"
         ],
         "sat": [
-          "11:30–21:30"
+          "11:30–15:00",
+          "17:00–21:00"
         ],
         "sun": [
-          "12:00–21:30"
+          "12:00–15:00",
+          "17:00–21:30"
         ]
       },
-      "sourceUrl": "https://www.tabling.co.kr/place/677cc73066de5f0698743b3a",
+      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/jin-jin",
       "checkedDate": "2026-12-21",
-      "verification": "preview"
+      "verification": "conflicting-sources"
     },
     "guideTags": [
       "cn",
       "groupMeal",
       "drinks",
-      "guides"
+      "guides",
+      "reserve"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "visitNote": {
+      "ko": "본관은 예약을 권합니다. 다른 지점의 현장 입장 안내와 구분하세요.",
+      "en": "Book ahead for the main restaurant. Walk-in rules differ by branch.",
+      "ja": "本館は事前予約がおすすめです。支店の入店方法とは異なります。",
+      "zhHans": "本馆建议预约，不同分店入座规则有别。",
+      "zhHant": "本館建議預約，不同分店入座規則有別。"
+    },
+    "reviewSources": [
+      "https://www.siksinhot.com/P/360307",
+      "https://www.tel-co.net/food/spot/1300"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=NZWW3ZN1ENkq"
   },
   {
     "name": "서교동 진향",
@@ -3016,41 +3386,48 @@
       "zhHans": "将另上的炸酱逐渐拌入面条。",
       "zhHant": "將另上的炸醬逐漸拌入麵條。"
     },
-    "address": "서울 마포구 월드컵북로1길 62",
+    "address": "서울 마포구 월드컵북로1길 62 1층",
     "lat": 37.553645617399,
     "lng": 126.91833037245,
     "pinSourceUrl": "https://jusoga.com/b/1144012000103750032010475/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%EB%A7%88%ED%8F%AC%EA%B5%AC-%EC%9B%94%EB%93%9C%EC%BB%B5%EB%B6%81%EB%A1%9C1%EA%B8%B8-62-%EC%84%9C%EA%B5%90%EB%8F%99",
     "sourceUrl": "https://www.diningcode.com/profile.php?rid=5CQmRX7zr0Pm",
     "naverUrl": "https://map.naver.com/p/search/%EC%A7%84%ED%96%A5%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%9B%94%EB%93%9C%EC%BB%B5%EB%B6%81%EB%A1%9C1%EA%B8%B8%2062",
     "naverLinkStatus": "address-search",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A7%84%ED%96%A5%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%9B%94%EB%93%9C%EC%BB%B5%EB%B6%81%EB%A1%9C1%EA%B8%B8%2062",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A7%84%ED%96%A5%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%9B%94%EB%93%9C%EC%BB%B5%EB%B6%81%EB%A1%9C1%EA%B8%B8%2062&query_place_id=ChIJU82fHNqZfDURyo0Hf4tPx4c",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
         "mon": [],
         "tue": [
-          "11:00–21:30"
+          "11:00–14:00",
+          "17:00–21:30"
         ],
         "wed": [
-          "11:00–21:30"
+          "11:00–14:00",
+          "17:00–21:30"
         ],
         "thu": [
-          "11:00–21:30"
+          "11:00–14:00",
+          "17:00–21:30"
         ],
         "fri": [
-          "11:00–21:30"
+          "11:00–14:00",
+          "17:00–21:30"
         ],
         "sat": [
-          "11:00–21:30"
+          "11:00–14:00",
+          "17:00–21:30"
         ],
         "sun": [
-          "11:30–21:30"
+          "11:30–14:00",
+          "17:00–21:30"
         ]
       },
-      "sourceUrl": "https://www.tabling.co.kr/place/677cce9f66de5f0698832b86",
+      "sourceUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EC%84%9C%EA%B5%90%EB%8F%99-%EC%A7%84%ED%96%A5",
       "checkedDate": "2026-12-21",
-      "verification": "preview"
+      "verification": "conflicting-sources",
+      "lastOrder": "20:30"
     },
     "guideTags": [
       "cn",
@@ -3064,7 +3441,9 @@
       ]
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "reviewSources": [],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=5CQmRX7zr0Pm"
   },
   {
     "name": "티엔미미 홍대점",
@@ -3088,50 +3467,63 @@
       "zhHans": "推荐点心搭配爽口的凉拌黄瓜。",
       "zhHant": "推薦點心搭配爽口的涼拌黃瓜。"
     },
-    "address": "서울 마포구 양화로 144",
+    "address": "서울 마포구 양화로 144 머큐어 앰배서더 서울 홍대 4층",
     "lat": 37.555422815996,
     "lng": 126.92228926311,
     "pinSourceUrl": "https://jusoga.com/b/1144012100101620005011754/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%EB%A7%88%ED%8F%AC%EA%B5%AC-%EC%96%91%ED%99%94%EB%A1%9C-144-%EB%8F%99%EA%B5%90%EB%8F%99",
     "sourceUrl": "https://www.diningcode.com/profile.php?rid=Nz9QLMri9Pfn",
     "naverUrl": "https://map.naver.com/p/search/%ED%8B%B0%EC%97%94%EB%AF%B8%EB%AF%B8%20%ED%99%8D%EB%8C%80%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C%20144",
     "naverLinkStatus": "address-search",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%8B%B0%EC%97%94%EB%AF%B8%EB%AF%B8%20%ED%99%8D%EB%8C%80%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C%20144",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%8B%B0%EC%97%94%EB%AF%B8%EB%AF%B8%20%ED%99%8D%EB%8C%80%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C%20144&query_place_id=ChIJURmc362ZfDUR6Jwv4t6Hn6w",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
         "mon": [
-          "11:00–21:00"
+          "11:00–14:30",
+          "17:00–21:00"
         ],
         "tue": [
-          "11:00–21:00"
+          "11:00–14:30",
+          "17:00–21:00"
         ],
         "wed": [
-          "11:00–21:00"
+          "11:00–14:30",
+          "17:00–21:00"
         ],
         "thu": [
-          "11:00–21:00"
+          "11:00–14:30",
+          "17:00–21:00"
         ],
         "fri": [
-          "11:00–21:00"
+          "11:00–14:30",
+          "17:00–21:00"
         ],
         "sat": [
-          "11:00–21:00"
+          "11:00–14:30",
+          "17:00–21:00"
         ],
         "sun": [
-          "11:00–21:00"
+          "11:00–14:30",
+          "17:00–21:00"
         ]
       },
-      "sourceUrl": "https://www.tabling.co.kr/place/677cd16566de5f069887d444",
+      "sourceUrl": "https://www.diningcode.com/profile.php?rid=Nz9QLMri9Pfn",
       "checkedDate": "2026-12-21",
-      "verification": "preview"
+      "verification": "preview",
+      "lastOrder": "13:30 / 20:00"
     },
     "guideTags": [
       "cn",
       "groupMeal"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "reviewSources": [
+      "https://tvmatzip.co.kr/restaurant/tianmimi-hongdae/",
+      "https://www.diningcode.com/profile.php?rid=Nz9QLMri9Pfn"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=Nz9QLMri9Pfn"
   },
   {
     "name": "비스트로고트 홍대점",
@@ -3155,15 +3547,15 @@
       "zhHans": "两人可分享意式面疙瘩和鲜制意面。",
       "zhHant": "兩人可分享義式麵疙瘩和鮮製義大利麵。"
     },
-    "address": "서울 마포구 양화로19길 22",
+    "address": "서울 마포구 양화로19길 22 1층",
     "lat": 37.5584207,
     "lng": 126.9239124,
     "pinSourceUrl": "https://findby.co.kr/details/03994-114404139425-st-652bec3c4e0223ae18fd2a32",
     "sourceUrl": "https://www.diningcode.com/profile.php?rid=CCvIsRI4ej4J",
-    "naverUrl": "https://map.naver.com/p/search/%EB%B9%84%EC%8A%A4%ED%8A%B8%EB%A1%9C%EA%B3%A0%ED%8A%B8%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C19%EA%B8%B8%2022",
-    "naverLinkStatus": "address-search",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B9%84%EC%8A%A4%ED%8A%B8%EB%A1%9C%EA%B3%A0%ED%8A%B8%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C19%EA%B8%B8%2022",
-    "googleLinkStatus": "address-search",
+    "naverUrl": "https://naver.me/585agUSR",
+    "naverLinkStatus": "place-share-link",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B9%84%EC%8A%A4%ED%8A%B8%EB%A1%9C%EA%B3%A0%ED%8A%B8%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C19%EA%B8%B8%2022&query_place_id=ChIJMelGILGZfDURC9G_T7tZ3R8",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
@@ -3198,10 +3590,23 @@
       "verification": "conflicting-sources"
     },
     "guideTags": [
-      "west"
+      "west",
+      "reserve"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "visitNote": {
+      "ko": "좌석이 한정돼 예약을 권합니다. 예약 없이 방문하면 대기하거나 이용이 어려울 수 있어요.",
+      "en": "Book ahead. With limited seating, walk-ins may have to wait or be turned away.",
+      "ja": "席数が限られるため予約がおすすめです。予約なしでは入れない場合があります。",
+      "zhHans": "座位有限，建议预约。直接到店可能需等位或无法入座。",
+      "zhHant": "座位有限，建議預約。直接到店可能需候位或無法入座。"
+    },
+    "reviewSources": [
+      "https://younmin.com/id/r/bistro-got-hongdae-uzbzia",
+      "https://younmin.com/th/r/bistro-got-hongdae-uzbzia"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=CCvIsRI4ej4J"
   },
   {
     "name": "glt젤라또",
@@ -3257,15 +3662,18 @@
           "12:00–22:00"
         ]
       },
-      "sourceUrl": "https://www.tabling.co.kr/place/677ccb1a66de5f06987ca169",
+      "sourceUrl": "https://www.diningcode.com/profile.php?rid=pD0LPdSY8jr5",
       "checkedDate": "2026-12-21",
-      "verification": "preview"
+      "verification": "preview",
+      "lastOrder": "21:40"
     },
     "guideTags": [
       "dessert"
     ],
     "photos": [],
-    "icon": "☕"
+    "icon": "☕",
+    "reviewSources": [],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=pD0LPdSY8jr5"
   },
   {
     "name": "랑빠스81",
@@ -3289,7 +3697,7 @@
       "zhHans": "熟肉拼盘可能含猪肉，请先确认。",
       "zhHant": "熟肉拼盤可能含豬肉，請先確認。"
     },
-    "address": "서울 마포구 동교로30길 17-1",
+    "address": "서울 마포구 동교로30길 17-1 101호",
     "lat": 37.5602685,
     "lng": 126.9251662,
     "pinSourceUrl": "https://findby.co.kr/details/03985-114404139114-st-652bec2b4e0223ae18fd05c8",
@@ -3327,17 +3735,31 @@
           "17:00–22:00"
         ]
       },
-      "sourceUrl": "https://www.tabling.co.kr/place/677ccb0766de5f06987c7f6c",
+      "sourceUrl": "https://www.diningcode.com/profile.php?rid=PAzWbQCWj7pg",
       "checkedDate": "2026-12-21",
-      "verification": "preview"
+      "verification": "preview",
+      "lastOrder": "21:10"
     },
     "guideTags": [
       "west",
       "groupMeal",
-      "drinks"
+      "drinks",
+      "reserve"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "reviewSources": [
+      "https://www.diningcode.com/profile.php?rid=PAzWbQCWj7pg",
+      "https://www.tabling.co.kr/place/677ccb0766de5f06987c7f6c"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=PAzWbQCWj7pg",
+    "visitNote": {
+      "ko": "예약을 권합니다. 주류 없이 식사한 후기도 있습니다.",
+      "en": "Booking is advised. Guests have reported dining without alcohol.",
+      "ja": "予約がおすすめです。お酒なしで食事をした例もあります。",
+      "zhHans": "建议预约。有不点酒用餐的记录。",
+      "zhHant": "建議預約。有不點酒用餐的紀錄。"
+    }
   },
   {
     "name": "진가 연남",
@@ -3368,8 +3790,8 @@
     "sourceUrl": "https://www.diningcode.com/profile.php?rid=0Q2K5Zk3e8k6",
     "naverUrl": "https://map.naver.com/p/search/%EC%A7%84%EA%B0%80%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C34%EA%B8%B8%2012",
     "naverLinkStatus": "address-search",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A7%84%EA%B0%80%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C34%EA%B8%B8%2012",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A7%84%EA%B0%80%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C34%EA%B8%B8%2012&query_place_id=ChIJYVa7BOmYfDURinBYvKFuVSQ",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
@@ -3397,7 +3819,7 @@
       },
       "sourceUrl": "https://www.tabling.co.kr/place/677ccb0d66de5f06987c8b41",
       "checkedDate": "2026-12-21",
-      "verification": "preview"
+      "verification": "conflicting-sources"
     },
     "guideTags": [
       "cn",
@@ -3405,6 +3827,8 @@
       "drinks"
     ],
     "photos": [],
-    "icon": "🍴"
+    "icon": "🍴",
+    "reviewSources": [],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=0Q2K5Zk3e8k6"
   }
 ]
