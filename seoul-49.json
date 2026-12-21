@@ -111,8 +111,8 @@
     "sourceUrl": "https://www.shinsegae.com/store/restaurant.do?storeCd=SC00002",
     "naverUrl": "https://map.naver.com/p/search/%EB%B0%94%EC%9C%84%ED%8C%8C%EC%8A%A4%ED%83%80%EB%B0%94%20%ED%95%98%EC%9A%B0%EC%8A%A4%EC%98%A4%EB%B8%8C%20%EC%8B%A0%EC%84%B8%EA%B3%84%20%EA%B0%95%EB%82%A8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EC%84%9C%EC%B4%88%EA%B5%AC%20%EC%8B%A0%EB%B0%98%ED%8F%AC%EB%A1%9C%20176",
     "naverLinkStatus": "address-search",
-    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B0%94%EC%9C%84%ED%8C%8C%EC%8A%A4%ED%83%80%EB%B0%94%20%ED%95%98%EC%9A%B0%EC%8A%A4%EC%98%A4%EB%B8%8C%20%EC%8B%A0%EC%84%B8%EA%B3%84%20%EA%B0%95%EB%82%A8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EC%84%9C%EC%B4%88%EA%B5%AC%20%EC%8B%A0%EB%B0%98%ED%8F%AC%EB%A1%9C%20176",
-    "googleLinkStatus": "address-search",
+    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B0%94%EC%9C%84%ED%8C%8C%EC%8A%A4%ED%83%80%EB%B0%94%20%ED%95%98%EC%9A%B0%EC%8A%A4%EC%98%A4%EB%B8%8C%20%EC%8B%A0%EC%84%B8%EA%B3%84%20%EA%B0%95%EB%82%A8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EC%84%9C%EC%B4%88%EA%B5%AC%20%EC%8B%A0%EB%B0%98%ED%8F%AC%EB%A1%9C%20176&query_place_id=ChIJlaYGXQChfDURrjaxNl3prYA",
+    "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
@@ -554,11 +554,11 @@
       "zhHant": "冷熱烏龍麵"
     },
     "tip": {
-      "ko": "혼자 방문해도 한 그릇으로 즐기기 좋아요.",
-      "en": "A good stop for a single bowl when dining alone.",
-      "ja": "お一人で一杯楽しむのにぴったりです。",
-      "zhHans": "独自用餐也适合点一碗。",
-      "zhHant": "獨自用餐也適合點一碗。"
+      "ko": "면의 탄력을 즐기려면 냉우동을 추천해요.",
+      "en": "Try the chilled udon for a firmer, springier bite.",
+      "ja": "麺のコシを楽しむなら冷たいうどんがおすすめです。",
+      "zhHans": "想尝试弹牙的面条，推荐冷乌冬面。",
+      "zhHant": "想吃有嚼勁的麵條，推薦冷烏龍麵。"
     },
     "address": "서울 마포구 양화로7안길 2-1",
     "lat": 37.5516895,
@@ -729,11 +729,11 @@
       "zhHant": "烤牛肚和牛腸"
     },
     "tip": {
-      "ko": "여럿이 나눠 먹기 좋아요. 주문 전 최소 수량을 확인해 주세요.",
-      "en": "Best shared. Check the minimum order before choosing portions.",
-      "ja": "シェア向きです。最低注文数をご確認ください。",
-      "zhHans": "适合分享，请先确认最低起点份数。",
-      "zhHant": "適合分享，請先確認最低點餐份數。"
+      "ko": "특양은 소의 위, 대창은 큰창자예요. 첫 주문이 몇 인분부터인지 확인하세요.",
+      "en": "Teukyang is beef tripe and daechang is large intestine. Ask about the minimum first order.",
+      "ja": "特上ミノは牛の胃、テチャンは大腸です。初回注文の最低人数分をご確認ください。",
+      "zhHans": "特牛肚是牛胃，大肠是牛大肠。请先确认首次点单最少要点几份。",
+      "zhHant": "特牛肚是牛胃，大腸是牛大腸。請先確認首次點餐至少要點幾份。"
     },
     "address": "서울 중구 남대문로 27-2",
     "lat": 37.561363086958,
@@ -801,11 +801,11 @@
       "zhHant": "清湯豬肉飯"
     },
     "tip": {
-      "ko": "혼자 방문해도 한 그릇으로 즐기기 좋아요.",
-      "en": "A good stop for a single bowl when dining alone.",
-      "ja": "お一人で一杯楽しむのにぴったりです。",
-      "zhHans": "独自用餐也适合点一碗。",
-      "zhHant": "獨自用餐也適合點一碗。"
+      "ko": "맑은 돼지곰탕이에요. 얇게 썬 돼지고기를 밥과 함께 한 숟갈 떠 보세요.",
+      "en": "Spoon up some rice with the thinly sliced pork in the clear broth.",
+      "ja": "澄んだスープの薄切り豚肉をご飯と一緒にひと口どうぞ。",
+      "zhHans": "清汤里有薄切猪肉，舀一勺和米饭一起吃。",
+      "zhHant": "清湯裡有薄切豬肉，舀一匙和米飯一起吃。"
     },
     "address": "서울 마포구 양화로7길 44-10",
     "lat": 37.552686274191,
@@ -864,8 +864,18 @@
     ],
     "photos": [],
     "icon": "🍴",
-    "reviewSources": [],
-    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=4fgdW6Inktww"
+    "reviewSources": [
+      "https://www.diningcode.com/profile.php?rid=4fgdW6Inktww",
+      "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202603030112722636&m=user&p=31&pos=&query=&reply=&select=&shop=&sig=h6jXSg2gih9RKfX2hda9Sl-gKmlq&site=donga.com&source=&subquery=&subselect=&user=drabura"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=4fgdW6Inktww",
+    "visitNote": {
+      "ko": "줄이 길면 캐치테이블에서 원격 대기 접수가 가능한지 확인해 보세요.",
+      "en": "If the line is long, check Catchtable for the option to join the waitlist remotely.",
+      "ja": "行列が長い場合は、Catchtableで遠隔受付ができるか確認してみてください。",
+      "zhHans": "排队较长时，可在 Catchtable 查看能否远程取号。",
+      "zhHant": "排隊較長時，可在 Catchtable 查看能否遠端取號。"
+    }
   },
   {
     "name": "누 로스팅 하우스",
@@ -949,11 +959,11 @@
       "zhHant": "手沖與濃縮咖啡"
     },
     "tip": {
-      "ko": "좋아하는 산미와 향을 알려주고 필터커피 원두를 추천받아 보세요.",
-      "en": "Tell the barista how bright or fruity you like your coffee and ask for a bean recommendation.",
-      "ja": "酸味や香りの好みを伝えて豆を選んでもらいましょう。",
-      "zhHans": "告诉咖啡师喜欢的酸度和香气，请他推荐咖啡豆。",
-      "zhHant": "告訴咖啡師喜歡的酸度和香氣，請他推薦咖啡豆。"
+      "ko": "같은 원두를 드립과 에스프레소로 마실 수 있는지 물어보세요.",
+      "en": "Ask if you can compare the same beans as filter coffee and espresso.",
+      "ja": "同じ豆でドリップとエスプレッソを飲み比べられるか聞いてみてください。",
+      "zhHans": "可以问问能否用同一款咖啡豆对比手冲和意式浓缩。",
+      "zhHant": "可以詢問能否用同一款咖啡豆比較手沖和義式濃縮。"
     },
     "address": "서울 마포구 동교로 139 1층",
     "lat": 37.5553524,
@@ -1409,11 +1419,11 @@
       "zhHant": "韓國寺院料理套餐"
     },
     "tip": {
-      "ko": "예약할 때 인원과 식단 제한을 알려 주세요. 엄격한 채식이라면 재료도 확인하세요.",
-      "en": "Confirm party size and dietary needs when booking. Ask about ingredients if you follow a strict vegan diet.",
-      "ja": "予約時に人数と食事制限を伝え、完全菜食の場合は食材もご確認ください。",
-      "zhHans": "预约时确认人数和饮食限制，纯素者请核实食材。",
-      "zhHant": "預約時確認人數和飲食限制，純素者請核實食材。"
+      "ko": "여러 가지 산나물이 나오는 사찰음식이에요. 낯선 나물은 이름을 물어보세요.",
+      "en": "The temple meal features wild greens. Ask the staff to identify unfamiliar ones.",
+      "ja": "精進料理には山菜が並びます。珍しい山菜の名前を聞いてみてください。",
+      "zhHans": "寺院料理中有多种山野菜，遇到不认识的可以问问名字。",
+      "zhHant": "寺院料理中有多種山野菜，遇到不認識的可以問問名字。"
     },
     "address": "서울 종로구 인사동길 30-13",
     "lat": 37.5738007,
@@ -1491,11 +1501,11 @@
       "zhHant": "海膽烏魚子義大利麵"
     },
     "tip": {
-      "ko": "계절에 따라 메뉴가 바뀔 수 있어요. 오늘의 추천을 물어보세요.",
-      "en": "Ask for today’s recommendation as ingredients change with the season.",
-      "ja": "季節で内容が変わるので、今日のおすすめを聞いてみてください。",
-      "zhHans": "菜单随季节变化，可询问今日推荐。",
-      "zhHant": "菜單隨季節變化，可詢問今日推薦。"
+      "ko": "성게 어란 파스타를 드시려면 예약할 때 재료가 들어오는지 물어보세요.",
+      "en": "If you want sea urchin and cured fish roe pasta, check availability when booking.",
+      "ja": "ウニとカラスミのパスタは予約時に提供の有無を確認しましょう。",
+      "zhHans": "想吃海胆鱼子意面，预约时先问当天是否供应。",
+      "zhHant": "想吃海膽魚子義大利麵，預約時先問當天是否供應。"
     },
     "address": "서울 종로구 율곡로1길 74-9",
     "lat": 37.578791726498,
@@ -2022,8 +2032,17 @@
     ],
     "photos": [],
     "icon": "🍴",
-    "reviewSources": [],
-    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=K5UyV9PaPkWu"
+    "reviewSources": [
+      "https://www.diningcode.com/profile.php?rid=K5UyV9PaPkWu"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=K5UyV9PaPkWu",
+    "visitNote": {
+      "ko": "술을 주문하지 않고 식사한 후기가 있어요.",
+      "en": "Guests have reported dining without alcohol.",
+      "ja": "お酒を注文せずに食事をした例があります。",
+      "zhHans": "有顾客分享了不点酒用餐的经历。",
+      "zhHant": "有顧客分享了不點酒用餐的經驗。"
+    }
   },
   {
     "name": "이스트만",
@@ -2110,11 +2129,11 @@
       "zhHant": "豬腸火鍋"
     },
     "tip": {
-      "ko": "여럿이 나눠 먹기 좋아요. 주문 전 최소 수량을 확인해 주세요.",
-      "en": "Best shared. Check the minimum order before choosing portions.",
-      "ja": "シェア向きです。最低注文数をご確認ください。",
-      "zhHans": "适合分享，请先确认最低起点份数。",
-      "zhHant": "適合分享，請先確認最低點餐份數。"
+      "ko": "곱창전골은 함께 나눠 먹는 냄비 요리예요. 주문 전에 가장 작은 크기가 몇 인분인지 물어보세요.",
+      "en": "The pork intestine hot pot is for sharing. Ask how many people the smallest pot serves.",
+      "ja": "豚ホルモン鍋は取り分けて食べる料理です。小サイズが何人前かご確認ください。",
+      "zhHans": "猪肠火锅适合分享，点单前请问最小锅是几人份。",
+      "zhHant": "豬腸火鍋適合分享，點餐前請問最小鍋是幾人份。"
     },
     "address": "서울 중구 다산로44길 90 1층",
     "lat": 37.56488,
@@ -2191,11 +2210,11 @@
       "zhHant": "牛血醒酒湯"
     },
     "tip": {
-      "ko": "선지는 소의 피를 굳힌 재료예요. 해장국 한 그릇으로 아침을 시작해 보세요.",
-      "en": "This breakfast soup contains seonji, pieces of coagulated ox blood.",
-      "ja": "朝食向きのスープには牛の血を固めたソンジが入ります。",
-      "zhHans": "这款早餐醒酒汤含凝固牛血。",
-      "zhHant": "這款早餐醒酒湯含凝固牛血。"
+      "ko": "선지는 소의 피를 굳힌 재료예요. 익숙하지 않다면 빼고 주문할 수 있는지 물어보세요.",
+      "en": "Seonji is set beef blood. Ask if it can be left out if you prefer.",
+      "ja": "ソンジは牛の血を固めたものです。苦手なら抜けるか聞いてみてください。",
+      "zhHans": "牛血汤里的牛血是凝固的血块，不习惯可以问能否不加。",
+      "zhHant": "牛血湯裡的牛血是凝固的血塊，不習慣可以問能否不加。"
     },
     "address": "서울 중구 장충단로 249-20 1층",
     "lat": 37.56752662914,
@@ -2574,11 +2593,11 @@
       "zhHant": "時令蛋糕與甜點"
     },
     "tip": {
-      "ko": "계절에 따라 메뉴가 바뀔 수 있어요. 오늘의 추천을 물어보세요.",
-      "en": "Ask for today’s recommendation as ingredients change with the season.",
-      "ja": "季節で内容が変わるので、今日のおすすめを聞いてみてください。",
-      "zhHans": "菜单随季节变化，可询问今日推荐。",
-      "zhHant": "菜單隨季節變化，可詢問今日推薦。"
+      "ko": "케이크를 고르기 전에 오늘 나온 제철 과일 디저트를 먼저 살펴보세요.",
+      "en": "Look for seasonal fruit desserts in the case before choosing your cake.",
+      "ja": "ケーキを選ぶ前に、旬のフルーツを使ったデザートもチェックしてみてください。",
+      "zhHans": "选蛋糕前可以先看看当天的时令水果甜点。",
+      "zhHant": "選蛋糕前可以先看看當天的時令水果甜點。"
     },
     "address": "서울 용산구 이태원로54길 48 2층",
     "lat": 37.5363476,
@@ -2808,11 +2827,11 @@
       "zhHant": "竹筴魚義大利麵與套餐"
     },
     "tip": {
-      "ko": "계절에 따라 메뉴가 바뀔 수 있어요. 오늘의 추천을 물어보세요.",
-      "en": "Ask for today’s recommendation as ingredients change with the season.",
-      "ja": "季節で内容が変わるので、今日のおすすめを聞いてみてください。",
-      "zhHans": "菜单随季节变化，可询问今日推荐。",
-      "zhHant": "菜單隨季節變化，可詢問今日推薦。"
+      "ko": "전갱이 파스타가 궁금하다면 예약할 때 그날 코스에 포함되는지 확인하세요.",
+      "en": "Ask whether horse mackerel pasta is on the day’s course menu when booking.",
+      "ja": "アジのパスタを食べたい方は予約時にコースに含まれるかご確認ください。",
+      "zhHans": "想吃竹荚鱼意面，预约时请确认当天套餐是否包含这道菜。",
+      "zhHant": "想吃竹筴魚義大利麵，預約時請確認當天套餐是否包含這道菜。"
     },
     "address": "서울 용산구 이태원로55가길 13",
     "lat": 37.5376593,
@@ -3216,11 +3235,11 @@
       "zhHant": "中式麵食與糖醋肉"
     },
     "tip": {
-      "ko": "여럿이 나눠 먹기 좋아요. 주문 전 최소 수량을 확인해 주세요.",
-      "en": "Best shared. Check the minimum order before choosing portions.",
-      "ja": "シェア向きです。最低注文数をご確認ください。",
-      "zhHans": "适合分享，请先确认最低起点份数。",
-      "zhHant": "適合分享，請先確認最低點餐份數。"
+      "ko": "둘이 방문하면 면 요리는 한 그릇씩, 탕수육은 나눠 드셔 보세요.",
+      "en": "For two, try a noodle dish each and share sweet and sour pork.",
+      "ja": "2人なら麺を1杯ずつ、酢豚はシェアするのがおすすめです。",
+      "zhHans": "两人用餐可以各点一碗面，再分享一份糖醋肉。",
+      "zhHant": "兩人用餐可以各點一碗麵，再分享一份糖醋肉。"
     },
     "address": "서울 마포구 독막로 68 상수빌딩 2·3층",
     "lat": 37.547641123694,
@@ -3515,7 +3534,8 @@
     },
     "guideTags": [
       "cn",
-      "groupMeal"
+      "groupMeal",
+      "reserve"
     ],
     "photos": [],
     "icon": "🍴",
@@ -3523,7 +3543,14 @@
       "https://tvmatzip.co.kr/restaurant/tianmimi-hongdae/",
       "https://www.diningcode.com/profile.php?rid=Nz9QLMri9Pfn"
     ],
-    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=Nz9QLMri9Pfn"
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=Nz9QLMri9Pfn",
+    "visitNote": {
+      "ko": "예약을 권합니다. 단품도 있고 세트는 2인부터 주문할 수 있어요.",
+      "en": "Booking is recommended. À la carte dishes are available. Sets require at least two diners.",
+      "ja": "予約がおすすめです。単品もあり、セットは2名からです。",
+      "zhHans": "建议预约。可单点，套餐限两人起。",
+      "zhHant": "建議預約。可單點，套餐限兩人起。"
+    }
   },
   {
     "name": "비스트로고트 홍대점",
@@ -3672,8 +3699,17 @@
     ],
     "photos": [],
     "icon": "☕",
-    "reviewSources": [],
-    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=pD0LPdSY8jr5"
+    "reviewSources": [
+      "https://www.diningcode.com/profile.php?rid=pD0LPdSY8jr5"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=pD0LPdSY8jr5",
+    "visitNote": {
+      "ko": "매장 안에서 드실 때는 1인 1메뉴라는 후기가 있어요.",
+      "en": "Guests report a one-item minimum per person for dine-in.",
+      "ja": "店内利用は1人1品との口コミがあります。",
+      "zhHans": "据顾客反馈，堂食每人至少点一份。",
+      "zhHant": "據顧客回饋，內用每人至少點一份。"
+    }
   },
   {
     "name": "랑빠스81",
