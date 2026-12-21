@@ -501,7 +501,7 @@
   </div>
 </div>
 
-<script src="./guide-filters.js?v=solo-1221"></script>
+<script src="./guide-filters.js?v=seoul-49"></script>
 <script src="./analytics.js?v=anon1216"></script>
 <script>
 let places = [];
@@ -1314,11 +1314,19 @@ map.on("load", async ()=>{
     if (!response.ok) throw new Error("Could not load places.json");
 
     const data = await response.json();
-    places = Array.isArray(data) ? data : data.places;
+    const additions = await fetch("./seoul-49.json", {cache:"no-store"}).then(r=>{
+      if(!r.ok) throw new Error("Could not load Seoul additions");
+      return r.json();
+    });
+    const baseline = Array.isArray(data) ? data : data.places;
+    const reviewOnly = new URLSearchParams(location.search).get("review")==="49";
+    places = (reviewOnly ? baseline.filter(p=>p.category==="hotel") : baseline).concat(additions);
 
     // These two shops occupy the same building. Keep their true coordinates,
     // but separate the 36px icons by a few pixels so both remain tappable.
     const overlappingMarkerOffsets = {
+      "진진": [12,-12],
+      "서교동 진향": [-12,12],
       "나그네파전": [16, -14],
       "트라타 고대본점": [-8, 0],
       "늘안암": [18, 14],
