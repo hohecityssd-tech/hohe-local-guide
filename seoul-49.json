@@ -26,8 +26,8 @@
     "lng": 127.0026438,
     "pinSourceUrl": "https://findby.co.kr/details/04400-111704106321-st-68bf0568f634131aa850127c",
     "sourceUrl": "https://polle.com/place/2YBZ4D/%EB%B0%94%EC%9C%84%20%ED%8C%8C%EC%8A%A4%ED%83%80%EB%B0%94",
-    "naverUrl": "https://map.naver.com/p/search/%EB%B0%94%EC%9C%84%ED%8C%8C%EC%8A%A4%ED%83%80%EB%B0%94%20%EB%B3%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9D%B4%ED%83%9C%EC%9B%90%EB%A1%9C54%EA%B8%B8%2016-9",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/2000406990",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B0%94%EC%9C%84%ED%8C%8C%EC%8A%A4%ED%83%80%EB%B0%94%20%EB%B3%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9D%B4%ED%83%9C%EC%9B%90%EB%A1%9C54%EA%B8%B8%2016-9&query_place_id=ChIJYVO7DQCjfDURPPFW_6-nbkI",
     "googleLinkStatus": "place-id",
     "hours": {
@@ -105,12 +105,12 @@
       "zhHant": "前往House of Shinsegae一樓品嚐季節鮮製義大利麵。"
     },
     "address": "서울 서초구 신반포로 176 하우스 오브 신세계 1층",
-    "lat": 37.505552107774,
-    "lng": 127.00356622372,
-    "pinSourceUrl": "https://jusoga.com/b/1165010700100190003000001/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%EC%84%9C%EC%B4%88%EA%B5%AC-%EC%8B%A0%EB%B0%98%ED%8F%AC%EB%A1%9C-176-%EB%B0%98%ED%8F%AC%EB%8F%99",
+    "lat": 37.5037398,
+    "lng": 127.00494,
+    "pinSourceUrl": "https://kko.to/5Is5yHQ-ph",
     "sourceUrl": "https://www.shinsegae.com/store/restaurant.do?storeCd=SC00002",
-    "naverUrl": "https://map.naver.com/p/search/%EB%B0%94%EC%9C%84%ED%8C%8C%EC%8A%A4%ED%83%80%EB%B0%94%20%ED%95%98%EC%9A%B0%EC%8A%A4%EC%98%A4%EB%B8%8C%20%EC%8B%A0%EC%84%B8%EA%B3%84%20%EA%B0%95%EB%82%A8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EC%84%9C%EC%B4%88%EA%B5%AC%20%EC%8B%A0%EB%B0%98%ED%8F%AC%EB%A1%9C%20176",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/1326190084",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B0%94%EC%9C%84%ED%8C%8C%EC%8A%A4%ED%83%80%EB%B0%94%20%ED%95%98%EC%9A%B0%EC%8A%A4%EC%98%A4%EB%B8%8C%20%EC%8B%A0%EC%84%B8%EA%B3%84%20%EA%B0%95%EB%82%A8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EC%84%9C%EC%B4%88%EA%B5%AC%20%EC%8B%A0%EB%B0%98%ED%8F%AC%EB%A1%9C%20176&query_place_id=ChIJlaYGXQChfDURrjaxNl3prYA",
     "googleLinkStatus": "place-id",
     "hours": {
@@ -161,7 +161,9 @@
       "https://www.tabling.co.kr/place/677cd74b66de5f0698927ffc",
       "https://www.shinsegae.com/store/restaurant.do?storeCd=SC00002"
     ],
-    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=NNIOzujpFtgK"
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=NNIOzujpFtgK",
+    "pinCheckedDate": "2026-12-24",
+    "pinPlaceUrl": "https://place.map.kakao.com/1617472085"
   },
   {
     "name": "사루카메",
@@ -536,7 +538,19 @@
     "photos": [],
     "icon": "🍴",
     "reviewSources": [],
-    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=I4naqK276hDm"
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=I4naqK276hDm",
+    "specialService": {
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "reservedFrom": "2026-12-24",
+      "message": {
+        "ko": "12월 21~27일 일반 영업은 쉽니다. 24~27일은 오마카세 사전 예약자만 입장할 수 있어요.",
+        "en": "No regular service Dec 21–27. Dec 24–27 is for guests with advance omakase reservations only.",
+        "ja": "12月21〜27日は通常営業を休止します。24〜27日はおまかせを事前に予約した方のみご利用いただけます。",
+        "zhHans": "12月21日至27日暂停普通营业。24日至27日仅接待已提前预订主厨套餐的客人。",
+        "zhHant": "12月21日至27日暫停一般營業。24日至27日僅接待已事先預訂主廚套餐的客人。"
+      }
+    }
   },
   {
     "name": "우동 카덴 합정",
@@ -2451,8 +2465,8 @@
     "lng": 127.0005226,
     "pinSourceUrl": "https://findby.co.kr/details/04619-111404103353-st-654b57e0f70d42d94c5e577e",
     "sourceUrl": "https://www.mukjung.com/",
-    "naverUrl": "https://map.naver.com/p/search/%EB%AC%B5%EC%A0%95%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%ED%87%B4%EA%B3%84%EB%A1%9C48%EA%B8%B8%2017",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/1406914963",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%AC%B5%EC%A0%95%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%ED%87%B4%EA%B3%84%EB%A1%9C48%EA%B8%B8%2017",
     "googleLinkStatus": "address-search",
     "hours": {
@@ -2715,15 +2729,14 @@
     "photos": [],
     "icon": "☕",
     "visitNote": {
-      "ko": "단품과 코스 모두 이용 사례가 있어요. 매장 이용 시 1인 1음료와 테이블당 디저트 1종을 주문했다는 후기가 있습니다.",
-      "en": "À la carte and tasting menus are both reported. Guests mention one drink per person and one dessert per table as minimums.",
-      "ja": "単品とコースの利用例があります。店内は1人1ドリンク、1卓1品のデザート注文との口コミがあります。",
-      "zhHans": "有单点和套餐记录。顾客反馈堂食每人需点一杯饮品，每桌至少一份甜点。",
-      "zhHant": "有單點和套餐紀錄。顧客反映內用每人需點一杯飲品，每桌至少一份甜點。"
+      "ko": "매장에서는 1인당 음료 1잔과 디저트 1개를 주문해야 해요.",
+      "en": "Each guest must order one drink and one dessert.",
+      "ja": "店内ではお一人につきドリンク1杯とデザート1品の注文が必要です。",
+      "zhHans": "堂食每人须点一杯饮品和一份甜点。",
+      "zhHant": "內用每人須點一杯飲品和一份甜點。"
     },
     "reviewSources": [
-      "https://www.diningcode.com/profile.php?rid=Rqxo1wMYd72h",
-      "https://kr.trip.com/moments/detail/yongsan-gu-2016420-120445180/"
+      "https://jldessertbar.com/menu"
     ],
     "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=Rqxo1wMYd72h"
   },
@@ -3246,8 +3259,8 @@
     "lng": 126.92076592586,
     "pinSourceUrl": "https://jusoga.com/b/1144011500103210001026828/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%EB%A7%88%ED%8F%AC%EA%B5%AC-%EB%8F%85%EB%A7%89%EB%A1%9C-68-%EC%83%81%EC%88%98%EB%8F%99",
     "sourceUrl": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=66922",
-    "naverUrl": "https://map.naver.com/p/search/%EB%A7%9B%EC%9D%B4%EC%B0%A8%EC%9D%B4%EB%82%98%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%85%EB%A7%89%EB%A1%9C%2068",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/31777479",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%A7%9B%EC%9D%B4%EC%B0%A8%EC%9D%B4%EB%82%98%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%85%EB%A7%89%EB%A1%9C%2068&query_place_id=ChIJj5JaNNCYfDUR0_kln30LJGU",
     "googleLinkStatus": "place-id",
     "hours": {
@@ -3662,16 +3675,14 @@
     "lng": 126.9257089,
     "pinSourceUrl": "https://findby.co.kr/details/03985-114404139428-st-652bec2b4e0223ae18fd063e",
     "sourceUrl": "https://www.diningcode.com/profile.php?rid=pD0LPdSY8jr5",
-    "naverUrl": "https://map.naver.com/p/search/glt%EC%A0%A4%EB%9D%BC%EB%98%90%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C23%EA%B8%B8%2010-8",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/1051540017",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=glt%EC%A0%A4%EB%9D%BC%EB%98%90%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C23%EA%B8%B8%2010-8",
     "googleLinkStatus": "address-search",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
-        "mon": [
-          "12:00–22:00"
-        ],
+        "mon": null,
         "tue": [],
         "wed": [
           "12:00–22:00"
@@ -3689,10 +3700,17 @@
           "12:00–22:00"
         ]
       },
-      "sourceUrl": "https://www.diningcode.com/profile.php?rid=pD0LPdSY8jr5",
-      "checkedDate": "2026-12-21",
+      "sourceUrl": "https://map.naver.com/p/entry/place/1051540017",
+      "checkedDate": "2026-12-24",
       "verification": "preview",
-      "lastOrder": "21:40"
+      "lastOrder": "21:40",
+      "specialHoursNotes": {
+        "ko": "월요일은 휴무로 안내된 바 있어 방문 전 확인해 주세요. 화요일은 정기휴무입니다.",
+        "en": "Monday closures have been reported. Check before visiting on Mondays. Closed Tuesdays.",
+        "ja": "月曜は休業の情報があるため事前にご確認ください。火曜定休です。",
+        "zhHans": "周一可能休息，请提前确认。周二固定休息。",
+        "zhHant": "週一可能公休，請先確認。週二固定公休。"
+      }
     },
     "guideTags": [
       "dessert"
@@ -3709,6 +3727,17 @@
       "ja": "店内利用は1人1品との口コミがあります。",
       "zhHans": "据顾客反馈，堂食每人至少点一份。",
       "zhHant": "據顧客回饋，內用每人至少點一份。"
+    },
+    "specialService": {
+      "start": "2026-12-28",
+      "end": "2027-01-31",
+      "message": {
+        "ko": "2026년 12월 28일부터 2027년 1월 31일까지 휴무입니다.",
+        "en": "Closed from Dec 28, 2026 through Jan 31, 2027.",
+        "ja": "2026年12月28日から2027年1月31日まで休業します。",
+        "zhHans": "2026年12月28日至2027年1月31日暂停营业。",
+        "zhHant": "2026年12月28日至2027年1月31日暫停營業。"
+      }
     }
   },
   {

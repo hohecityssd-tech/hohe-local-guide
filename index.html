@@ -302,6 +302,9 @@
       background:#F8F5EF;border:1px solid var(--line);border-radius:11px;
       font-size:12px;
     }
+    .visit-note.exception{background:#fff0e9;color:#932d16;font-weight:600}
+    .place-marker.service-paused{background:#646464;box-shadow:0 0 0 2px #fff}
+    .place-marker.service-paused::after{content:"!";position:absolute;right:-4px;top:-5px;background:#b42318;color:white;border-radius:50%;width:17px;height:17px;text-align:center;font:bold 13px/17px sans-serif}
     .hours-note.is-conflict{color:#b42318;font-size:12px;font-weight:650;line-height:1.5}
     .hours-panel[hidden]{display:none}
     .hours-today{display:flex;align-items:center;justify-content:space-between;gap:12px}
@@ -504,7 +507,8 @@
   </div>
 </div>
 
-<script src="./guide-filters.js?v=visit-1221"></script>
+<script src="./special-service.js?v=1224"></script>
+<script src="./guide-filters.js?v=service-1224"></script>
 <script src="./analytics.js?v=anon1216"></script>
 <script>
 let places = [];
@@ -898,6 +902,13 @@ function renderHours(place){
   const conflict = hours.verification === "conflicting-sources";
   hoursNote.classList.toggle("is-conflict",conflict);
   hoursNote.textContent = conflict ? hoursUi.conflict : hoursUi.note;
+  const state=specialService(place);
+  weeklyHoursDetails.hidden=!!state?.active;
+  if(state?.active){
+    hoursTodayValue.textContent=serviceLabel(state,locale);
+    hoursExtras.textContent="";
+    hoursExtras.hidden=true;
+  }
   weeklyHoursDetails.open = false;
   weeklyHoursRows.replaceChildren();
   keys.forEach((key,index)=>{
@@ -1215,6 +1226,19 @@ function displayHotelPick(place){
   hotelPickBadge.hidden = !isHotelPick;
 }
 
+function renderVisit(place){
+  const state=specialService(place);
+  const tip = !state?.active && place.tip && (place.tip[locale] || place.tip.en);
+  const visitNote = document.getElementById("visitNote");
+  visitNote.textContent = [state?.message[locale] || state?.message.en,
+    !state?.active && (place.visitNote?.[locale] || place.visitNote?.en)].filter(Boolean).join(" ");
+  visitNote.classList.toggle("exception",!!state);
+  visitNote.hidden = !visitNote.textContent;
+  placeTip.hidden = !tip;
+  placeTipText.textContent = tip || "";
+  renderHours(place);
+}
+
 function openPlace(place){
   displayLike(place);
   displayHotelPick(place);
@@ -1227,13 +1251,7 @@ function openPlace(place){
   sheetName.textContent = primaryName(place);
   sheetLocal.textContent = place.category === "hotel" ? "" : secondaryName(place);
   sheetDesc.textContent = localizedDesc(place);
-  const tip = place.tip && (place.tip[locale] || place.tip.en);
-  const visitNote = document.getElementById("visitNote");
-  visitNote.textContent = place.visitNote?.[locale] || place.visitNote?.en || "";
-  visitNote.hidden = !visitNote.textContent;
-  placeTip.hidden = !tip;
-  placeTipText.textContent = tip || "";
-  renderHours(place);
+  renderVisit(place);
   renderBusSchedule(place);
   renderBusPayment(place);
   const bookingUrl = typeof place.bookingUrl === "string" && /^https:\/\//.test(place.bookingUrl) ? place.bookingUrl : "";
@@ -1373,6 +1391,17 @@ map.on("load", async ()=>{
       map, places, markers:guideMarkers, locale, hasHotelPick, hotelPickLabel,
       closeSheet, categoryIcon
     });
+    function refreshServicePins(){
+      for(const [p,el] of guideMarkers){
+        if(!p.specialService)continue;
+        const state=specialService(p);
+        el.classList.toggle("service-paused",!!state?.active);
+        el.setAttribute("aria-label",[primaryName(p),p.name,state?.active && serviceLabel(state,locale)].filter(Boolean).join(" "));
+      }
+      if(analyticsSelectedPlace && sheet.classList.contains("open"))renderVisit(analyticsSelectedPlace);
+    }
+    refreshServicePins();
+    onSeoulDayChange(refreshServicePins);
     if(photoDemo){
       const demoHotel=places.find(place=>place.category==="hotel");
       if(demoHotel)openPlace(demoHotel);

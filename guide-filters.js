@@ -144,8 +144,10 @@ function initGuideFilters({map, places, markers, locale, hasHotelPick, hotelPick
     const month = seasonal ? (new Date(Date.now()+9*3600000).getUTCMonth()+1) : 0;
     const choices = tags.filter(key=>menus.includes(key));
     const required = tags.filter(key=>needs.includes(key));
+    const day=seoulDay();
     return places.filter(p=>{
       if(mode==="all") return true;
+      if(specialService(p,day)?.active) return false;
       if(mode==="picks") return hasHotelPick(p);
       if(mode==="coffee") return (p.category==="cafe" || tagged(p,"coffee")) &&
         tags.every(key=>tagged(p,key));
@@ -193,8 +195,8 @@ function initGuideFilters({map, places, markers, locale, hasHotelPick, hotelPick
       map.easeTo({center,zoom,duration});
     }
   }
-  function commit(next){
-    closeSheet();
+  function commit(next,refresh=false){
+    if(!refresh) closeSheet();
     active=next;
     const matches=results(active), shown=new Set(matches);
     for(const [p,el] of markers) el.classList.toggle("filtered-out",!shown.has(p));
@@ -209,7 +211,7 @@ function initGuideFilters({map, places, markers, locale, hasHotelPick, hotelPick
     summary.textContent=[title,...details,matches.length].join(" · ");
     summary.title=summary.textContent;
 
-    if(mode!=="all") revealNearest(matches);
+    if(!refresh && mode!=="all") revealNearest(matches);
   }
   function updateDraft(){
     for(const btn of body.querySelectorAll("button[data-key]")){
@@ -313,6 +315,10 @@ function initGuideFilters({map, places, markers, locale, hasHotelPick, hotelPick
     button.setAttribute("aria-pressed",String(mode==="all"));
     if(mode==="picks") button.title=hotelPickLabel;
     button.onclick=()=>commit(fresh(mode));
+  });
+  onSeoulDayChange(()=>{
+    commit(active,true);
+    if(dialog.open) updateDraft();
   });
   nav.hidden=false;
   more.querySelector("span").textContent=label("filter");
