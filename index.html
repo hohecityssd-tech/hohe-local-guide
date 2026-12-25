@@ -1,7 +1,6 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <!-- Vercel auto-deploy check: 6f56d54 -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#F5F0E8">
@@ -275,6 +274,7 @@
     .sheet.hotel-place:not(.has-photos) .sheet-name{margin-top:56px}
     .sheet-name{font-size:18px;font-weight:850}
     .sheet-local{font-size:12px;color:var(--muted);margin-top:2px}
+    .visit-note{background:#f6f0e2;color:#483a26;font-size:13px;line-height:1.55;padding:10px 13px;border-radius:10px;margin:0 0 14px;overflow-wrap:anywhere}
     .place-tip{display:flex;align-items:flex-start;gap:8px;margin:-2px 0 14px;font-size:12px;line-height:1.5;color:var(--text)}
     .place-tip[hidden]{display:none}
     .place-tip-label{flex:none;display:inline-flex;align-items:center;justify-content:center;
@@ -302,6 +302,10 @@
       background:#F8F5EF;border:1px solid var(--line);border-radius:11px;
       font-size:12px;
     }
+    .visit-note.exception{background:#fff0e9;color:#932d16;font-weight:600}
+    .place-marker.service-paused{background:#646464;box-shadow:0 0 0 2px #fff}
+    .place-marker.service-paused::after{content:"!";position:absolute;right:-4px;top:-5px;background:#b42318;color:white;border-radius:50%;width:17px;height:17px;text-align:center;font:bold 13px/17px sans-serif}
+    .hours-note.is-conflict{color:#b42318;font-size:12px;font-weight:650;line-height:1.5}
     .hours-panel[hidden]{display:none}
     .hours-today{display:flex;align-items:center;justify-content:space-between;gap:12px}
     .hours-today-label{color:var(--muted);font-weight:650}
@@ -345,7 +349,7 @@
       .sheet.open{transform:translate(-50%,0)}
     }
   </style>
-  <link rel="stylesheet" href="./guide-filters.css?v=bottom1">
+  <link rel="stylesheet" href="./guide-filters.css?v=choose1225">
 </head>
 
 <body>
@@ -363,6 +367,11 @@
     </button>
   </nav>
   <div id="filterSummary" role="status" hidden></div>
+  <dialog id="placeChoices" aria-labelledby="choiceTitle">
+    <div class="filter-head"><h2 id="choiceTitle"></h2><button type="button" id="choiceClose" autofocus>×</button></div>
+    <div id="choiceList"></div>
+    <div class="filter-foot"><button type="button" id="choiceZoom"></button></div>
+  </dialog>
   <dialog id="filterDialog" aria-labelledby="filterTitle">
     <div class="filter-head"><h2 id="filterTitle"></h2><button type="button" id="filterClose" autofocus>×</button></div>
     <div id="filterBody"></div>
@@ -432,6 +441,7 @@
         </button>
       </div>
   </div>
+  <div class="visit-note" id="visitNote" hidden></div>
   <div class="place-tip" id="placeTip" hidden>
     <span class="place-tip-label" aria-hidden="true">TIP</span>
     <span class="place-tip-text" id="placeTipText"></span>
@@ -502,7 +512,8 @@
   </div>
 </div>
 
-<script src="./guide-filters.js?v=solo-1221"></script>
+<script src="./special-service.js?v=hours1225"></script>
+<script src="./guide-filters.js?v=release1225"></script>
 <script src="./analytics.js?v=anon1216"></script>
 <script>
 let places = [];
@@ -632,11 +643,11 @@ const introUi = {
 
 // Operating hours are displayed in the place's local time (Asia/Seoul).
 const hoursUi = {
-  en:{today:"Today's hours",weekly:"View all opening hours",closed:"Closed",unknown:"Please confirm",nextDay:"next day",note:"Holiday hours may differ. Please check before visiting.",conflict:"Listed hours differ across sources. Please confirm before visiting.",breakTime:"Break",lastOrder:"Last order",days:["Mon","Tue","Wed","Thu","Fri","Sat","Sun"]},
+  en:{today:"Today's hours",weekly:"View all opening hours",closed:"Closed",unknown:"Please confirm",nextDay:"next day",note:"Holiday hours may differ. Please check before visiting.",conflict:"Hours vary by source. Check before visiting.",breakTime:"Break",lastOrder:"Last order",days:["Mon","Tue","Wed","Thu","Fri","Sat","Sun"]},
   ja:{today:"本日の営業時間",weekly:"曜日別の営業時間を見る",closed:"定休日",unknown:"要確認",nextDay:"翌日",note:"祝日などは営業時間が異なる場合があります。",conflict:"掲載サイトによって営業時間が異なります。来店前にご確認ください。",breakTime:"休憩時間",lastOrder:"ラストオーダー",days:["月","火","水","木","金","土","日"]},
   zhHans:{today:"今日营业时间",weekly:"查看每周营业时间",closed:"休息",unknown:"请确认",nextDay:"次日",note:"节假日营业时间可能有所不同。",conflict:"各平台营业时间信息不一致，建议到店前再次确认。",breakTime:"休息时间",lastOrder:"最后点单",days:["周一","周二","周三","周四","周五","周六","周日"]},
   zhHant:{today:"今日營業時間",weekly:"查看每週營業時間",closed:"公休",unknown:"請確認",nextDay:"隔日",note:"節假日營業時間可能有所不同。",conflict:"各平台營業時間不一致，建議到店前再次確認。",breakTime:"休息時間",lastOrder:"最後點餐",days:["週一","週二","週三","週四","週五","週六","週日"]},
-  ko:{today:"오늘 영업시간",weekly:"요일별 영업시간 보기",closed:"정기휴무",unknown:"확인 필요",nextDay:"익일",note:"공휴일 및 임시휴무에는 운영시간이 달라질 수 있습니다.",conflict:"플랫폼별 영업시간 정보가 달라 방문 전 재확인이 필요합니다.",breakTime:"브레이크타임",lastOrder:"라스트오더",days:["월","화","수","목","금","토","일"]}
+  ko:{today:"오늘 영업시간",weekly:"요일별 영업시간 보기",closed:"정기휴무",unknown:"확인 필요",nextDay:"익일",note:"공휴일 및 임시휴무에는 운영시간이 달라질 수 있습니다.",conflict:"영업시간이 다르게 안내돼요. 방문 전 확인해 주세요.",breakTime:"브레이크타임",lastOrder:"라스트오더",days:["월","화","수","목","금","토","일"]}
 }[locale];
 
 const busUi = {
@@ -874,26 +885,37 @@ function renderHours(place){
   // Some heritage sites use different visitor hours by calendar month.
   const currentMonth = new Intl.DateTimeFormat("en-US", {month:"numeric",timeZone}).format(now);
   const weeklySchedule = (hours.weeklyByMonth && hours.weeklyByMonth[currentMonth]) || hours.weekly;
-  const formatted = key => {
-    const slots = weeklySchedule && weeklySchedule[key];
+  const override = hours.dateOverrides?.[seoulDay(now.getTime())];
+  const formatted = (key, today=false) => {
+    const slots = today && override ? override.slots : weeklySchedule && weeklySchedule[key];
     if(slots == null) return hoursUi.unknown;
     return Array.isArray(slots) && slots.length ? slots.join(" / ").replace(/\s*\(\+1\)/g, " (" + hoursUi.nextDay + ")") : hoursUi.closed;
   };
 
   hoursTodayLabel.textContent = hoursUi.today;
   const closedToday = hours.closedDates?.includes(new Intl.DateTimeFormat("sv-SE", {timeZone}).format(now));
-  hoursTodayValue.textContent = closedToday ? ({ko:"휴무",en:"Closed",ja:"休業",zhHans:"休息",zhHant:"公休"}[locale] || "Closed") : isMonthlyClosingDay ? hoursUi.closed : formatted(todayKey);
+  hoursTodayValue.textContent = closedToday ? ({ko:"휴무",en:"Closed",ja:"休業",zhHans:"休息",zhHant:"公休"}[locale] || "Closed") : isMonthlyClosingDay ? hoursUi.closed : formatted(todayKey,true);
   weeklyHoursSummary.textContent = hoursUi.weekly;
   const extraParts = [];
   if(hours.breakTime) extraParts.push(hoursUi.breakTime + ": " + hours.breakTime);
-  if(hours.lastOrder) extraParts.push(hoursUi.lastOrder + ": " + hours.lastOrder.replace(/\s*\(\+1\)/g, " (" + hoursUi.nextDay + ")"));
+  const lastOrder=override ? override.lastOrder : hours.lastOrderByDay?.[todayKey] ?? hours.lastOrder;
+  if(lastOrder && !closedToday && !isMonthlyClosingDay && weeklySchedule?.[todayKey]?.length) extraParts.push(hoursUi.lastOrder + ": " + lastOrder.replace(/\s*\(\+1\)/g, " (" + hoursUi.nextDay + ")"));
   if(hours.specialHoursNotes){
     const specialNote = hours.specialHoursNotes[locale] || hours.specialHoursNotes.en;
     if(specialNote) extraParts.push(specialNote);
   }
   hoursExtras.textContent = extraParts.join(" · ");
   hoursExtras.hidden = !extraParts.length;
-  hoursNote.textContent = hours.verification === "conflicting-sources" ? hoursUi.conflict : hoursUi.note;
+  const conflict = hours.verification === "conflicting-sources";
+  hoursNote.classList.toggle("is-conflict",conflict);
+  hoursNote.textContent = conflict ? hoursUi.conflict : hoursUi.note;
+  const state=specialService(place);
+  weeklyHoursDetails.hidden=!!state?.active;
+  if(state?.active){
+    hoursTodayValue.textContent=serviceLabel(state,locale);
+    hoursExtras.textContent="";
+    hoursExtras.hidden=true;
+  }
   weeklyHoursDetails.open = false;
   weeklyHoursRows.replaceChildren();
   keys.forEach((key,index)=>{
@@ -1127,8 +1149,6 @@ bookingLink.addEventListener("click",()=>{
 });
 
 
-// Temporarily pause public recommendations without changing stored votes or hotel picks.
-const PUBLIC_RECOMMENDATIONS_ENABLED = false;
 const likePlaceId = ({lat,lng})=>"p-"+Math.round(lat*1e6)+"-"+Math.round(lng*1e6);
 const likeCopy = {
   ko:["추천해요","추천 취소","불러오는 중","다시 시도","이 브라우저에서는 추천을 저장할 수 없어요."],
@@ -1142,6 +1162,8 @@ const likeButton=document.getElementById("pilotLikeButton");
 const likeCount=document.getElementById("pilotLikeLabel");
 document.getElementById("pilotLikeCaption").textContent=likeCopy[0];
 const likeKeyName="hohe-guide-voter-v1";
+// Preserve the manager's pause on public recommendations.
+const PUBLIC_RECOMMENDATIONS_ENABLED = false;
 let likeId="",likeState=null,likeSeq=0;
 function getLikeKey(create=false){
   try {
@@ -1213,6 +1235,19 @@ function displayHotelPick(place){
   hotelPickBadge.hidden = !isHotelPick;
 }
 
+function renderVisit(place){
+  const state=specialService(place);
+  const tip = !state?.active && place.tip && (place.tip[locale] || place.tip.en);
+  const visitNote = document.getElementById("visitNote");
+  visitNote.textContent = [state?.message[locale] || state?.message.en,
+    !state?.active && (place.visitNote?.[locale] || place.visitNote?.en)].filter(Boolean).join(" ");
+  visitNote.classList.toggle("exception",!!state);
+  visitNote.hidden = !visitNote.textContent;
+  placeTip.hidden = !tip;
+  placeTipText.textContent = tip || "";
+  renderHours(place);
+}
+
 function openPlace(place){
   displayLike(place);
   displayHotelPick(place);
@@ -1225,10 +1260,7 @@ function openPlace(place){
   sheetName.textContent = primaryName(place);
   sheetLocal.textContent = place.category === "hotel" ? "" : secondaryName(place);
   sheetDesc.textContent = localizedDesc(place);
-  const tip = place.tip && (place.tip[locale] || place.tip.en);
-  placeTip.hidden = !tip;
-  placeTipText.textContent = tip || "";
-  renderHours(place);
+  renderVisit(place);
   renderBusSchedule(place);
   renderBusPayment(place);
   const bookingUrl = typeof place.bookingUrl === "string" && /^https:\/\//.test(place.bookingUrl) ? place.bookingUrl : "";
@@ -1290,13 +1322,86 @@ function categoryIcon(category){
   return categoryIcons[category] || categoryIcons.spot;
 }
 
+const choiceDialog=document.getElementById("placeChoices");
+const choiceList=document.getElementById("choiceList");
+const choiceZoom=document.getElementById("choiceZoom");
+const choiceClose=document.getElementById("choiceClose");
+const choiceText=({
+  ko:["장소 선택","이 지역 확대","닫기"],
+  en:["Choose a place","Zoom in here","Close"],
+  ja:["場所を選択","このエリアを拡大","閉じる"],
+  zhHans:["选择地点","放大此区域","关闭"],
+  zhHant:["選擇地點","放大此區域","關閉"]
+})[locale];
+choiceZoom.textContent=choiceText[1];
+choiceClose.setAttribute("aria-label",choiceText[2]);
+choiceClose.onclick=()=>choiceDialog.close();
+choiceDialog.onclick=e=>{
+  if(e.target!==choiceDialog)return;
+  const r=choiceDialog.getBoundingClientRect();
+  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)choiceDialog.close();
+};
+function candidatesAt(markers,target,x,y){
+  const hits=[];
+  for(const [place,el] of markers){
+    if(el.classList.contains("filtered-out"))continue;
+    const rect=el.getBoundingClientRect();
+    if(!rect.width||!rect.height)continue;
+    const dx=x-(rect.left+rect.width/2),dy=y-(rect.top+rect.height/2);
+    const hit=place.category==="hotel"
+      ? Math.abs(dx)<=rect.width/2 && Math.abs(dy)<=rect.height/2
+      : (dx/(rect.width/2))**2+(dy/(rect.height/2))**2<=1;
+    if(hit || place===target)hits.push({place,dist:dx*dx+dy*dy});
+  }
+  return hits.sort((a,b)=>a.dist-b.dist).map(h=>h.place);
+}
+function chooseMarker(e,place){
+  e.stopPropagation();
+  // Keyboard users already focused a specific named marker.
+  if(e.detail===0)return openPlace(place);
+  const hits=candidatesAt(guideMarkers,place,e.clientX,e.clientY);
+  if(hits.length<2)return openPlace(place);
+  closeSheet();
+  choiceList.replaceChildren();
+  document.getElementById("choiceTitle").textContent=choiceText[0]+" · "+hits.length;
+  for(const p of hits){
+    const btn=document.createElement("button");
+    btn.type="button";
+    const icon=document.createElement("span");
+    icon.className="place-marker "+p.category;
+    icon.setAttribute("aria-hidden","true");
+    icon.innerHTML=categoryIcon(p.category);
+    const copy=document.createElement("span");
+    const name=document.createElement("strong");
+    name.textContent=primaryName(p);
+    const description=document.createElement("small");
+    const state=specialService(p);
+    description.textContent=state?.active?serviceLabel(state,locale):localizedDesc(p);
+    if(state?.active)description.className="paused";
+    copy.append(name,description);
+    btn.append(icon,copy);
+    btn.onclick=()=>{choiceDialog.close();openPlace(p)};
+    choiceList.append(btn);
+  }
+  choiceZoom.parentElement.hidden=map.getZoom()>=map.getMaxZoom()-0.01;
+  choiceZoom.onclick=()=>{
+    choiceDialog.close();
+    const bounds=new maplibregl.LngLatBounds();
+    for(const p of hits)bounds.extend([p.lng,p.lat]);
+    map.fitBounds(bounds,{padding:Math.min(70,map.getContainer().clientHeight/5,map.getContainer().clientWidth/5),
+      maxZoom:Math.min(map.getZoom()+3,map.getMaxZoom()),duration:360});
+  };
+  choiceDialog.showModal();
+  choiceList.scrollTop=0;
+}
+
 function markerEl(place){
   if(place.category === "hotel"){
     const wrap = document.createElement("div");
     wrap.className = "hotel-wrap";
     wrap.setAttribute("aria-label", primaryName(place));
     wrap.innerHTML = `<div class="place-marker hotel">${categoryIcon(place.category)}</div><div class="hotel-label">HOHE CITY</div>`;
-    wrap.addEventListener("click",(e)=>{e.stopPropagation();openPlace(place)});
+    wrap.addEventListener("click",e=>chooseMarker(e,place));
     return wrap;
   }
 
@@ -1307,7 +1412,7 @@ function markerEl(place){
   if(place.name==="신술동") el.classList.add("hbar");
   el.innerHTML = categoryIcon(place.category);
   el.setAttribute("aria-label", `${primaryName(place)} ${place.name}`);
-  el.addEventListener("click",(e)=>{e.stopPropagation();openPlace(place)});
+  el.addEventListener("click",e=>chooseMarker(e,place));
   return el;
 }
 
@@ -1317,11 +1422,33 @@ map.on("load", async ()=>{
     if (!response.ok) throw new Error("Could not load places.json");
 
     const data = await response.json();
-    places = Array.isArray(data) ? data : data.places;
+    const baseline = Array.isArray(data) ? data : data.places;
+    const reviewOnly = location.hostname !== "hohe-local-guide.vercel.app" && new URLSearchParams(location.search).get("review")==="49";
+    let additions = [];
+    const controller = new AbortController();
+    const deadline = setTimeout(()=>controller.abort(),6000);
+    try {
+      const response = await fetch("./seoul-49.json",{cache:"no-store",signal:controller.signal});
+      if(!response.ok) throw new Error("Seoul additions unavailable");
+      const rows = await response.json();
+      if(!Array.isArray(rows) || rows.length!==49 || !rows.every(p=>p && typeof p.name==="string" && p.name.trim() &&
+        ["food","cafe","bar"].includes(p.category) && Number.isFinite(p.lat) && Math.abs(p.lat)<=90 &&
+        Number.isFinite(p.lng) && Math.abs(p.lng)<=180 && Array.isArray(p.guideTags)))
+        throw new Error("Invalid Seoul additions");
+      additions = rows;
+    } catch(error) {
+      if(reviewOnly) throw error;
+      console.warn("Showing the base guide only",error);
+    } finally {
+      clearTimeout(deadline);
+    }
+    places = (reviewOnly ? baseline.filter(p=>p.category==="hotel") : baseline).concat(additions);
 
     // These two shops occupy the same building. Keep their true coordinates,
     // but separate the 36px icons by a few pixels so both remain tappable.
     const overlappingMarkerOffsets = {
+      "진진": [12,-12],
+      "서교동 진향": [-12,12],
       "나그네파전": [16, -14],
       "트라타 고대본점": [-8, 0],
       "늘안암": [18, 14],
@@ -1346,6 +1473,18 @@ map.on("load", async ()=>{
       map, places, markers:guideMarkers, locale, hasHotelPick, hotelPickLabel,
       closeSheet, categoryIcon
     });
+    function refreshServicePins(){
+      if(choiceDialog.open)choiceDialog.close();
+      for(const [p,el] of guideMarkers){
+        if(!p.specialService && !p.hours?.applyClosures)continue;
+        const state=specialService(p);
+        el.classList.toggle("service-paused",!!state?.active);
+        el.setAttribute("aria-label",[primaryName(p),p.name,state?.active && serviceLabel(state,locale)].filter(Boolean).join(" "));
+      }
+      if(analyticsSelectedPlace && sheet.classList.contains("open"))renderVisit(analyticsSelectedPlace);
+    }
+    refreshServicePins();
+    onSeoulDayChange(refreshServicePins);
     if(photoDemo){
       const demoHotel=places.find(place=>place.category==="hotel");
       if(demoHotel)openPlace(demoHotel);
@@ -1356,6 +1495,11 @@ map.on("load", async ()=>{
         maxZoom:16.8,
         duration:0
       });
+    }
+    if(reviewOnly){
+      const target = new URLSearchParams(location.search).get("spot");
+      const selected = additions.find(p=>p.name===target);
+      if(selected) openPlace(selected);
     }
   } catch (error) {
     console.error(error);

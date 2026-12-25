@@ -1,7 +1,14 @@
 import {createHash,timingSafeEqual} from 'node:crypto'
 import {readFileSync} from 'node:fs'
 const places=JSON.parse(readFileSync(process.cwd()+'/places.json','utf8')).places
+// Keep the voting list independent from the visit metrics catalog.
 const catalog=new Map(places.map(p=>[p.name,p.category]))
+try {
+ const extra=JSON.parse(readFileSync(process.cwd()+'/seoul-49.json','utf8'))
+ for(const p of extra) if(p && typeof p.name==='string' && ['food','cafe','bar'].includes(p.category))catalog.set(p.name,p.category)
+} catch(err) {
+ console.warn('Seoul additions unavailable for insights',err.message)
+}
 const terms=new Set([...catalog.keys(),...catalog.values(),'커피','카페','맛집','고기','공항','coffee','bbq','bus','airport'])
 const preview=process.env.VERCEL_ENV==='preview'
 const token=process.env.HOHE_ANALYTICS_READ_WRITE_TOKEN||process.env.HOHE_REAL_LIKES_READ_WRITE_TOKEN

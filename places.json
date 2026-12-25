@@ -199,10 +199,16 @@
           ],
           "sun": []
         },
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=0DVxZhMcXB3i",
-        "checkedDate": "2026-10-10",
-        "verification": "conflicting-sources",
-        "lastOrder": "18:50"
+        "sourceUrl": "https://naver.me/xk18oFj1",
+        "checkedDate": "2026-12-25",
+        "verification": "naver-place",
+        "lastOrder": "18:50",
+        "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=0DVxZhMcXB3i",
+        "closedDates": [
+          "2026-12-25",
+          "2027-01-01"
+        ],
+        "applyClosures": true
       },
       "photos": [
         {
@@ -326,28 +332,39 @@
         "timeZone": "Asia/Seoul",
         "weekly": {
           "mon": [
-            "11:30–21:00"
+            "11:00–15:30",
+            "17:00–21:30"
           ],
           "tue": [
-            "11:30–21:00"
+            "11:00–15:30",
+            "17:00–21:30"
           ],
           "wed": [
-            "11:30–21:00"
+            "11:00–15:30",
+            "17:00–21:30"
           ],
           "thu": [
-            "11:30–21:00"
+            "11:00–15:30",
+            "17:00–21:30"
           ],
           "fri": [
-            "11:30–21:00"
+            "11:00–15:30",
+            "17:00–21:30"
           ],
           "sat": [
-            "11:30–21:00"
+            "11:00–15:30",
+            "17:00–21:30"
           ],
-          "sun": []
+          "sun": [
+            "11:00–15:30",
+            "17:00–21:30"
+          ]
         },
-        "sourceUrl": "https://www.daangn.com/kr/local-profile/%EC%9E%AC%EB%B2%8C%EA%B5%AD%EC%88%98-xszdrbj52q29/",
-        "checkedDate": "2026-10-10",
-        "verification": "conflicting-sources"
+        "sourceUrl": "https://naver.me/GI3JjyCD",
+        "checkedDate": "2026-12-25",
+        "verification": "naver-place",
+        "previousSourceUrl": "https://www.daangn.com/kr/local-profile/%EC%9E%AC%EB%B2%8C%EA%B5%AD%EC%88%98-xszdrbj52q29/",
+        "lastOrder": "20:30"
       },
       "photos": [
         {
@@ -845,11 +862,20 @@
             "10:00–21:00"
           ]
         },
-        "sourceUrl": "https://www.tabling.co.kr/place/677cd76566de5f069892acec",
-        "checkedDate": "2026-10-10",
+        "sourceUrl": "https://naver.me/5UEcQeSc",
+        "checkedDate": "2026-12-25",
         "lastOrder": "20:30",
-        "verification": "conflicting-sources",
-        "alternateSourceUrl": "https://autoreserve.com/ko/restaurants/t14QnkkC3mv4Wd4qVVaG"
+        "verification": "naver-place",
+        "alternateSourceUrl": "https://autoreserve.com/ko/restaurants/t14QnkkC3mv4Wd4qVVaG",
+        "previousSourceUrl": "https://www.tabling.co.kr/place/677cd76566de5f069892acec",
+        "dateOverrides": {
+          "2026-12-25": {
+            "slots": [
+              "10:00–20:00"
+            ],
+            "lastOrder": "19:30"
+          }
+        }
       },
       "photos": [
         {
@@ -965,37 +991,52 @@
         "timeZone": "Asia/Seoul",
         "weekly": {
           "mon": [
-            "11:00–15:20",
+            "10:00–15:00",
             "17:00–22:00"
           ],
           "tue": [
-            "11:00–15:20",
+            "10:00–15:00",
             "17:00–22:00"
           ],
           "wed": [
-            "11:00–15:20",
+            "10:00–15:00",
             "17:00–22:00"
           ],
           "thu": [
-            "11:00–15:20",
+            "10:00–15:00",
             "17:00–22:00"
           ],
           "fri": [
-            "11:00–15:20",
+            "10:00–15:00",
             "17:00–22:00"
           ],
-          "sat": [
-            "11:00–15:20",
-            "17:00–22:00"
-          ],
+          "sat": [],
           "sun": [
-            "11:00–20:00"
+            "10:00–21:00"
           ]
         },
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=qMKsnl7jfGal",
-        "checkedDate": "2026-10-10",
-        "verification": "conflicting-sources",
-        "alternateSourceUrl": "https://autoreserve.com/ko/restaurants/J8vciUtVopog9XJyTXzs"
+        "sourceUrl": "https://naver.me/xyTGXUZC",
+        "checkedDate": "2026-12-25",
+        "verification": "naver-place",
+        "alternateSourceUrl": "https://autoreserve.com/ko/restaurants/J8vciUtVopog9XJyTXzs",
+        "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=qMKsnl7jfGal",
+        "lastOrderByDay": {
+          "mon": "21:00",
+          "tue": "21:00",
+          "wed": "21:00",
+          "thu": "21:00",
+          "fri": "21:00",
+          "sat": null,
+          "sun": "20:00"
+        },
+        "dateOverrides": {
+          "2026-12-25": {
+            "slots": [
+              "11:00–22:00"
+            ],
+            "lastOrder": "21:00"
+          }
+        }
       },
       "photos": [
         {
@@ -2293,11 +2334,12 @@
             "16:00–24:00"
           ]
         },
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=CPSjerSrJIFQ",
-        "checkedDate": "2026-10-10",
+        "sourceUrl": "https://naver.me/Fio7BS3E",
+        "checkedDate": "2026-12-25",
         "lastOrder": "23:00",
-        "verification": "conflicting-sources",
-        "alternateSourceUrl": "https://meat.infomama.kr/%EB%8F%99%EB%8C%80%EB%AC%B8-%EC%8B%A0%EC%84%A4%EB%8F%99-%EC%9A%A9%EB%91%90%EB%8F%99-%EC%82%BC%EA%B2%B9%EC%82%B4-%EB%A7%9B%EC%A7%91-%EB%B2%A0%EC%8A%A4%ED%8A%B8-4-%EC%B6%94%EC%B2%9C-%EC%88%99%EC%84%B1/"
+        "verification": "naver-place",
+        "alternateSourceUrl": "https://meat.infomama.kr/%EB%8F%99%EB%8C%80%EB%AC%B8-%EC%8B%A0%EC%84%A4%EB%8F%99-%EC%9A%A9%EB%91%90%EB%8F%99-%EC%82%BC%EA%B2%B9%EC%82%B4-%EB%A7%9B%EC%A7%91-%EB%B2%A0%EC%8A%A4%ED%8A%B8-4-%EC%B6%94%EC%B2%9C-%EC%88%99%EC%84%B1/",
+        "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=CPSjerSrJIFQ"
       },
       "photos": [
         {
@@ -2552,11 +2594,12 @@
             "17:00–05:00 (+1)"
           ]
         },
-        "sourceUrl": "https://www.tabling.co.kr/place/677cd5ce66de5f06988fdcc4",
-        "checkedDate": "2026-10-10",
+        "sourceUrl": "https://naver.me/IMyA9lZ1",
+        "checkedDate": "2026-12-25",
         "lastOrder": "03:20 (+1)",
-        "verification": "conflicting-sources",
-        "alternateSourceUrl": "https://www.diningcode.com/profile.php?rid=akU70fkwhpwg"
+        "verification": "naver-place",
+        "alternateSourceUrl": "https://www.diningcode.com/profile.php?rid=akU70fkwhpwg",
+        "previousSourceUrl": "https://www.tabling.co.kr/place/677cd5ce66de5f06988fdcc4"
       },
       "photos": [
         {
@@ -2678,38 +2721,42 @@
       "hours": {
         "timeZone": "Asia/Seoul",
         "weekly": {
-          "mon": null,
+          "mon": [
+            "09:00–02:00 (+1)"
+          ],
           "tue": [
-            "12:00–02:00 (+1)"
+            "12:00–18:00"
           ],
           "wed": [
-            "12:00–02:00 (+1)"
+            "09:00–02:00 (+1)"
           ],
           "thu": [
-            "12:00–02:00 (+1)"
+            "09:00–02:00 (+1)"
           ],
           "fri": [
             "12:00–02:00 (+1)"
           ],
           "sat": [
-            "12:00–02:00 (+1)"
+            "09:00–02:00 (+1)"
           ],
           "sun": [
-            "12:00–02:00 (+1)"
+            "10:00–02:00 (+1)"
           ]
         },
         "verification": "conflicting-sources",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=42C77rYa57pJ",
+        "sourceUrl": "https://naver.me/55rFSbjK",
         "alternateSourceUrl": "https://www.ktriptips.com/kor/food/3486753",
-        "checkedDate": "2026-10-10",
-        "specialHoursNotes": {
-          "ko": "월요일 영업·휴무 및 개점시간(10:00 또는 12:00)이 출처마다 다릅니다. 방문 전 지도에서 확인해 주세요.",
-          "en": "Monday opening and the daily start time (10:00 or 12:00) vary by source. Confirm on the map before visiting.",
-          "ja": "月曜の営業有無と開店時刻（10:00または12:00）は情報源によって異なります。来店前に地図でご確認ください。",
-          "zhHans": "周一是否营业及开店时间（10:00或12:00）各平台不一致，请到店前在地图上确认。",
-          "zhHant": "週一是否營業及開店時間（10:00或12:00）各平台不一致，請到店前於地圖確認。"
-        },
-        "thirdSourceUrl": "https://www.diningcode.com/profile.php?rid=42C77rYa57pJ"
+        "checkedDate": "2026-12-25",
+        "thirdSourceUrl": "https://www.diningcode.com/profile.php?rid=42C77rYa57pJ",
+        "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=42C77rYa57pJ",
+        "dateOverrides": {
+          "2026-12-25": {
+            "slots": [
+              "12:00–02:00 (+1)"
+            ],
+            "lastOrder": null
+          }
+        }
       },
       "photos": [
         {
@@ -3032,17 +3079,26 @@
             "10:00–22:30"
           ]
         },
-        "sourceUrl": "https://foxcg.com/oliveyoung-stores-seoul/",
+        "sourceUrl": "https://map.naver.com/p/search/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81%20%EC%8B%A0%EC%84%A4%EB%8F%99%EC%97%AD%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EB%8F%99%EB%8C%80%EB%AC%B8%EA%B5%AC%20%EC%99%95%EC%82%B0%EB%A1%9C%204",
         "alternateSourceUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=148537",
-        "checkedDate": "2026-10-10",
+        "checkedDate": "2026-12-25",
         "verification": "conflicting-sources",
-        "specialHoursNotes": {
-          "ko": "공휴일 10:00–22:30 · 일부 관광 안내에는 매일 09:00–22:30으로 표기되어 방문 전 확인 권장",
-          "en": "Public holidays 10:00–22:30. Some listings show 09:00 daily; please confirm before visiting.",
-          "ja": "祝日 10:00–22:30。毎日09:00開店とする案内もあるため、来店前にご確認ください。",
-          "zhHans": "节假日 10:00–22:30。部分平台显示每天09:00开门，建议到店前确认。",
-          "zhHant": "國定假日 10:00–22:30。部分平台顯示每天09:00開門，建議到店前確認。"
-        }
+        "previousSourceUrl": "https://foxcg.com/oliveyoung-stores-seoul/",
+        "dateOverrides": {
+          "2026-12-25": {
+            "slots": [
+              "10:00–22:30"
+            ],
+            "lastOrder": null
+          }
+        },
+        "closedDates": [
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31"
+        ],
+        "applyClosures": true
       },
       "photos": [
         {
@@ -3837,31 +3893,47 @@
         "timeZone": "Asia/Seoul",
         "weekly": {
           "mon": [
-            "08:30–20:00"
+            "08:00–19:00"
           ],
           "tue": [
-            "08:30–20:00"
+            "08:00–19:00"
           ],
           "wed": [
-            "08:30–20:00"
+            "08:00–19:00"
           ],
           "thu": [
-            "08:30–20:00"
+            "08:00–19:00"
           ],
           "fri": [
-            "08:30–20:00"
+            "08:00–19:00"
           ],
           "sat": [
-            "09:00–19:00"
+            "09:00–18:00"
           ],
-          "sun": [
-            "09:00–19:00"
-          ]
+          "sun": []
         },
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=rTigdzdXUo1z",
+        "sourceUrl": "https://naver.me/FRLN3MTP",
         "secondarySourceUrl": "https://www.daangn.com/kr/local-profile/soji-bread-coffee-8gphvp75du8m/",
-        "checkedDate": "2026-10-26",
-        "verification": "conflicting-sources"
+        "checkedDate": "2026-12-25",
+        "verification": "naver-place",
+        "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=rTigdzdXUo1z",
+        "lastOrderByDay": {
+          "mon": "18:30",
+          "tue": "18:30",
+          "wed": "18:30",
+          "thu": "18:30",
+          "fri": "18:30",
+          "sat": "17:30",
+          "sun": null
+        },
+        "dateOverrides": {
+          "2026-12-25": {
+            "slots": [
+              "09:00–18:00"
+            ],
+            "lastOrder": null
+          }
+        }
       }
     },
     {
@@ -4856,17 +4928,18 @@
             "11:30–22:00"
           ]
         },
-        "sourceUrl": "https://www.daangn.com/kr/local-profile/로코스비비큐-경리단길본점-9nimm2rhdujm/",
-        "checkedDate": "2026-10-26",
+        "sourceUrl": "https://naver.me/G1wS036m",
+        "checkedDate": "2026-12-25",
         "lastOrder": "21:00",
-        "verification": "conflicting-sources",
+        "verification": "naver-place",
         "specialHoursNotes": {
           "ko": "이전 주소인 회나무로 83으로 안내하는 자료가 남아 있습니다. 현재 안내 주소는 회나무로 26입니다.",
           "en": "Some older listings still show 83 Hoenamu-ro. The newer listed address is 26 Hoenamu-ro.",
           "ja": "古い情報には会ナム路83と記載されています。新しい案内住所は26です。",
           "zhHans": "部分旧信息仍显示会南路83号，较新的地址为26号。",
           "zhHant": "部分舊資訊仍顯示會南路83號，較新的地址為26號。"
-        }
+        },
+        "previousSourceUrl": "https://www.daangn.com/kr/local-profile/로코스비비큐-경리단길본점-9nimm2rhdujm/"
       }
     },
     {
@@ -4926,17 +4999,10 @@
             "18:00–02:00 (+1)"
           ]
         },
-        "sourceUrl": "https://japanese.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=215305",
-        "checkedDate": "2026-10-26",
-        "lastOrder": "01:40",
+        "sourceUrl": "https://naver.me/FHlXJ5La",
+        "checkedDate": "2026-12-25",
         "verification": "conflicting-sources",
-        "specialHoursNotes": {
-          "ko": "일부 안내 자료에서 낮 운영 및 브레이크타임이 다르게 표시됩니다. 방문 전 확인하세요.",
-          "en": "Daytime opening and break hours vary across listings. Confirm before visiting.",
-          "ja": "昼の営業時間と休憩時間は情報源により異なります。来店前にご確認ください。",
-          "zhHans": "不同资料标注的白天营业及休息时间不一致，请提前确认。",
-          "zhHant": "不同資料標示的白天營業及休息時間不一致，請提前確認。"
-        }
+        "previousSourceUrl": "https://japanese.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=215305"
       }
     },
     {
@@ -4975,31 +5041,39 @@
           "mon": [],
           "tue": [],
           "wed": [
-            "12:00–23:00"
+            "14:00–23:00"
           ],
           "thu": [
-            "12:00–23:00"
+            "14:00–23:00"
           ],
           "fri": [
-            "12:00–23:00"
+            "14:00–23:00"
           ],
           "sat": [
-            "12:00–23:00"
+            "14:00–23:00"
           ],
           "sun": [
-            "12:00–22:00"
+            "14:00–22:00"
           ]
         },
-        "sourceUrl": "https://english.visitseoul.net/area/yournakedcheese/ENP04d1r9",
-        "checkedDate": "2026-10-26",
-        "verification": "conflicting-sources",
-        "specialHoursNotes": {
-          "ko": "서울 관광 공식 안내 기준 12~14시는 포장만 가능해요. 일부 다른 자료의 화요일 운영정보와 시간이 다릅니다.",
-          "en": "Seoul's official guide lists takeaway only from 12:00–14:00; Tuesday opening and some hours differ across listings.",
-          "ja": "ソウル公式観光案内では12〜14時は持ち帰りのみ。火曜営業や一部の時間は情報源により異なります。",
-          "zhHans": "首尔官方旅游指南注明12–14点仅供外带；周二营业及部分时段各来源不一致。",
-          "zhHant": "首爾官方旅遊指南註明12–14點僅供外帶；週二營業及部分時段各來源不一致。"
-        }
+        "sourceUrl": "https://naver.me/5IS9aFkQ",
+        "checkedDate": "2026-12-25",
+        "verification": "naver-place",
+        "previousSourceUrl": "https://english.visitseoul.net/area/yournakedcheese/ENP04d1r9",
+        "dateOverrides": {
+          "2026-12-31": {
+            "slots": [
+              "14:00–22:00"
+            ],
+            "lastOrder": null
+          }
+        },
+        "closedDates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ],
+        "applyClosures": true
       }
     },
     {
@@ -5094,37 +5168,31 @@
         "timeZone": "Asia/Seoul",
         "weekly": {
           "mon": [
-            "18:00–01:00 (+1)"
+            "18:00–02:00 (+1)"
           ],
           "tue": [
-            "18:00–01:00 (+1)"
+            "18:00–02:00 (+1)"
           ],
           "wed": [
-            "18:00–01:00 (+1)"
+            "18:00–02:00 (+1)"
           ],
           "thu": [
-            "18:00–01:00 (+1)"
+            "18:00–02:00 (+1)"
           ],
           "fri": [
-            "18:00–01:00 (+1)"
+            "18:00–02:00 (+1)"
           ],
           "sat": [
-            "18:00–01:00 (+1)"
+            "18:00–02:00 (+1)"
           ],
           "sun": [
-            "18:00–01:00 (+1)"
+            "18:00–02:00 (+1)"
           ]
         },
-        "sourceUrl": "https://english.visitseoul.net/area/2024-joosindang/ENP32nfdl",
-        "checkedDate": "2026-10-26",
-        "verification": "conflicting-sources",
-        "specialHoursNotes": {
-          "ko": "서울 관광 공식 안내는 01:00 마감이지만 최근 일부 자료는 02:00 마감 또는 수요일 휴무로 표시합니다. 방문 전 확인하세요.",
-          "en": "Seoul's official guide lists 01:00 closing; newer listings sometimes show 02:00 closing or Wednesday closure. Verify before visiting.",
-          "ja": "ソウル公式観光案内は1時閉店ですが、他の情報では2時閉店や水曜休業と記載されています。事前確認を。",
-          "zhHans": "首尔官方旅游指南标示凌晨1点关门，其他资料有凌晨2点或周三休息的说法，建议提前确认。",
-          "zhHant": "首爾官方旅遊指南標示凌晨1點關門，其他資料有凌晨2點或週三休息的說法，建議提前確認。"
-        }
+        "sourceUrl": "https://naver.me/5MVzZEpK",
+        "checkedDate": "2026-12-25",
+        "verification": "naver-place",
+        "previousSourceUrl": "https://english.visitseoul.net/area/2024-joosindang/ENP32nfdl"
       },
       "photos": [
         {
@@ -5232,36 +5300,38 @@
         "timeZone": "Asia/Seoul",
         "weekly": {
           "mon": [
-            "17:00–00:00 (+1)"
+            "17:00–24:00"
           ],
           "tue": [
-            "17:00–00:00 (+1)"
+            "17:00–24:00"
           ],
           "wed": [
-            "17:00–00:00 (+1)"
+            "17:00–24:00"
           ],
           "thu": [
-            "17:00–00:00 (+1)"
+            "17:00–24:00"
           ],
           "fri": [
-            "17:00–00:00 (+1)"
+            "17:00–24:00"
           ],
           "sat": [
-            "15:00–00:00 (+1)"
+            "15:00–01:00 (+1)"
           ],
           "sun": [
-            "15:00–00:00 (+1)"
+            "15:00–23:00"
           ]
         },
-        "sourceUrl": "https://www.tabling.co.kr/place/677cd42366de5f06988cd8e0",
-        "checkedDate": "2026-10-26",
+        "sourceUrl": "https://naver.me/GyYbMNCZ",
+        "checkedDate": "2026-12-25",
         "verification": "conflicting-sources",
-        "specialHoursNotes": {
-          "ko": "일부 자료는 토요일 01:00, 일요일 23:00 마감으로 표시합니다. 방문 전 확인하세요.",
-          "en": "Some listings show Saturday closing at 01:00 and Sunday at 23:00. Confirm before visiting.",
-          "ja": "土曜1時、日曜23時閉店と記載する情報もあります。来店前に確認してください。",
-          "zhHans": "部分资料标示周六凌晨1点、周日23点关门，请提前确认。",
-          "zhHant": "部分資料標示週六凌晨1點、週日23點關門，請提前確認。"
+        "previousSourceUrl": "https://www.tabling.co.kr/place/677cd42366de5f06988cd8e0",
+        "dateOverrides": {
+          "2026-12-25": {
+            "slots": [
+              "15:00–24:00"
+            ],
+            "lastOrder": null
+          }
         }
       },
       "photos": [
@@ -5356,16 +5426,10 @@
             "16:00–02:00 (+1)"
           ]
         },
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=e4u2u70ScOtv",
-        "checkedDate": "2026-10-26",
-        "verification": "conflicting-sources",
-        "specialHoursNotes": {
-          "ko": "과거 자료에는 수요일 휴무로 표시된 적이 있습니다. 방문 전 최신 영업시간을 확인하세요.",
-          "en": "Older listings mention Wednesday closure. Check current opening days before visiting.",
-          "ja": "過去の情報では水曜定休との記載もあります。訪問前に最新の営業日を確認してください。",
-          "zhHans": "较早资料曾标示周三休息，建议到店前确认最新营业日。",
-          "zhHant": "較早資料曾標示週三休息，建議到店前確認最新營業日。"
-        }
+        "sourceUrl": "https://naver.me/x1VkNle8",
+        "checkedDate": "2026-12-25",
+        "verification": "naver-place",
+        "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=e4u2u70ScOtv"
       },
       "hotelPick": true
     },
@@ -5665,16 +5729,10 @@
             "11:00–22:00"
           ]
         },
-        "sourceUrl": "https://www.musinsa.com/content/1561894598894510593",
-        "checkedDate": "2026-10-26",
-        "verification": "conflicting-sources",
-        "specialHoursNotes": {
-          "ko": "매장 공식 웹사이트의 일부 오래된 페이지에는 마감 시간이 다르게 표시됩니다. 방문 전 확인하세요.",
-          "en": "Some older store pages list earlier closing hours. Check current hours before visiting.",
-          "ja": "古い店舗案内には異なる閉店時間の記載があります。訪問前にご確認ください。",
-          "zhHans": "部分旧版店铺页面显示的关门时间不同，请到店前确认。",
-          "zhHant": "部分舊版店鋪頁面顯示的關門時間不同，請到店前確認。"
-        }
+        "sourceUrl": "https://naver.me/F3TX0JrD",
+        "checkedDate": "2026-12-25",
+        "verification": "naver-place",
+        "previousSourceUrl": "https://www.musinsa.com/content/1561894598894510593"
       }
     },
     {
@@ -6388,17 +6446,15 @@
             "10:00–21:00"
           ]
         },
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=iStzyTXmRpS4",
-        "checkedDate": "2026-10-30",
+        "sourceUrl": "https://naver.me/GZZuCCKb",
+        "checkedDate": "2026-12-25",
         "lastOrder": "20:40",
-        "verification": "conflicting-sources",
-        "specialHoursNotes": {
-          "ko": "자료에 따라 마감시간이 21:00~21:30으로 다릅니다. 방문 전 확인하세요.",
-          "en": "Closing times differ across listings (21:00–21:30). Please confirm before visiting.",
-          "ja": "掲載情報により閉店時間が21:00〜21:30と異なります。来店前にご確認ください。",
-          "zhHans": "不同资料的关门时间为21:00至21:30不等，请提前确认。",
-          "zhHant": "不同資料的關門時間為21:00至21:30不等，請提前確認。"
-        }
+        "verification": "naver-place",
+        "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=iStzyTXmRpS4",
+        "closedDates": [
+          "2027-01-01"
+        ],
+        "applyClosures": true
       },
       "photos": [
         {
@@ -8460,19 +8516,19 @@
         "timeZone": "Asia/Seoul",
         "weekly": {
           "mon": [
-            "08:00–21:00"
+            "08:00–20:30"
           ],
           "tue": [
-            "08:00–21:00"
+            "08:00–20:30"
           ],
           "wed": [
-            "08:00–21:00"
+            "08:00–20:30"
           ],
           "thu": [
-            "08:00–21:00"
+            "08:00–20:30"
           ],
           "fri": [
-            "08:00–21:00"
+            "08:00–20:30"
           ],
           "sat": [
             "10:00–21:00"
@@ -8481,16 +8537,18 @@
             "10:00–21:00"
           ]
         },
-        "sourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/49893257",
+        "sourceUrl": "https://naver.me/GsoXIAJM",
         "alternateSourceUrl": "https://www.youtube.com/watch?v=4-Vh0cVFji0",
-        "checkedDate": "2026-11-04",
-        "verification": "conflicting-sources",
-        "specialHoursNotes": {
-          "ko": "자료에 따라 마감시간이 21:00~21:30으로 달라요. 방문 전 확인해주세요.",
-          "en": "Listings vary between 9 PM and 9:30 PM closing. Check before visiting.",
-          "ja": "掲載情報により閉店時間が21:00〜21:30と異なります。来店前にご確認ください。",
-          "zhHans": "部分资料标注21:00或21:30关门，出发前请再次确认。",
-          "zhHant": "部分資料標示21:00或21:30關門，出發前請再次確認。"
+        "checkedDate": "2026-12-25",
+        "verification": "naver-place",
+        "previousSourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/49893257",
+        "dateOverrides": {
+          "2026-12-25": {
+            "slots": [
+              "10:00–21:00"
+            ],
+            "lastOrder": null
+          }
         }
       },
       "photos": [
@@ -8656,16 +8714,18 @@
             "10:00–21:00"
           ]
         },
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=EtsnMdRq0D1Y",
+        "sourceUrl": "https://naver.me/G3862fsF",
         "alternateSourceUrl": "https://www.jobkorea.co.kr/Recruit/GI_Read/49822783",
-        "checkedDate": "2026-11-04",
-        "verification": "conflicting-sources",
-        "specialHoursNotes": {
-          "ko": "영업시간과 휴무일 안내가 자료마다 달라요. 방문 전 네이버 지도 최신 정보를 확인해주세요.",
-          "en": "Opening hours and closure days vary across listings. Check the latest Naver Map details before visiting.",
-          "ja": "営業時間や定休日は掲載情報によって異なります。来店前にNAVERマップで最新情報をご確認ください。",
-          "zhHans": "不同资料中的营业时间及休息日不一致，请提前查看NAVER地图最新信息。",
-          "zhHant": "不同資料中的營業時間及公休日不一致，請提前查看NAVER地圖最新資訊。"
+        "checkedDate": "2026-12-25",
+        "verification": "naver-place",
+        "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=EtsnMdRq0D1Y",
+        "dateOverrides": {
+          "2026-12-25": {
+            "slots": [
+              "10:00–21:00"
+            ],
+            "lastOrder": null
+          }
         }
       },
       "photos": [
@@ -8793,37 +8853,39 @@
         "timeZone": "Asia/Seoul",
         "weekly": {
           "mon": [
-            "08:30–21:00"
+            "08:30–20:00"
           ],
           "tue": [
-            "08:30–21:00"
+            "08:30–20:00"
           ],
           "wed": [
-            "08:30–21:00"
+            "08:30–20:00"
           ],
           "thu": [
-            "08:30–21:00"
+            "08:30–20:00"
           ],
           "fri": [
-            "08:30–21:00"
+            "08:30–20:00"
           ],
           "sat": [
-            "09:30–21:00"
+            "09:30–20:00"
           ],
           "sun": [
-            "09:30–21:00"
+            "09:30–20:00"
           ]
         },
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=3BOv1ZjLuMDO",
+        "sourceUrl": "https://naver.me/5tJtik3r",
         "alternateSourceUrl": "https://www.foodyas.com/KR/Seoul/718022314900381/Peercoffee-roasters-%ED%94%BC%EC%96%B4%EC%BB%A4%ED%94%BC",
-        "checkedDate": "2026-11-04",
-        "verification": "conflicting-sources",
-        "specialHoursNotes": {
-          "ko": "일부 관광 안내에는 20:00 마감으로도 표기돼요. 방문 전 최신 정보를 확인해주세요.",
-          "en": "Some visitor guides list an 8 PM closing instead. Check current hours before visiting.",
-          "ja": "一部の観光案内では20時閉店と記載されています。来店前に最新情報をご確認ください。",
-          "zhHans": "部分旅游指南标注20:00关门，出发前请确认最新营业时间。",
-          "zhHant": "部分旅遊指南標示20:00關門，出發前請確認最新營業時間。"
+        "checkedDate": "2026-12-25",
+        "verification": "naver-place",
+        "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=3BOv1ZjLuMDO",
+        "dateOverrides": {
+          "2026-12-25": {
+            "slots": [
+              "09:30–20:00"
+            ],
+            "lastOrder": null
+          }
         }
       },
       "photos": [
@@ -9493,33 +9555,34 @@
         "weekly": {
           "mon": [
             "11:00–15:00",
-            "17:00–20:00"
+            "17:00–19:50"
           ],
           "tue": [
             "11:00–15:00",
-            "17:00–20:00"
+            "17:00–19:50"
           ],
           "wed": [
             "11:00–15:00",
-            "17:00–20:00"
+            "17:00–19:50"
           ],
           "thu": [
             "11:00–15:00",
-            "17:00–20:00"
+            "17:00–19:50"
           ],
           "fri": [
             "11:00–15:00",
-            "17:00–20:00"
+            "17:00–19:50"
           ],
           "sat": [
             "11:00–15:00",
-            "17:00–20:00"
+            "17:00–19:50"
           ],
           "sun": []
         },
-        "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/pildong-myeonok",
-        "checkedDate": "2026-11-16",
-        "verification": "conflicting-sources"
+        "sourceUrl": "https://naver.me/5WOQesew",
+        "checkedDate": "2026-12-25",
+        "verification": "naver-place",
+        "previousSourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/pildong-myeonok"
       }
     },
     {
@@ -9785,15 +9848,26 @@
             "11:30–22:00"
           ]
         },
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=bCIEgJcuFhbu",
-        "checkedDate": "2026-11-16",
-        "verification": "conflicting-sources",
-        "specialHoursNotes": {
-          "ko": "주말 브레이크타임 등 일부 영업시간 정보가 서로 달라 방문 전 확인이 필요합니다.",
-          "en": "Some listings differ on weekend breaks. Please confirm current hours before visiting.",
-          "ja": "週末の休憩時間などは情報源によって異なります。来店前に最新情報をご確認ください。",
-          "zhHans": "不同资料对周末休息时间的标注不一致，请提前确认。",
-          "zhHant": "不同資料對週末休息時間的標示不一致，請提前確認。"
+        "sourceUrl": "https://naver.me/5Rh0sCPk",
+        "checkedDate": "2026-12-25",
+        "verification": "naver-place",
+        "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=bCIEgJcuFhbu",
+        "lastOrderByDay": {
+          "mon": "14:30 / 21:30",
+          "tue": "14:30 / 21:30",
+          "wed": "14:30 / 21:30",
+          "thu": "14:30 / 21:30",
+          "fri": "14:30 / 21:30",
+          "sat": "21:30",
+          "sun": "21:30"
+        },
+        "dateOverrides": {
+          "2026-12-25": {
+            "slots": [
+              "11:30–22:00"
+            ],
+            "lastOrder": "21:30"
+          }
         }
       }
     },
@@ -10085,33 +10159,32 @@
         "timeZone": "Asia/Seoul",
         "weekly": {
           "mon": [
-            "09:30–13:30"
+            "09:30–15:00"
           ],
           "tue": [
-            "09:30–13:30"
+            "09:30–15:00"
           ],
           "wed": [
-            "09:30–13:30"
+            "09:30–15:00"
           ],
           "thu": [
-            "09:30–13:30"
+            "09:30–15:00"
           ],
           "fri": [
-            "09:30–13:30"
+            "09:30–15:00"
           ],
           "sat": [],
           "sun": []
         },
-        "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/oilje",
-        "checkedDate": "2026-11-16",
-        "verification": "conflicting-sources",
-        "specialHoursNotes": {
-          "ko": "미쉐린 가이드는 13:30 마감, 일부 다른 안내는 15:00 마감으로 표기됩니다. 방문 전 영업시간을 확인하세요.",
-          "en": "Michelin lists a 13:30 closing time; some listings show 15:00. Confirm current hours before visiting.",
-          "ja": "ミシュランは13:30閉店、他の案内では15:00閉店と記載。来店前にご確認ください。",
-          "zhHans": "米其林标示13:30结束营业，其他资料有15:00的说法，请提前确认。",
-          "zhHant": "米其林標示13:30結束營業，其他資料有15:00的說法，請提前確認。"
-        }
+        "sourceUrl": "https://naver.me/xrSQIbhK",
+        "checkedDate": "2026-12-25",
+        "verification": "naver-place",
+        "previousSourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/oilje",
+        "lastOrder": "13:30",
+        "closedDates": [
+          "2027-01-01"
+        ],
+        "applyClosures": true
       },
       "hotelPick": true
     },
@@ -10176,14 +10249,7 @@
         "sourceUrl": "https://korean.visitseoul.net/restaurants/2024-ndminari/KOPu891p5",
         "checkedDate": "2026-11-16",
         "lastOrder": "21:50",
-        "verification": "conflicting-sources",
-        "specialHoursNotes": {
-          "ko": "영업 시작 시간은 일부 예약·대기 사이트와 다르게 표기됩니다. 방문 전 확인하세요.",
-          "en": "Opening times vary across some listings. Confirm before visiting.",
-          "ja": "開店時間はサイトによって異なるため、訪問前にご確認ください。",
-          "zhHans": "不同平台标注的开门时间存在差异，建议出发前确认。",
-          "zhHant": "不同平台標示的開門時間存在差異，建議出發前確認。"
-        }
+        "verification": "conflicting-sources"
       }
     },
     {
@@ -10243,24 +10309,24 @@
             "17:00–22:00"
           ],
           "sat": [
-            "10:30–15:00",
-            "17:00–22:00"
+            "10:30–22:00"
           ],
           "sun": [
-            "10:30–15:00",
-            "17:00–22:00"
+            "10:30–22:00"
           ]
         },
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=5owyTlBPVsSe",
-        "checkedDate": "2026-11-16",
-        "lastOrder": "21:00",
-        "verification": "conflicting-sources",
-        "specialHoursNotes": {
-          "ko": "브레이크타임 적용 요일은 자료마다 다릅니다. 방문 전 최신 영업시간을 확인하세요.",
-          "en": "Some listings differ on which days have an afternoon break. Confirm current hours before visiting.",
-          "ja": "休憩時間の実施日は案内によって異なります。訪問前に最新情報をご確認ください。",
-          "zhHans": "不同平台对午间休息日的标注不同，请提前确认最新营业时间。",
-          "zhHant": "不同平台對午間休息日的標示不同，請提前確認最新營業時間。"
+        "sourceUrl": "https://naver.me/xrSQ8idj",
+        "checkedDate": "2026-12-25",
+        "verification": "naver-place",
+        "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=5owyTlBPVsSe",
+        "lastOrderByDay": {
+          "mon": "14:30 / 21:00",
+          "tue": "14:30 / 21:00",
+          "wed": "14:30 / 21:00",
+          "thu": "14:30 / 21:00",
+          "fri": "14:30 / 21:00",
+          "sat": "21:00",
+          "sun": "21:00"
         }
       }
     },
@@ -10517,25 +10583,35 @@
             "17:00–21:00"
           ],
           "sat": [
-            "11:30–15:00",
-            "17:00–21:00"
+            "11:30–21:00"
           ],
           "sun": [
-            "11:30–15:00",
-            "17:00–21:00"
+            "11:30–21:00"
           ]
         },
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=rTgxk74EA6un",
-        "checkedDate": "2026-11-16",
+        "sourceUrl": "https://naver.me/5ne4qiI4",
+        "checkedDate": "2026-12-25",
         "lastOrder": "20:10",
-        "verification": "conflicting-sources",
-        "specialHoursNotes": {
-          "ko": "주말 브레이크타임 안내가 사이트마다 다릅니다. 방문 전 확인하세요.",
-          "en": "Weekend afternoon-break hours differ across listings. Check before visiting.",
-          "ja": "週末の休憩時間は案内によって異なります。訪問前にご確認ください。",
-          "zhHans": "各平台的周末休息时段标注不一致，建议提前确认。",
-          "zhHant": "各平台的週末休息時段標示不一致，建議提前確認。"
-        }
+        "verification": "naver-place",
+        "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=rTgxk74EA6un",
+        "dateOverrides": {
+          "2026-12-25": {
+            "slots": [
+              "11:30–21:00"
+            ],
+            "lastOrder": "20:10"
+          },
+          "2026-12-30": {
+            "slots": [
+              "11:30–18:00"
+            ],
+            "lastOrder": null
+          }
+        },
+        "closedDates": [
+          "2026-12-31"
+        ],
+        "applyClosures": true
       }
     },
     {
@@ -10728,17 +10804,32 @@
           ],
           "sun": []
         },
-        "sourceUrl": "https://info.koreacharts.com/tour/2914214/contents.html",
-        "checkedDate": "2026-11-16",
-        "lastOrder": "20:35",
-        "verification": "conflicting-sources",
-        "specialHoursNotes": {
-          "ko": "한국관광공사 정보와 미쉐린 안내의 마감 시간이 약간 달라요. 방문 전 확인하세요.",
-          "en": "Closing hours differ slightly between tourism and Michelin listings. Confirm before visiting.",
-          "ja": "観光案内とミシュランで閉店時間が少し異なります。来店前にご確認ください。",
-          "zhHans": "旅游资料与米其林标示的闭店时间略有不同，请提前确认。",
-          "zhHant": "旅遊資料與米其林標示的閉店時間略有不同，請提前確認。"
-        }
+        "sourceUrl": "https://naver.me/xJiB3hRy",
+        "checkedDate": "2026-12-25",
+        "verification": "naver-place",
+        "previousSourceUrl": "https://info.koreacharts.com/tour/2914214/contents.html",
+        "lastOrderByDay": {
+          "mon": "20:35",
+          "tue": "20:35",
+          "wed": "20:35",
+          "thu": "20:35",
+          "fri": "20:35",
+          "sat": "19:55",
+          "sun": null
+        },
+        "dateOverrides": {
+          "2026-12-25": {
+            "slots": [
+              "12:00–15:00",
+              "17:00–21:00"
+            ],
+            "lastOrder": "19:55"
+          }
+        },
+        "closedDates": [
+          "2027-01-01"
+        ],
+        "applyClosures": true
       }
     },
     {
@@ -12308,18 +12399,23 @@
             "17:00–21:30"
           ],
           "sat": [
-            "11:30–15:00",
-            "17:00–21:30"
+            "11:30–15:30",
+            "16:30–21:30"
           ],
           "sun": [
-            "11:30–15:00",
-            "17:00–21:30"
+            "11:30–15:30",
+            "16:30–21:30"
           ]
         },
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=HgXvPcEb0F8k",
-        "checkedDate": "2026-12-19",
+        "sourceUrl": "https://map.naver.com/p/entry/place/1569901520",
+        "checkedDate": "2026-12-25",
         "lastOrder": "20:00",
-        "verification": "conflicting-sources"
+        "verification": "naver-place",
+        "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=HgXvPcEb0F8k",
+        "closedDates": [
+          "2026-12-25"
+        ],
+        "applyClosures": true
       }
     },
     {
@@ -12443,9 +12539,33 @@
             "07:00–15:00"
           ]
         },
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=y1YCSnBe9TWq",
-        "checkedDate": "2026-12-19",
-        "verification": "conflicting-sources"
+        "sourceUrl": "https://map.naver.com/p/entry/place/11619941",
+        "checkedDate": "2026-12-25",
+        "verification": "conflicting-sources",
+        "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=y1YCSnBe9TWq",
+        "lastOrderByDay": {
+          "mon": "19:30",
+          "tue": "19:30",
+          "wed": "19:30",
+          "thu": "19:30",
+          "fri": "19:30",
+          "sat": "14:30",
+          "sun": "14:30"
+        },
+        "dateOverrides": {
+          "2026-12-25": {
+            "slots": [
+              "07:00–15:00"
+            ],
+            "lastOrder": "14:30"
+          }
+        },
+        "closedDates": [
+          "2026-12-28",
+          "2027-01-04",
+          "2027-01-11"
+        ],
+        "applyClosures": true
       }
     },
     {
@@ -13261,24 +13381,19 @@
         "timeZone": "Asia/Seoul",
         "weekly": {
           "mon": [
-            "10:00–15:00",
-            "16:00–21:30"
+            "10:00–21:30"
           ],
           "tue": [
-            "10:00–15:00",
-            "16:00–21:30"
+            "10:00–21:30"
           ],
           "wed": [
-            "10:00–15:00",
-            "16:00–21:30"
+            "10:00–21:30"
           ],
           "thu": [
-            "10:00–15:00",
-            "16:00–21:30"
+            "10:00–21:30"
           ],
           "fri": [
-            "10:00–15:00",
-            "16:00–21:30"
+            "10:00–21:30"
           ],
           "sat": [
             "10:00–21:30"
@@ -13287,10 +13402,15 @@
             "10:00–21:30"
           ]
         },
-        "sourceUrl": "https://gajaseoul.com/ko/store/buchon_yukhoe",
-        "checkedDate": "2026-12-19",
+        "sourceUrl": "https://map.naver.com/p/entry/place/36428555",
+        "checkedDate": "2026-12-25",
         "lastOrder": "21:00",
-        "verification": "conflicting-sources"
+        "verification": "naver-place",
+        "previousSourceUrl": "https://gajaseoul.com/ko/store/buchon_yukhoe",
+        "closedDates": [
+          "2026-12-31"
+        ],
+        "applyClosures": true
       }
     },
     {
@@ -13477,10 +13597,11 @@
           ],
           "sun": []
         },
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=VClbGd32sPtI",
-        "checkedDate": "2026-12-19",
+        "sourceUrl": "https://map.naver.com/p/entry/place/33068253",
+        "checkedDate": "2026-12-25",
         "lastOrder": "20:30",
-        "verification": "conflicting-sources"
+        "verification": "naver-place",
+        "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=VClbGd32sPtI"
       }
     }
   ]
