@@ -55,3 +55,25 @@ button.locate{bottom:calc(var(--bottom-nav) + 44px)}
   #filterDialog{max-height:98dvh}
   .filter-head,.filter-foot{padding-block:4px}
 }
+
+#placeChoices{width:min(100%,480px);max-width:100%;max-height:min(68dvh,560px);margin:auto auto 0;
+  padding:0;border:0;border-radius:22px 22px 0 0;background:var(--panel);color:var(--hotel);box-shadow:0 -6px 36px #2a1a0e22}
+#placeChoices[open]{display:flex;flex-direction:column}
+#placeChoices::backdrop{background:#21160d44}
+#placeChoices button{border:0;background:none;color:inherit;font:inherit;cursor:pointer}
+#placeChoices button:focus-visible{outline:2px solid var(--cafe);outline-offset:-3px}
+#placeChoices #choiceClose{width:42px;height:42px;border-radius:50%;background:var(--bg);font-size:26px}
+#choiceList{overflow-y:auto;overscroll-behavior:contain;min-height:0}
+#choiceList button{display:flex;align-items:center;gap:12px;width:100%;text-align:left;min-height:66px;padding:12px 18px;border-bottom:1px solid var(--line)}
+#choiceList button:hover,#choiceList button:active{background:#f1e9df}
+#choiceList button:after{content:"";flex:none;width:8px;height:8px;border:solid #8b7a68;border-width:1.5px 1.5px 0 0;transform:rotate(45deg);margin:0 5px 0 auto}
+#choiceList .place-marker{flex:none;position:relative;border-width:2px;box-shadow:0 1px 5px #2a1a0e20}
+#choiceList strong,#choiceList small{display:block;overflow-wrap:anywhere;line-height:1.4}
+#choiceList strong{font-size:15px}
+#choiceList small{font-size:13px;color:#67594d;margin-top:3px}
+#choiceList .paused{color:#9a311b}
+#placeChoices #choiceZoom{width:100%;min-height:46px;font-size:15px;font-weight:700;background:var(--hotel);color:white;border-radius:14px}
+@media(min-width:600px){#placeChoices{margin:auto;border-radius:22px}}
+@media(max-height:480px){#placeChoices{max-height:92dvh}}
+
+#placeChoices .filter-foot[hidden]{display:none}

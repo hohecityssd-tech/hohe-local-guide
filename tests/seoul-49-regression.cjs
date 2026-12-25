@@ -1,0 +1,40 @@
+// Run with node tests/seoul-49-regression.cjs from the repository root.
+const fs=require("node:fs");
+const assert=require("node:assert/strict");
+const read=p=>fs.readFileSync(p,"utf8");
+const js=read("guide-filters.js"),html=read("index.html");
+new Function(js);
+for(const m of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new Function(m[1]);
+const extra=JSON.parse(read("seoul-49.json")),base=JSON.parse(read("places.json")).places;
+const build=new Function("places","hasHotelPick","Date",read("special-service.js")+js.slice(0,js.indexOf("function initGuideFilters"))+js.slice(js.indexOf("  const menus ="),js.indexOf("  // Only zoom out"))+"return {results,menus,cuisines,needs,guideLabels}");
+const clock=class extends Date{static now(){return Date.parse("2026-12-25T03:00:00Z")}};
+const run=p=>build(p,x=>x.hotelPick===true,clock);
+const {results,menus,cuisines,needs,guideLabels}=run(extra);
+const names=(...tags)=>results({mode:"food",tags}).map(x=>x.name);
+assert.deepEqual(names("solo","cn","noodles"),["서교동 진향"]);
+assert.deepEqual(names("solo","kr","noodles"),["을지면옥","사랑방칼국수"]);
+assert.deepEqual(names("solo","cn","jp","noodles"),["사루카메","우동 카덴 합정","서교동 진향"]);
+assert.deepEqual(names("solo","kr","chicken"),[]);
+assert.equal(names("solo").length,10);
+assert.equal(base.length,147);
+assert.equal(extra.length,49);
+assert.equal(extra.filter(p=>p.hours.verification==="conflicting-sources").length,15);
+const full=run(base.concat(extra)).results;
+assert.equal(full({mode:"picks",tags:[]}).length,14);
+assert.deepEqual(full({mode:"food",tags:["solo","cn","noodles"]}).map(p=>p.name).sort(),["효제루","서교동 진향"].sort());
+for(const k of [...cuisines,...menus,...needs,"cuisines","menus"])assert.equal(guideLabels[k].length,5);
+for(const c of cuisines)for(const m of menus)for(const n of ["",...needs]){
+  const get=tags=>full({mode:"food",tags});
+  const allowed=new Set(get([c]));
+  const dishes=new Set(get([m]));
+  for(const p of get([c,m,n].filter(Boolean)))assert.ok(allowed.has(p)&&dishes.has(p));
+}
+const candidates=new Function(html.slice(html.indexOf("function candidatesAt("),html.indexOf("function chooseMarker("))+"return candidatesAt")();
+const marker=(x,hidden=false)=>({classList:{contains:()=>hidden},getBoundingClientRect:()=>({left:x-18,top:12,width:36,height:36})});
+const a=extra[0],b=extra.find(x=>x.name==="시칠리 한남");
+assert.ok(b);
+const markers=new Map([[a,marker(50)],[b,marker(60)],[extra[2],marker(51,true)]]);
+assert.deepEqual(candidates(markers,b,50,30),[a,b]);
+assert.deepEqual(candidates(markers,b,75,30),[b]);
+markers.set(b,marker(50));
+assert.equal(candidates(markers,b,50,30).length,2);

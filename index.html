@@ -349,7 +349,7 @@
       .sheet.open{transform:translate(-50%,0)}
     }
   </style>
-  <link rel="stylesheet" href="./guide-filters.css?v=bottom1">
+  <link rel="stylesheet" href="./guide-filters.css?v=choose1225">
 </head>
 
 <body>
@@ -367,6 +367,11 @@
     </button>
   </nav>
   <div id="filterSummary" role="status" hidden></div>
+  <dialog id="placeChoices" aria-labelledby="choiceTitle">
+    <div class="filter-head"><h2 id="choiceTitle"></h2><button type="button" id="choiceClose" autofocus>×</button></div>
+    <div id="choiceList"></div>
+    <div class="filter-foot"><button type="button" id="choiceZoom"></button></div>
+  </dialog>
   <dialog id="filterDialog" aria-labelledby="filterTitle">
     <div class="filter-head"><h2 id="filterTitle"></h2><button type="button" id="filterClose" autofocus>×</button></div>
     <div id="filterBody"></div>
@@ -508,7 +513,7 @@
 </div>
 
 <script src="./special-service.js?v=1224"></script>
-<script src="./guide-filters.js?v=service-1224"></script>
+<script src="./guide-filters.js?v=choose1225"></script>
 <script src="./analytics.js?v=anon1216"></script>
 <script>
 let places = [];
@@ -1313,13 +1318,86 @@ function categoryIcon(category){
   return categoryIcons[category] || categoryIcons.spot;
 }
 
+const choiceDialog=document.getElementById("placeChoices");
+const choiceList=document.getElementById("choiceList");
+const choiceZoom=document.getElementById("choiceZoom");
+const choiceClose=document.getElementById("choiceClose");
+const choiceText=({
+  ko:["장소 선택","이 지역 확대","닫기"],
+  en:["Choose a place","Zoom in here","Close"],
+  ja:["場所を選択","このエリアを拡大","閉じる"],
+  zhHans:["选择地点","放大此区域","关闭"],
+  zhHant:["選擇地點","放大此區域","關閉"]
+})[locale];
+choiceZoom.textContent=choiceText[1];
+choiceClose.setAttribute("aria-label",choiceText[2]);
+choiceClose.onclick=()=>choiceDialog.close();
+choiceDialog.onclick=e=>{
+  if(e.target!==choiceDialog)return;
+  const r=choiceDialog.getBoundingClientRect();
+  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)choiceDialog.close();
+};
+function candidatesAt(markers,target,x,y){
+  const hits=[];
+  for(const [place,el] of markers){
+    if(el.classList.contains("filtered-out"))continue;
+    const rect=el.getBoundingClientRect();
+    if(!rect.width||!rect.height)continue;
+    const dx=x-(rect.left+rect.width/2),dy=y-(rect.top+rect.height/2);
+    const hit=place.category==="hotel"
+      ? Math.abs(dx)<=rect.width/2 && Math.abs(dy)<=rect.height/2
+      : (dx/(rect.width/2))**2+(dy/(rect.height/2))**2<=1;
+    if(hit || place===target)hits.push({place,dist:dx*dx+dy*dy});
+  }
+  return hits.sort((a,b)=>a.dist-b.dist).map(h=>h.place);
+}
+function chooseMarker(e,place){
+  e.stopPropagation();
+  // Keyboard users already focused a specific named marker.
+  if(e.detail===0)return openPlace(place);
+  const hits=candidatesAt(guideMarkers,place,e.clientX,e.clientY);
+  if(hits.length<2)return openPlace(place);
+  closeSheet();
+  choiceList.replaceChildren();
+  document.getElementById("choiceTitle").textContent=choiceText[0]+" · "+hits.length;
+  for(const p of hits){
+    const btn=document.createElement("button");
+    btn.type="button";
+    const icon=document.createElement("span");
+    icon.className="place-marker "+p.category;
+    icon.setAttribute("aria-hidden","true");
+    icon.innerHTML=categoryIcon(p.category);
+    const copy=document.createElement("span");
+    const name=document.createElement("strong");
+    name.textContent=primaryName(p);
+    const description=document.createElement("small");
+    const state=specialService(p);
+    description.textContent=state?.active?serviceLabel(state,locale):localizedDesc(p);
+    if(state?.active)description.className="paused";
+    copy.append(name,description);
+    btn.append(icon,copy);
+    btn.onclick=()=>{choiceDialog.close();openPlace(p)};
+    choiceList.append(btn);
+  }
+  choiceZoom.parentElement.hidden=map.getZoom()>=map.getMaxZoom()-0.01;
+  choiceZoom.onclick=()=>{
+    choiceDialog.close();
+    const bounds=new maplibregl.LngLatBounds();
+    for(const p of hits)bounds.extend([p.lng,p.lat]);
+    map.fitBounds(bounds,{padding:Math.min(70,map.getContainer().clientHeight/5,map.getContainer().clientWidth/5),
+      maxZoom:Math.min(map.getZoom()+3,map.getMaxZoom()),duration:360});
+  };
+  choiceDialog.showModal();
+  choiceList.scrollTop=0;
+}
+
 function markerEl(place){
   if(place.category === "hotel"){
     const wrap = document.createElement("div");
     wrap.className = "hotel-wrap";
     wrap.setAttribute("aria-label", primaryName(place));
     wrap.innerHTML = `<div class="place-marker hotel">${categoryIcon(place.category)}</div><div class="hotel-label">HOHE CITY</div>`;
-    wrap.addEventListener("click",(e)=>{e.stopPropagation();openPlace(place)});
+    wrap.addEventListener("click",e=>chooseMarker(e,place));
     return wrap;
   }
 
@@ -1330,7 +1408,7 @@ function markerEl(place){
   if(place.name==="신술동") el.classList.add("hbar");
   el.innerHTML = categoryIcon(place.category);
   el.setAttribute("aria-label", `${primaryName(place)} ${place.name}`);
-  el.addEventListener("click",(e)=>{e.stopPropagation();openPlace(place)});
+  el.addEventListener("click",e=>chooseMarker(e,place));
   return el;
 }
 
@@ -1392,6 +1470,7 @@ map.on("load", async ()=>{
       closeSheet, categoryIcon
     });
     function refreshServicePins(){
+      if(choiceDialog.open)choiceDialog.close();
       for(const [p,el] of guideMarkers){
         if(!p.specialService)continue;
         const state=specialService(p);

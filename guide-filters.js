@@ -1,5 +1,7 @@
 // Categories are independent of the marker icon. Keep the canonical places.json names here.
 const guideFilterTags = {
+  // Explicitly listed Korean dishes only. Do not infer a cuisine from missing tags.
+  kr: ["신솔돈","재벌국수","육전식당 신설동본점","비비밀","육전제면소","나정순할매쭈꾸미","동신곱창 신설동본점","미옥숯불구이","오팔식당 신설역점","용두동 쭈꾸미 본점","안목 성수","소문난성수감자탕","달맞이광장바베큐 본점","필동면옥","우래옥","마복림할머니집","명동교자 본점","원조순희네빈대떡","삼청동수제비","금돼지식당","오일제","능동미나리 신용산점","계월","안암","할매집","광화문국밥","큰손분식당","고른햇살","이공김밥 안암본점","원할머니보쌈족발 본점","옥천옥","유자유김치떡볶이 본점","동우설렁탕 본점","비양지식당","삼성통닭 본점","나그네파전","어머니대성집","호반","서령 본점","무교동 북어국집","충무집","애성회관","꿉당 성수점","깡통만두","영춘옥","철철복집","진주회관","부촌육회","은주정","계림","하동관 명동본점","양미옥 남대문점","옥동식 합정","청진옥","산촌 인사동","큰기와집","을지면옥","연해장","대화정 진짜해장국","사랑방칼국수","묵정","발우공양"],
   hot: ["나정순할매쭈꾸미","용두동 쭈꾸미 본점","마복림할머니집","정면","유자유김치떡볶이 본점","비양지식당","효제루","철철복집","은주정","계림","킹수제만두","오레노 라멘 본점"],
   mild: ["육전제면소","안목 성수","필동면옥","우래옥","오일제","계월","광화문국밥","옥천옥","동우설렁탕 본점","서령 본점","무교동 북어국집","애성회관","영춘옥","철철복집","교다이야","진주회관","정면","오레노 라멘 본점"],
   groupMeal: ["신솔돈","육전식당 신설동본점","나정순할매쭈꾸미","동신곱창 신설동본점","미옥숯불구이","오팔식당 신설역점","용두동 쭈꾸미 본점","소문난성수감자탕","로코스비비큐 경리단길본점","달맞이광장바베큐 본점","마복림할머니집","바토스","금돼지식당","할매집","우육미","원할머니보쌈족발 본점","삼성통닭 본점","나그네파전","다로베 서울숲점","꿉당 성수점","홍연","은주정","계림"],
@@ -82,6 +84,8 @@ const guideLabels = {
   experience:["Experiences","체험","体験","体验","體驗"],
   transport:["Transport","교통","交通","交通","交通"],
   hotel:["Hotel","호텔","ホテル","酒店","飯店"],
+  cuisines:["Cuisine · Match any","음식 종류 · 하나라도 해당","料理の種類（いずれか）","菜系 · 符合任一项","菜系 · 符合任一項"],
+  kr:["Korean","한식","韓国料理","韩餐","韓式"],
   menus:["Menu · Match any","메뉴 · 하나라도 해당","メニュー（いずれか）","菜品 · 符合任一项","餐點 · 符合任一項"],
   bbq:["Korean BBQ","한국식 고기구이","韓国焼肉","韩式烤肉","韓式烤肉"],
   noodles:["Noodles","면요리","麺料理","面食","麵食"],
@@ -125,11 +129,13 @@ function initGuideFilters({map, places, markers, locale, hasHotelPick, hotelPick
   const dialog = byId("filterDialog"), body = byId("filterBody");
   const more = byId("filterBtn"), apply = byId("filterApply");
   const categories = ["all","food","coffee","picks","bakery","bar","shop","spot","experience","transport","hotel"];
-  const menus = ["bbq","noodles","soup","street","seafood","stew","rice","chicken","pork","offal","jp","cn","west","world"];
+  const menus = ["bbq","noodles","soup","street","seafood","stew","rice","chicken","pork","offal"];
+  const cuisines = ["kr","cn","jp","west","world"];
   const needs = ["classics","solo","breakfast","late","guides","light","drinks","groupMeal","hot","mild","temple","veg","reserve","course","advance","conditional","courseOnly","alcohol","beverage"];
   const fresh = (mode="all") => ({mode, tags:[]});
   const tagged = (p,key) => p.guideTags?.includes(key) || guideFilterTags[key]?.includes(p.name);
   const soloDishes = {
+    "큰손분식당":[["kr","street","light"],["noodles","light"]],
     "소문난성수감자탕":[["soup"]], // 감자국
     "부촌육회":[["rice","offal"]], // 육회비빔밥
     "효제루":[["cn","noodles","seafood","hot"]],
@@ -142,6 +148,7 @@ function initGuideFilters({map, places, markers, locale, hasHotelPick, hotelPick
     // Jinju Hoegwan's kongguksu is seasonal. Keep the restaurant in general results.
     const seasonal = mode==="food" && tags.some(k=>["solo","noodles","mild"].includes(k));
     const month = seasonal ? (new Date(Date.now()+9*3600000).getUTCMonth()+1) : 0;
+    const styles = tags.filter(key=>cuisines.includes(key));
     const choices = tags.filter(key=>menus.includes(key));
     const required = tags.filter(key=>needs.includes(key));
     const day=seoulDay();
@@ -155,13 +162,19 @@ function initGuideFilters({map, places, markers, locale, hasHotelPick, hotelPick
       if(mode!=="food") return true;
       const winter = seasonal && p.name==="진주회관" && (month<3 || month>11);
       const matches = key=>tagged(p,key) && !(winter && ["solo","noodles","mild"].includes(key));
+      if(styles.length && !styles.some(matches)) return false;
       if(!required.every(matches) || (choices.length && !choices.some(matches))) return false;
       if(!tags.includes("solo")) return true;
       const dishes = p.soloDishes || soloDishes[p.name];
       if(!dishes) return !p.guideTags;
       const dishNeeds = required.filter(k=>["hot","mild","veg","light","course","temple"].includes(k));
-      return dishes.some(dish=>(!choices.length || choices.some(k=>matches(k) && dish.includes(k))) &&
-        dishNeeds.every(k=>dish.includes(k)));
+      return dishes.some(dish=>{
+        // A cuisine attached to the dish takes precedence over the restaurant's cuisine.
+        const perDish = dishes.some(d=>d.some(k=>cuisines.includes(k)));
+        if(perDish && styles.length && !styles.some(k=>matches(k) && dish.includes(k))) return false;
+        return (!choices.length || choices.some(k=>matches(k) && dish.includes(k))) &&
+          dishNeeds.every(k=>dish.includes(k));
+      });
     });
   }
 
@@ -286,6 +299,7 @@ function initGuideFilters({map, places, markers, locale, hasHotelPick, hotelPick
         body.append(d);
         return section.lastChild;
       }
+      fold("cuisines",cuisines,true);
       const row=fold("menus",menus,true);
       const extra=Array.from(row.children).slice(5);
       const toggle=document.createElement("button");
