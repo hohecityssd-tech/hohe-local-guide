@@ -29,16 +29,83 @@
 - [x] 원형 마커 터치 범위가 겹치면 가까운 순서로 목록을 열고 선택할 때만 상세 조회 처리. 확대는 한 번에 최대 세 단계. 기존 좌표와 오프셋 유지.
 - [x] 테스트 파일 `tests/seoul-49-regression.cjs`에 2026년 12월 25일 기준 데이터, 혼밥, 종류와 메뉴 조합, 동위치와 숨긴 핀 검증 추가.
 
+## 2026-12-25 후속 검증 · 서울 시간
+
+### 지도
+
+네이버 검색 링크 25개를 매장 이름과 도로명 주소가 일치하는 상세 페이지 번호로 전환. 아래 9곳은 390×844 브라우저에서 양쪽 검색 결과를 열었다. 구글은 해당 지점으로 연결된 검색 주소를 유지했다. 표시된 Google Plus Code 중심과 기존 좌표의 직선 거리 추정치다. 건물 진입구 위치를 확정할 수 없어 좌표를 옮기지 않았다. 실제 휴대전화의 앱 전환은 미검증.
+
+|매장|구글 결과|핀 차이|
+|---|---|---|
+|[양미옥 남대문점](https://map.naver.com/p/entry/place/1653997142)|[8Q98HX6H+GFM](https://www.google.com/maps/search/?api=1&query=%EC%96%91%EB%AF%B8%EC%98%A5%20%EB%82%A8%EB%8C%80%EB%AC%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EB%82%A8%EB%8C%80%EB%AC%B8%EB%A1%9C%2027-2)|약 11m|
+|[옥동식 합정](https://map.naver.com/p/entry/place/859857359)|[8Q98HW37+3R6](https://www.google.com/maps/search/?api=1&query=%EC%98%A5%EB%8F%99%EC%8B%9D%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C7%EA%B8%B8%2044-10)|약 3m|
+|[살사리까](https://map.naver.com/p/entry/place/1045321111)|[8Q98HW28+V6F](https://www.google.com/maps/search/?api=1&query=%EC%82%B4%EC%82%AC%EB%A6%AC%EA%B9%8C%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C11%EA%B8%B8%2022)|약 5m|
+|[청진옥](https://map.naver.com/p/entry/place/13544101)|[8Q98HXCH+MQC](https://www.google.com/maps/search/?api=1&query=%EC%B2%AD%EC%A7%84%EC%98%A5%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%A2%85%EB%A1%9C3%EA%B8%B8%2032)|약 5m|
+|[만리지화 본점](https://map.naver.com/p/entry/place/1516342646)|[8Q98HXCH+9GH](https://www.google.com/maps/search/?api=1&query=%EB%A7%8C%EB%A6%AC%EC%A7%80%ED%99%94%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%A2%85%EB%A1%9C3%EA%B8%B8%2017)|약 31m|
+|[산촌 인사동](https://map.naver.com/p/entry/place/11715378)|[8Q98HXFP+GC7](https://www.google.com/maps/search/?api=1&query=%EC%82%B0%EC%B4%8C%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%9D%B8%EC%82%AC%EB%8F%99%EA%B8%B8%2030-13)|약 21m|
+|[두가헌 레스토랑](https://map.naver.com/p/entry/place/33315120)|[8Q98HXGJ+R4G](https://www.google.com/maps/search/?api=1&query=%EB%91%90%EA%B0%80%ED%97%8C%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%82%BC%EC%B2%AD%EB%A1%9C%2014)|약 55m|
+|[발우공양](https://map.naver.com/p/entry/place/13458088)|[8Q98HXFM+H73](https://www.google.com/maps/search/?api=1&query=%EB%B0%9C%EC%9A%B0%EA%B3%B5%EC%96%91%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%9A%B0%EC%A0%95%EA%B5%AD%EB%A1%9C%2056)|약 7m|
+|[랑빠스81](https://map.naver.com/p/entry/place/37282026)|[8Q98HW6G+33F](https://www.google.com/maps/search/?api=1&query=%EB%9E%91%EB%B9%A0%EC%8A%A481%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C30%EA%B8%B8%2017-1)|약 9m|
+
+- 발우공양은 구글 견지동 71, 네이버 우정국로 56 5층. 전화번호가 일치한다. 옥동식은 구글 서교점과 합정 안내의 주소가 같다.
+- [ ] 두가헌은 갤러리현대 뒤편 한옥 입구, 만리지화는 D타워 4층, 산촌은 골목 입구 추가 대조. 지도 검색은 정상이며 20m 이상 차이 원인은 미확정.
+- [사피드서울](https://map.naver.com/p/entry/place/2016132583) 네이버 지하 1층, 우영미 건물 B1 방문 후기 일치. 다른 지도에는 지하 2층 표기가 있어 실제 출입 동선 미확인.
+
+### 영업시간 15곳
+
+네이버 플레이스 주간표와 공지 대조. 빨간 안내 15곳 유지. 공휴일에 표시된 하루 일정은 그 요일의 상시 시간으로 전환하지 않는다.
+
+- [바위 파스타바 본점](https://map.naver.com/p/entry/place/2000406990) 매일 17–23시, 21:30 주문 마감
+- [이츠야](https://map.naver.com/p/entry/place/1954904928) 월~수 휴무. 12/21~27 특별 공지 우선
+- [아트와떵](https://map.naver.com/p/entry/place/1827892445) 월 휴무, 일 격주. 13시와 20:30 마감. 12/29, 1/1·5·10 휴무
+- [을지면옥](https://map.naver.com/p/entry/place/1707416833) 일 휴무, 14:50~17시 휴식. 14:30·20:30 마감
+- [두가헌 레스토랑](https://map.naver.com/p/entry/place/33315120) 겨울 일·월 휴무, 봄·가을 월·화 전환일 미상. 10시 표기와 식사 12시 자료가 달라 점심은 보수적으로 12시 유지
+- [대화정 진짜해장국](https://map.naver.com/p/entry/place/19412363) 14~17시 휴식, 23:10 마감
+- [사랑방칼국수](https://map.naver.com/p/entry/place/11720161) 첫째 일요일 및 1/1 휴무
+- [시칠리 한남](https://map.naver.com/p/entry/place/1277076141) 월·화 휴무, 13:30·21시 마감
+- [사피드서울](https://map.naver.com/p/entry/place/2016132583) 11/1 변경 공지. 화~일 11~21시, 19:30 마감, 1/1 휴무
+- [카레시 합정본점](https://map.naver.com/p/entry/place/1750900108) 월 휴무, 주말 12시 시작, 20:20 마감, 1/1 휴무
+- [맛이차이나 상수](https://map.naver.com/p/entry/place/31777479) 평일 14:50·20:50 마감, 주말 20:50 마감
+- [진진](https://map.naver.com/p/entry/place/36202928) 21:30 종료, 점심 14:30, 저녁 월~토 20:30 일 21시 마감
+- [서교동 진향](https://map.naver.com/p/entry/place/37812777) 평일 14시, 주말 14:30 휴식 시작. 월 휴무
+- [비스트로고트 홍대점](https://naver.me/585agUSR) 수 휴무, 주말 16시 휴식 시작, 1/1 휴무
+- [진가 연남](https://map.naver.com/p/entry/place/1940095324) 12월 무휴, 토 00:30 마감. 1월 정기휴무 재확인
+
+[사루카메](https://map.naver.com/p/entry/place/1763607050) 1/1·12·13, 아이덴티티커피랩 12/25, 푸드떼 12/31 휴무 반영. glt 월요일은 휴업 기간과 겹쳐 판단 유보.
+
+### 혼밥 11곳
+
+혼자 방문한 기록 또는 이용 평가와 단품 메뉴를 함께 비교했다. 아래는 공개 자료의 근거 수준이며 매장이 모든 시간대에 1인분만 받는다는 보증은 아니다.
+
+- [사루카메](https://www.diningcode.com/profile.php?rid=JWjtDbGUUZVE) 바지락 라멘 · 혼밥 이용 집계와 단품
+- [이츠야](https://www.diningcode.com/profile.php?rid=I4naqK276hDm) 돈카츠 · 혼자 온 손님 목격, 특별 영업 기간 제외
+- [우동 카덴 합정](https://www.diningcode.com/profile.php?rid=8ocsKTUtSIrx) 우동 · 혼밥 가능 후기와 단품
+- [하동관 명동본점](https://www.trazy.com/ko/spot/502/ha-dong-kwan-%ED%95%98%EB%8F%99%EA%B4%80-restaurant-cafe) 곰탕 · 혼자 방문 집계와 보통 한 그릇
+- [옥동식 합정](https://ncms.nculture.org/food/story/7009) 돼지곰탕 · 카운터 혼밥 소개
+- [청진옥](https://www.tabling.co.kr/place/677cc7ae66de5f0698752d93) 해장국 · 한 명이 식사한 목격담
+- [을지면옥](https://www.diningcode.com/profile.php?rid=FMGj8hDNbC1r) 냉면 · 현 주소 혼밥 분류와 개별 메뉴
+- [대화정 진짜해장국](https://www.diningcode.com/profile.php?rid=szamW2FGIXqT) 해장국 · 혼자 먹는 방문객 후기. 삼겹살 제외
+- [사랑방칼국수](https://www.diningcode.com/profile.php?rid=RO0gRPbxk4xS) 칼국수만 · 혼밥석 및 단품. 백숙 제외
+- [카레시 합정본점](https://polle.com/alohye/posts/3) 수프카레 · 1인 방문 후기
+- [서교동 진향](https://www.diningcode.com/profile.php?rid=5CQmRX7zr0Pm) 간짜장 · 혼밥 분류와 단품. 단독 주문 실사례 추가 확인 권장
+
+### 예약·주문 21곳
+
+- [푸드떼](https://www.siksinhot.com/P/1444364) 현장 입장 사례와 [1인 1메뉴 후기](https://polle.com/hoej/posts/128). 예약 권장으로 표시. 음료 필수로 분류하지 않음.
+- [을지다락](https://map.naver.com/p/entry/place/1444910504) 네이버 예약 2~6명. 현장 인원 제한은 미확인. 강남점 후기는 제외.
+- 그 외 19곳은 일반석의 의무 조건을 확정하기에 부족했다. 피오니는 1인 1메뉴를 소개한 2차 자료만으로 의무를 확정하지 않았다. 양미옥은 1인분 가격만으로 혼밥에 추가하지 않았다. 이츠야 특별 기간은 별도 적용.
+- 한남 바위는 호텔 확인 우선. 무알코올 포함 1인 1음료 유지. 기존 147곳, 엄선 14곳, 추천 및 사진 변경 없음.
+
 ## 운영 반영 전 독립 검증
 
 검토표 /review.html 에서 조건별로 조회. 검증한 항목은 근거와 날짜를 남기고 갱신한다.
 
 - [ ] 영업시간 출처 불일치 15곳의 정기휴무, 브레이크타임, 마지막 주문 확인. 매장 공지 우선. 미해결 시 경고 유지
   - 바위 파스타바 본점, 이츠야, 아트와떵, 을지면옥, 두가헌 레스토랑, 대화정 진짜해장국, 사랑방칼국수, 시칠리 한남, 사피드서울, 카레시 합정본점, 맛이차이나 상수, 진진, 서교동 진향, 비스트로고트 홍대점, 진가 연남
-- [ ] 양쪽 모두 검색 링크인 9곳을 휴대전화에서 열어 지점과 핀 대조. 직접 링크는 동일 지점일 때만 교체
+- [x] 기존 양쪽 검색 링크 9곳 브라우저 대조 및 네이버 직접 링크 전환
   - 양미옥 남대문점, 옥동식 합정, 살사리까, 청진옥, 만리지화 본점, 산촌 인사동, 두가헌 레스토랑, 발우공양, 랑빠스81
-- [ ] 일반석의 별도 예약·주문 안내가 미확인인 21곳. 안내가 없는 것은 제한 없음의 근거가 아님. 나머지 28곳도 조건별 미확인 항목 검토
-  - 사루카메, 푸글렌 서울, 제비다방, 이츠야, 양미옥 남대문점, 누 로스팅 하우스, 아이덴티티커피랩, 살사리까, 청진옥, 만리지화 본점, 푸드떼, 큰기와집, 을지면옥, 이스트만, 대화정 진짜해장국, 을지다락, 사랑방칼국수, 피오니 홍대점, 맛이차이나 상수, 서교동 진향, 진가 연남
+- [ ] 일반석의 별도 예약·주문 안내가 미확인인 19곳. 안내가 없는 것은 제한 없음의 근거가 아님. 나머지 28곳도 조건별 미확인 항목 검토
+  - 사루카메, 푸글렌 서울, 제비다방, 이츠야, 양미옥 남대문점, 누 로스팅 하우스, 아이덴티티커피랩, 살사리까, 청진옥, 만리지화 본점, 큰기와집, 을지면옥, 이스트만, 대화정 진짜해장국, 사랑방칼국수, 피오니 홍대점, 맛이차이나 상수, 서교동 진향, 진가 연남
 - [ ] 혼밥 11곳은 1인 입장과 1인분 단독 주문을 모두 확인. 사랑방칼국수는 칼국수에만 적용. 양미옥·연해장은 1인분 가격만 보고 추가하지 않음
   - 사루카메, 이츠야, 우동 카덴 합정, 하동관 명동본점, 옥동식 합정, 청진옥, 을지면옥, 대화정 진짜해장국, 사랑방칼국수, 카레시 합정본점, 서교동 진향
 - [ ] 사피드서울 입구 층수 재확인
