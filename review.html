@@ -1,10 +1,10 @@
 <!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>서울 49곳 · 호헤시티 검토표</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#183b34;font:15px/1.6 system-ui,sans-serif;word-break:keep-all}main{max-width:1100px;margin:auto;padding:36px 5%}header,nav,footer{display:flex;flex-wrap:wrap;align-items:center;gap:10px}header{justify-content:space-between;font-weight:700;font-size:13px;letter-spacing:1px}h1{font-size:clamp(26px,4vw,40px);letter-spacing:-1.5px;margin:30px 0 6px}p{margin:4px 0 14px}a{color:#196351;text-underline-offset:4px}nav{margin:25px 0 12px}input,select{background:white;color:inherit;border:1px solid #b7c7be;padding:11px;border-radius:8px;font:inherit;max-width:100%}input{flex:1;min-width:150px}#list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,390px),1fr));gap:14px;margin-top:10px}article{display:flex;flex-direction:column;padding:22px;border:1px solid #dedfd7;border-radius:15px;background:white}small,output{color:#536c65}h2{font-size:19px;margin:4px 0}dl{display:grid;grid-template-columns:repeat(3,1fr);font-size:13px;gap:6px}dl div{background:#f4f5f1;padding:9px;border-radius:8px}dt{font-size:12px;color:#52625b}dd{margin:0;font-weight:700}.on{background:#f9edcf;color:#694517}footer{margin-top:auto;font-size:13px;border-top:1px solid #eee;padding-top:12px}footer a:first-child{font-weight:700}
-</style><main><header>HOHE CITY　 /　 SEOUL　 2026.12.21 <a href="/?review=49&lang=ko&test=1">지도에서 보기 ↗</a></header>
+</style><main><header>HOHE CITY　 /　 SEOUL　 2026.12.25 <a href="/?review=49&lang=ko&test=1">지도에서 보기 ↗</a></header>
 <h1>서울 49곳의 예약과 주문 조건</h1><p>일반 좌석 기준입니다. ‘미확인’은 의무 여부를 판단할 자료가 부족하다는 뜻입니다. 코스가 있어도 단품 주문이 가능할 수 있습니다. 예약 전 매장의 최신 안내를 확인하세요.</p>
 <nav><input id="q" aria-label="검색" placeholder="가게 이름, 동네, 메뉴 검색"><select id="filter" aria-label="조건"><option value="">전체 보기</option><option value="advance">예약 필수</option><option value="conditional">일부 예약 필수</option><option value="reserve">예약 권장</option><option value="courseOnly">코스 전용</option><option value="course">코스 제공</option><option value="alcohol">주류 주문 조건</option><option value="beverage">음료 주문 조건</option><option value="solo">혼밥</option><option value="hours">영업시간 재확인</option><option value="search">양쪽 모두 검색 링크</option><option value="unknown">별도 안내 미확인</option></select></nav><output id="count"></output><section id="list"></section></main>
-<script src="./special-service.js?v=1224"></script>
+<script src="./special-service.js?v=hours1225"></script>
 <script>
 const $=id=>document.getElementById(id),ids=[1,2,3,4,5,6,7,8,10,11,12,13,14,15,16,17,18,20,21,22,23,24,26,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53];
 let data=[];
@@ -19,13 +19,13 @@ function draw(){
  const card=el(list,'article');el(card,'small',String(i+1).padStart(2,'0')+'　'+p.descs.ko);el(card,'h2',p.name);el(card,'small',p.address);
  const dl=el(card,'dl');
  function field(k,v,w){let d=el(dl,'div');if(w)d.className='on';el(d,'dt',k);el(d,'dd',v||'미확인')}
- field('예약',state?.active?serviceLabel(state,'ko'):({5:'6층만 필수',8:'현장 대기',10:'현장 순서',12:'대기 접수',26:'주말·공휴일 필수',32:'사전 확인',37:'좌석 문의',43:'희식 필수',45:'현장 대기'})[id]||(has('advance')?'필수':has('reserve')?'권장':''),has('advance')||has('conditional'));
+ field('예약',state?.active?serviceLabel(state,'ko'):({5:'6층만 필수',8:'현장 대기',10:'현장 순서',12:'대기 접수',26:'주말·공휴일 필수',32:'사전 확인',34:'네이버 2~6인',37:'좌석 문의',43:'희식 필수',45:'현장 대기'})[id]||(has('advance')?'필수':has('reserve')?'권장':''),has('advance')||has('conditional'));
  field('코스',({1:'단품 사례',2:'코스 중심',36:'단품 전환',39:'단품 가능',42:'주말 점심 단품',43:'코스 전용'})[id]||(has('course')?'코스 제공':''),has('courseOnly'));
  field('주류·음료',({1:'1인 1음료',2:'무알코올 사례',15:'저녁 와인 필수',38:'1인 1음료',39:'1인 1음료 + 1디저트',40:'음료 또는 술',41:'저녁 코스 음료',30:'주류 없이 이용 사례',52:'주류 없이 이용 사례'})[id],has('alcohol')||has('beverage'));
  if(hours)el(card,'small','영업시간 재확인 · 출처별 안내가 달라요').style.color='#b42318';
  if(search)el(card,'small','네이버·구글 모두 주소 검색');
  if(state)el(card,'p',state.message.ko).style.color='#b42318';
- if(id===51)el(card,'small',p.hours.specialHoursNotes.ko);
+ if(p.hours.specialHoursNotes)el(card,'small',p.hours.specialHoursNotes.ko);
  if(!state?.active && p.visitNote)el(card,'p',p.visitNote.ko);
  if(p.drinkConfirmedByHotel)el(card,'small','음료 조건은 호헤시티 확인');
  const foot=el(card,'footer');
