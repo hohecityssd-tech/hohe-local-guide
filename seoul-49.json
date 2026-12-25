@@ -55,9 +55,11 @@
           "17:00–23:00"
         ]
       },
-      "sourceUrl": "https://www.diningcode.com/profile.php?rid=kBjJffFuv1hK",
-      "checkedDate": "2026-12-21",
-      "verification": "conflicting-sources"
+      "sourceUrl": "https://map.naver.com/p/entry/place/2000406990",
+      "checkedDate": "2026-12-25",
+      "verification": "conflicting-sources",
+      "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=kBjJffFuv1hK",
+      "lastOrder": "21:30"
     },
     "guideTags": [
       "west",
@@ -192,8 +194,8 @@
     "lng": 126.922674156637,
     "pinSourceUrl": "https://wso.purpleo.kr/article/12916",
     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/sarukame",
-    "naverUrl": "https://map.naver.com/p/search/%EC%82%AC%EB%A3%A8%EC%B9%B4%EB%A9%94%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%97%B0%EB%82%A8%EB%A1%9C%2015",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/1763607050",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%82%AC%EB%A3%A8%EC%B9%B4%EB%A9%94%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%97%B0%EB%82%A8%EB%A1%9C%2015&query_place_id=ChIJTQ3uYuiYfDURYKfjeAlpp-I",
     "googleLinkStatus": "place-id",
     "hours": {
@@ -228,10 +230,17 @@
           "17:30–20:30"
         ]
       },
-      "sourceUrl": "https://www.diningcode.com/profile.php?rid=JWjtDbGUUZVE",
-      "checkedDate": "2026-12-21",
+      "sourceUrl": "https://map.naver.com/p/entry/place/1763607050",
+      "checkedDate": "2026-12-25",
       "verification": "preview",
-      "lastOrder": "14:30 / 20:00"
+      "lastOrder": "14:30 / 20:00",
+      "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=JWjtDbGUUZVE",
+      "closedDates": [
+        "2027-01-01",
+        "2027-01-12",
+        "2027-01-13"
+      ],
+      "applyClosures": true
     },
     "guideTags": [
       "jp",
@@ -308,9 +317,10 @@
           "08:00–22:00"
         ]
       },
-      "sourceUrl": "https://fuglencoffee.kr/sub/contact.html",
-      "checkedDate": "2026-12-21",
-      "verification": "preview"
+      "sourceUrl": "https://map.naver.com/p/entry/place/1796133699",
+      "checkedDate": "2026-12-25",
+      "verification": "preview",
+      "previousSourceUrl": "https://fuglencoffee.kr/sub/contact.html"
     },
     "guideTags": [
       "coffee",
@@ -497,8 +507,8 @@
     "lng": 126.9199386,
     "pinSourceUrl": "https://ko.findby.co.kr/details/04048-114404139430-st-652bec8a4e0223ae18fdc85f",
     "sourceUrl": "https://www.tabling.co.kr/place/677cd17466de5f069887ed9c",
-    "naverUrl": "https://map.naver.com/p/search/%EC%9D%B4%EC%B8%A0%EC%95%BC%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C6%EA%B8%B8%2099-9",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/1954904928",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9D%B4%EC%B8%A0%EC%95%BC%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C6%EA%B8%B8%2099-9&query_place_id=ChIJL3DkTs2ZfDURXvVY8myLgt8",
     "googleLinkStatus": "place-id",
     "hours": {
@@ -520,9 +530,10 @@
           "11:10–15:00"
         ]
       },
-      "sourceUrl": "https://www.diningcode.com/profile.php?rid=I4naqK276hDm",
-      "checkedDate": "2026-12-21",
-      "verification": "conflicting-sources"
+      "sourceUrl": "https://map.naver.com/p/entry/place/1954904928",
+      "checkedDate": "2026-12-25",
+      "verification": "conflicting-sources",
+      "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=I4naqK276hDm"
     },
     "guideTags": [
       "jp",
@@ -579,8 +590,8 @@
     "lng": 126.9150549,
     "pinSourceUrl": "https://findby.co.kr/details/04037-114404139432-st-652bec8a4e0223ae18fdc7b4",
     "sourceUrl": "https://www.caden.co.kr/",
-    "naverUrl": "https://map.naver.com/p/search/%EC%9A%B0%EB%8F%99%20%EC%B9%B4%EB%8D%B4%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C7%EC%95%88%EA%B8%B8%202-1",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/34393996",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9A%B0%EB%8F%99%20%EC%B9%B4%EB%8D%B4%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C7%EC%95%88%EA%B8%B8%202-1&query_place_id=ChIJnU2xadeYfDUR7rXklRNYAxE",
     "googleLinkStatus": "place-id",
     "hours": {
@@ -611,9 +622,19 @@
         ],
         "sun": []
       },
-      "sourceUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EC%9A%B0%EB%8F%99-%EC%B9%B4%EB%8D%B4",
-      "checkedDate": "2026-12-21",
-      "verification": "preview"
+      "sourceUrl": "https://map.naver.com/p/entry/place/34393996",
+      "checkedDate": "2026-12-25",
+      "verification": "preview",
+      "previousSourceUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EC%9A%B0%EB%8F%99-%EC%B9%B4%EB%8D%B4",
+      "lastOrderByDay": {
+        "mon": "20:30",
+        "tue": "20:30",
+        "wed": "20:30",
+        "thu": "20:30",
+        "fri": "20:30",
+        "sat": "20:00",
+        "sun": null
+      }
     },
     "guideTags": [
       "jp",
@@ -695,9 +716,10 @@
         ],
         "sun": []
       },
-      "sourceUrl": "https://www.tabling.co.kr/place/677cc7c066de5f06987551a9",
-      "checkedDate": "2026-12-21",
-      "verification": "preview"
+      "sourceUrl": "https://map.naver.com/p/entry/place/11679353",
+      "checkedDate": "2026-12-25",
+      "verification": "preview",
+      "previousSourceUrl": "https://www.tabling.co.kr/place/677cc7c066de5f06987551a9"
     },
     "guideTags": [
       "soup",
@@ -754,8 +776,8 @@
     "lng": 126.97879096585,
     "pinSourceUrl": "https://jusoga.com/b/1114011600100950001022736/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%EC%A4%91%EA%B5%AC-%EB%82%A8%EB%8C%80%EB%AC%B8%EB%A1%9C-27-2-%EB%82%A8%EB%8C%80%EB%AC%B8%EB%A1%9C3%EA%B0%80",
     "sourceUrl": "https://www.tabling.co.kr/place/677ccb8766de5f06987d68c5",
-    "naverUrl": "https://map.naver.com/p/search/%EC%96%91%EB%AF%B8%EC%98%A5%20%EB%82%A8%EB%8C%80%EB%AC%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EB%82%A8%EB%8C%80%EB%AC%B8%EB%A1%9C%2027-2",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/1653997142",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%96%91%EB%AF%B8%EC%98%A5%20%EB%82%A8%EB%8C%80%EB%AC%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EA%B5%AC%20%EB%82%A8%EB%8C%80%EB%AC%B8%EB%A1%9C%2027-2",
     "googleLinkStatus": "address-search",
     "hours": {
@@ -826,8 +848,8 @@
     "lng": 126.91449843243,
     "pinSourceUrl": "https://jusoga.com/b/1144012000103850006010609/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%EB%A7%88%ED%8F%AC%EA%B5%AC-%EC%96%91%ED%99%94%EB%A1%9C7%EA%B8%B8-44-10-%EC%84%9C%EA%B5%90%EB%8F%99-3%EC%B0%A8%EC%8B%A0%EB%8F%84%EB%B9%8C%EB%9D%BC",
     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/okdongsik",
-    "naverUrl": "https://map.naver.com/p/search/%EC%98%A5%EB%8F%99%EC%8B%9D%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C7%EA%B8%B8%2044-10",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/859857359",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%98%A5%EB%8F%99%EC%8B%9D%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C7%EA%B8%B8%2044-10",
     "googleLinkStatus": "address-search",
     "hours": {
@@ -918,8 +940,8 @@
     "lng": 126.91883107178,
     "pinSourceUrl": "https://jusoga.com/b/1144012000103750001010456/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%EB%A7%88%ED%8F%AC%EA%B5%AC-%EB%8F%99%EA%B5%90%EB%A1%9C22%EA%B8%B8-19-%EC%84%9C%EA%B5%90%EB%8F%99",
     "sourceUrl": "https://www.diningcode.com/profile.php?rid=myk74N2AhemA",
-    "naverUrl": "https://map.naver.com/p/search/%EB%88%84%20%EB%A1%9C%EC%8A%A4%ED%8C%85%20%ED%95%98%EC%9A%B0%EC%8A%A4%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C22%EA%B8%B8%2019",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/1383354652",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%88%84%20%EB%A1%9C%EC%8A%A4%ED%8C%85%20%ED%95%98%EC%9A%B0%EC%8A%A4%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C22%EA%B8%B8%2019&query_place_id=ChIJn8bgPRGZfDURi_6n9wi7Sng",
     "googleLinkStatus": "place-id",
     "hours": {
@@ -984,8 +1006,8 @@
     "lng": 126.9175078,
     "pinSourceUrl": "https://directindex.org/r/identity-coffeelab.co.kr",
     "sourceUrl": "https://www.identity-coffeelab.co.kr/COFFEE",
-    "naverUrl": "https://map.naver.com/p/search/%EC%95%84%EC%9D%B4%EB%8D%B4%ED%8B%B0%ED%8B%B0%EC%BB%A4%ED%94%BC%EB%9E%A9%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C%20139",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/1158294547",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%95%84%EC%9D%B4%EB%8D%B4%ED%8B%B0%ED%8B%B0%EC%BB%A4%ED%94%BC%EB%9E%A9%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C%20139&query_place_id=ChIJL_w1oSaZfDURpZo6npCONBA",
     "googleLinkStatus": "place-id",
     "hours": {
@@ -1014,7 +1036,11 @@
       "sourceUrl": "https://www.diningcode.com/profile.php?rid=0QVsPgCUF8wD",
       "checkedDate": "2026-12-21",
       "verification": "preview",
-      "lastOrder": "19:00"
+      "lastOrder": "19:00",
+      "closedDates": [
+        "2026-12-25"
+      ],
+      "applyClosures": true
     },
     "guideTags": [
       "drip"
@@ -1051,8 +1077,8 @@
     "lng": 126.9273832,
     "pinSourceUrl": "https://findby.co.kr/details/03981-114404139126-st-652bed2d4e0223ae18ff0116",
     "sourceUrl": "https://www.diningcode.com/profile.php?rid=rqNsoUF47yAh",
-    "naverUrl": "https://map.naver.com/p/search/%EC%95%84%ED%8A%B8%EC%99%80%EB%96%B5%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C50%EA%B8%B8%2025",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/1827892445",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%95%84%ED%8A%B8%EC%99%80%EB%96%B5%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C50%EA%B8%B8%2025&query_place_id=ChIJWx6v9Q6ZfDURGijuALGn4_g",
     "googleLinkStatus": "place-id",
     "hours": {
@@ -1084,9 +1110,34 @@
           "17:00–22:30"
         ]
       },
-      "sourceUrl": "https://www.diningcode.com/profile.php?rid=rqNsoUF47yAh",
-      "checkedDate": "2026-12-21",
-      "verification": "conflicting-sources"
+      "sourceUrl": "https://map.naver.com/p/entry/place/1827892445",
+      "checkedDate": "2026-12-25",
+      "verification": "conflicting-sources",
+      "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=rqNsoUF47yAh",
+      "closedDates": [
+        "2027-01-01",
+        "2026-12-29",
+        "2027-01-05",
+        "2027-01-10"
+      ],
+      "dateOverrides": {
+        "2026-12-25": {
+          "slots": [
+            "12:00–15:00",
+            "17:00–23:00"
+          ],
+          "lastOrder": "21:00"
+        }
+      },
+      "lastOrder": "13:00 / 20:30",
+      "specialHoursNotes": {
+        "ko": "일요일은 격주 영업하니 방문 날짜를 확인하세요.",
+        "en": "Open alternate Sundays. Check your date.",
+        "ja": "日曜は隔週営業です。事前にご確認ください。",
+        "zhHans": "周日隔周营业，请提前确认。",
+        "zhHant": "週日隔週營業，請提前確認。"
+      },
+      "applyClosures": true
     },
     "guideTags": [
       "west",
@@ -1136,8 +1187,8 @@
     "lng": 126.9155561,
     "pinSourceUrl": "https://findby.co.kr/details/04034-114404139418-st-652becb04e0223ae18fe1718",
     "sourceUrl": "https://www.tabling.co.kr/restaurant/15139",
-    "naverUrl": "https://map.naver.com/p/search/%EC%82%B4%EC%82%AC%EB%A6%AC%EA%B9%8C%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C11%EA%B8%B8%2022",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/1045321111",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%82%B4%EC%82%AC%EB%A6%AC%EA%B9%8C%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C11%EA%B8%B8%2022",
     "googleLinkStatus": "address-search",
     "hours": {
@@ -1206,8 +1257,8 @@
     "lng": 126.97939810751,
     "pinSourceUrl": "https://jusoga.com/b/1111012200101830001016302/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%EC%A2%85%EB%A1%9C%EA%B5%AC-%EC%A2%85%EB%A1%9C3%EA%B8%B8-32-%EC%B2%AD%EC%A7%84%EB%8F%99",
     "sourceUrl": "https://www.cheongjinok.com/",
-    "naverUrl": "https://map.naver.com/p/search/%EC%B2%AD%EC%A7%84%EC%98%A5%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%A2%85%EB%A1%9C3%EA%B8%B8%2032",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/13544101",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B2%AD%EC%A7%84%EC%98%A5%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%A2%85%EB%A1%9C3%EA%B8%B8%2032",
     "googleLinkStatus": "address-search",
     "hours": {
@@ -1372,8 +1423,8 @@
     "lng": 126.97912724591,
     "pinSourceUrl": "https://jusoga.com/b/1111012200102490000000001/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%EC%A2%85%EB%A1%9C%EA%B5%AC-%EC%A2%85%EB%A1%9C3%EA%B8%B8-17-%EC%B2%AD%EC%A7%84%EB%8F%99",
     "sourceUrl": "https://www.diningcode.com/profile.php?rid=LGHcXOuoQyjs",
-    "naverUrl": "https://map.naver.com/p/search/%EB%A7%8C%EB%A6%AC%EC%A7%80%ED%99%94%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%A2%85%EB%A1%9C3%EA%B8%B8%2017",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/1516342646",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%A7%8C%EB%A6%AC%EC%A7%80%ED%99%94%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%A2%85%EB%A1%9C3%EA%B8%B8%2017",
     "googleLinkStatus": "address-search",
     "hours": {
@@ -1401,10 +1452,11 @@
           "11:00–21:30"
         ]
       },
-      "sourceUrl": "https://www.diningcode.com/profile.php?rid=LGHcXOuoQyjs",
-      "checkedDate": "2026-12-21",
+      "sourceUrl": "https://map.naver.com/p/entry/place/1516342646",
+      "checkedDate": "2026-12-25",
       "verification": "preview",
-      "lastOrder": "21:00"
+      "lastOrder": "21:00",
+      "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=LGHcXOuoQyjs"
     },
     "guideTags": [
       "rice",
@@ -1444,8 +1496,8 @@
     "lng": 126.9862881,
     "pinSourceUrl": "https://findby.co.kr/details/03148-111104100259-st-652c0bb7f27008be2c540bce",
     "sourceUrl": "https://korean.visitseoul.net/restaurants/%EC%82%B0%EC%B4%8C-kr/KOP014518",
-    "naverUrl": "https://map.naver.com/p/search/%EC%82%B0%EC%B4%8C%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%9D%B8%EC%82%AC%EB%8F%99%EA%B8%B8%2030-13",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/11715378",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%82%B0%EC%B4%8C%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%9D%B8%EC%82%AC%EB%8F%99%EA%B8%B8%2030-13",
     "googleLinkStatus": "address-search",
     "hours": {
@@ -1638,21 +1690,35 @@
           "13:00–17:00"
         ]
       },
-      "sourceUrl": "https://www.diningcode.com/profile.php?rid=OeJHObUCIw5i",
-      "checkedDate": "2026-12-21",
-      "verification": "preview"
+      "sourceUrl": "https://map.naver.com/p/entry/place/1603381706",
+      "checkedDate": "2026-12-25",
+      "verification": "preview",
+      "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=OeJHObUCIw5i",
+      "closedDates": [
+        "2026-12-31"
+      ],
+      "applyClosures": true
     },
     "guideTags": [
       "tea",
-      "dessert"
+      "dessert",
+      "reserve"
     ],
     "photos": [],
     "icon": "☕",
     "reviewSources": [
-      "https://korean.visitseoul.net/restaurants/foudethe_/48362",
-      "https://kr.trip.com/moments/detail/jongno-gu-2016460-128083748/"
+      "https://www.siksinhot.com/P/1444364",
+      "https://polle.com/hoej/posts/128",
+      "https://korean.visitseoul.net/restaurants/foudethe/KOP1xysdm"
     ],
-    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=OeJHObUCIw5i"
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=OeJHObUCIw5i",
+    "visitNote": {
+      "ko": "예약을 권해요. 1인 1메뉴를 주문했다는 후기가 있어요.",
+      "en": "Booking is recommended. Guests report a one-item minimum per person.",
+      "ja": "予約がおすすめです。1人1品制との口コミがあります。",
+      "zhHans": "建议提前预订。有顾客说每人至少要点一份。",
+      "zhHant": "建議提前預訂。有顧客說每人至少要點一份。"
+    }
   },
   {
     "name": "큰기와집",
@@ -1717,10 +1783,11 @@
           "17:30–21:00"
         ]
       },
-      "sourceUrl": "https://www.diningcode.com/profile.php?rid=CrpF0WCgkoXo",
-      "checkedDate": "2026-12-21",
+      "sourceUrl": "https://map.naver.com/p/entry/place/11569662",
+      "checkedDate": "2026-12-25",
       "verification": "preview",
-      "lastOrder": "20:00"
+      "lastOrder": "20:00",
+      "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=CrpF0WCgkoXo"
     },
     "guideTags": [
       "seafood",
@@ -1843,8 +1910,8 @@
     "lng": 126.9886066,
     "pinSourceUrl": "https://findby.co.kr/details/03133-111104100145-st-652c0bc6f27008be2c5436f0",
     "sourceUrl": "https://www.tabling.co.kr/place/677ccaa266de5f06987ba619",
-    "naverUrl": "https://map.naver.com/p/search/%EC%9D%84%EC%A7%80%EB%A9%B4%EC%98%A5%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%82%BC%EC%9D%BC%EB%8C%80%EB%A1%9C30%EA%B8%B8%2012",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/1707416833",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9D%84%EC%A7%80%EB%A9%B4%EC%98%A5%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%82%BC%EC%9D%BC%EB%8C%80%EB%A1%9C30%EA%B8%B8%2012&query_place_id=ChIJgamxSgCjfDURXl5INU25Y88",
     "googleLinkStatus": "place-id",
     "hours": {
@@ -1876,10 +1943,11 @@
         ],
         "sun": []
       },
-      "sourceUrl": "https://www.diningcode.com/profile.php?rid=FMGj8hDNbC1r",
-      "checkedDate": "2026-12-21",
+      "sourceUrl": "https://map.naver.com/p/entry/place/1707416833",
+      "checkedDate": "2026-12-25",
       "verification": "conflicting-sources",
-      "lastOrder": "14:30 / 20:30"
+      "lastOrder": "14:30 / 20:30",
+      "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=FMGj8hDNbC1r"
     },
     "guideTags": [
       "noodles",
@@ -1923,8 +1991,8 @@
     "lng": 126.97975443714,
     "pinSourceUrl": "https://jusoga.com/b/1111014400100800000026657/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%EC%A2%85%EB%A1%9C%EA%B5%AC-%EC%82%BC%EC%B2%AD%EB%A1%9C-14-%EC%82%AC%EA%B0%84%EB%8F%99",
     "sourceUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=86808",
-    "naverUrl": "https://map.naver.com/p/search/%EB%91%90%EA%B0%80%ED%97%8C%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%82%BC%EC%B2%AD%EB%A1%9C%2014",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/33315120",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%91%90%EA%B0%80%ED%97%8C%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%82%BC%EC%B2%AD%EB%A1%9C%2014",
     "googleLinkStatus": "address-search",
     "hours": {
@@ -1951,14 +2019,19 @@
           "12:00–14:30",
           "18:00–22:00"
         ],
-        "sun": [
-          "12:00–14:30",
-          "18:00–22:00"
-        ]
+        "sun": []
       },
-      "sourceUrl": "https://www.diningcode.com/profile.php?rid=ePFYuTC1POnA",
-      "checkedDate": "2026-12-21",
-      "verification": "conflicting-sources"
+      "sourceUrl": "https://map.naver.com/p/entry/place/33315120",
+      "checkedDate": "2026-12-25",
+      "verification": "conflicting-sources",
+      "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=ePFYuTC1POnA",
+      "specialHoursNotes": {
+        "ko": "봄·가을에는 월·화 휴무로 바뀝니다. 식사 시작 시간은 예약 시 확인하세요.",
+        "en": "Closed Mondays and Tuesdays in spring and autumn. Confirm meal times when booking.",
+        "ja": "春と秋は月・火曜休みです。食事開始時刻は予約時にご確認ください。",
+        "zhHans": "春秋两季周一、周二休息。请预订时确认供餐时间。",
+        "zhHant": "春秋兩季週一、週二休息。請預訂時確認供餐時間。"
+      }
     },
     "guideTags": [
       "west",
@@ -2085,8 +2158,8 @@
     "lng": 127.010131089385,
     "pinSourceUrl": "https://kit.purpleo.kr/article/3998",
     "sourceUrl": "https://www.youtube.com/watch?v=bOPE9_J1_IU",
-    "naverUrl": "https://map.naver.com/p/search/%EC%9D%B4%EC%8A%A4%ED%8A%B8%EB%A7%8C%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%A2%85%EB%A1%9C%20284",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/2079379827",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9D%B4%EC%8A%A4%ED%8A%B8%EB%A7%8C%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%A2%85%EB%A1%9C%20284&query_place_id=ChIJp0gAYACjfDURnFkOBbubGg0",
     "googleLinkStatus": "place-id",
     "hours": {
@@ -2271,9 +2344,11 @@
           "17:00–23:50"
         ]
       },
-      "sourceUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EB%8C%80%ED%99%94%EC%A0%95-%EC%A7%84%EC%A7%9C%ED%95%B4%EC%9E%A5%EA%B5%AD",
-      "checkedDate": "2026-12-21",
-      "verification": "conflicting-sources"
+      "sourceUrl": "https://map.naver.com/p/entry/place/19412363",
+      "checkedDate": "2026-12-25",
+      "verification": "conflicting-sources",
+      "previousSourceUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EB%8C%80%ED%99%94%EC%A0%95-%EC%A7%84%EC%A7%9C%ED%95%B4%EC%9E%A5%EA%B5%AD",
+      "lastOrder": "23:10"
     },
     "guideTags": [
       "soup",
@@ -2347,10 +2422,19 @@
           "11:00–21:00"
         ]
       },
-      "sourceUrl": "https://www.diningcode.com/profile.php?rid=TB3jaKAVeYqk",
-      "checkedDate": "2026-12-21",
+      "sourceUrl": "https://map.naver.com/p/entry/place/1444910504",
+      "checkedDate": "2026-12-25",
       "verification": "preview",
-      "lastOrder": "20:00"
+      "lastOrder": "20:00",
+      "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=TB3jaKAVeYqk",
+      "dateOverrides": {
+        "2026-12-25": {
+          "slots": [
+            "11:00–20:30"
+          ],
+          "lastOrder": "19:30"
+        }
+      }
     },
     "guideTags": [
       "west",
@@ -2359,8 +2443,17 @@
     ],
     "photos": [],
     "icon": "🍴",
-    "reviewSources": [],
-    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=TB3jaKAVeYqk"
+    "reviewSources": [
+      "https://map.naver.com/p/entry/place/1444910504"
+    ],
+    "photoReviewUrl": "https://www.diningcode.com/profile.php?rid=TB3jaKAVeYqk",
+    "visitNote": {
+      "ko": "네이버 예약은 2~6인 기준입니다. 혼자 방문할 때는 현장 입장 여부를 확인하세요.",
+      "en": "Naver bookings are for 2–6 people. Solo guests should check walk-in availability.",
+      "ja": "ネイバー予約は2〜6名用です。1名の場合は予約なしで入れるかご確認ください。",
+      "zhHans": "Naver 可预订2至6人席。单人请先确认能否现场入座。",
+      "zhHant": "Naver 可預訂2至6人席。單人請先確認能否現場入座。"
+    }
   },
   {
     "name": "사랑방칼국수",
@@ -2418,9 +2511,27 @@
           "10:00–16:00"
         ]
       },
-      "sourceUrl": "https://www.diningcode.com/profile.php?rid=RO0gRPbxk4xS",
-      "checkedDate": "2026-12-21",
-      "verification": "conflicting-sources"
+      "sourceUrl": "https://map.naver.com/p/entry/place/11720161",
+      "checkedDate": "2026-12-25",
+      "verification": "conflicting-sources",
+      "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=RO0gRPbxk4xS",
+      "closedDates": [
+        "2027-01-01"
+      ],
+      "monthlyClosed": {
+        "weekday": "sun",
+        "weeks": [
+          1
+        ]
+      },
+      "specialHoursNotes": {
+        "ko": "매월 첫째 일요일은 쉽니다.",
+        "en": "Closed on the first Sunday of each month.",
+        "ja": "毎月第1日曜は定休日です。",
+        "zhHans": "每月第一个周日休息。",
+        "zhHant": "每月第一個週日休息。"
+      },
+      "applyClosures": true
     },
     "guideTags": [
       "noodles",
@@ -2541,8 +2652,8 @@
     "lng": 127.002192542405,
     "pinSourceUrl": "https://jusoga.com/b/1117013100106840001004927/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%EC%9A%A9%EC%82%B0%EA%B5%AC-%EC%9D%B4%ED%83%9C%EC%9B%90%EB%A1%9C54%EA%B8%B8-19-%ED%95%9C%EB%82%A8%EB%8F%99",
     "sourceUrl": "https://atelierpond.kr/page/about.php",
-    "naverUrl": "https://map.naver.com/p/search/%EC%95%84%ED%8B%80%EB%A6%AC%EC%97%90%ED%8F%B0%EB%93%9C%20%ED%95%9C%EB%82%A8%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9D%B4%ED%83%9C%EC%9B%90%EB%A1%9C54%EA%B8%B8%2019",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/1952494114",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%95%84%ED%8B%80%EB%A6%AC%EC%97%90%ED%8F%B0%EB%93%9C%20%ED%95%9C%EB%82%A8%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9D%B4%ED%83%9C%EC%9B%90%EB%A1%9C54%EA%B8%B8%2019&query_place_id=ChIJy0Wf1r6jfDURzIxFayc31Ww",
     "googleLinkStatus": "place-id",
     "hours": {
@@ -2767,8 +2878,8 @@
     "lng": 127.003788,
     "pinSourceUrl": "https://qaj.purpleo.kr/article/1580",
     "sourceUrl": "https://www.diningcode.com/profile.php?rid=FFpDBloAUts6",
-    "naverUrl": "https://map.naver.com/p/search/%EB%A0%88%EC%97%90%EC%8A%A4%ED%8B%B0%EC%9A%B0%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EB%8C%80%EC%82%AC%EA%B4%80%EB%A1%9C20%EA%B8%B8%205",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/1285541846",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%A0%88%EC%97%90%EC%8A%A4%ED%8B%B0%EC%9A%B0%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EB%8C%80%EC%82%AC%EA%B4%80%EB%A1%9C20%EA%B8%B8%205&query_place_id=ChIJT3Wah96jfDURKjjOr2KWYF4",
     "googleLinkStatus": "place-id",
     "hours": {
@@ -2881,10 +2992,11 @@
           "18:00–22:00"
         ]
       },
-      "sourceUrl": "https://www.diningcode.com/profile.php?rid=HvetIXPCcwsk",
-      "checkedDate": "2026-12-21",
+      "sourceUrl": "https://map.naver.com/p/entry/place/1277076141",
+      "checkedDate": "2026-12-25",
       "verification": "conflicting-sources",
-      "lastOrder": "13:30 / 21:00"
+      "lastOrder": "13:30 / 21:00",
+      "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=HvetIXPCcwsk"
     },
     "guideTags": [
       "west",
@@ -2934,26 +3046,25 @@
     "lng": 126.994247106205,
     "pinSourceUrl": "https://jusoga.com/b/1117013000101040004010737/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%EC%9A%A9%EC%82%B0%EA%B5%AC-%EC%9D%B4%ED%83%9C%EC%9B%90%EB%A1%9C27%EA%B8%B8-34-1-%EC%9D%B4%ED%83%9C%EC%9B%90%EB%8F%99",
     "sourceUrl": "https://www.diningcode.com/profile.php?rid=wcn9RYp9y4tp",
-    "naverUrl": "https://map.naver.com/p/search/%EC%82%AC%ED%94%BC%EB%93%9C%EC%84%9C%EC%9A%B8%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9D%B4%ED%83%9C%EC%9B%90%EB%A1%9C27%EA%B8%B8%2034-1",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/2016132583",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%82%AC%ED%94%BC%EB%93%9C%EC%84%9C%EC%9A%B8%20%EC%84%9C%EC%9A%B8%20%EC%9A%A9%EC%82%B0%EA%B5%AC%20%EC%9D%B4%ED%83%9C%EC%9B%90%EB%A1%9C27%EA%B8%B8%2034-1&query_place_id=ChIJNwriSACjfDURJpn9bzI-ZTY",
     "googleLinkStatus": "place-id",
     "hours": {
       "timeZone": "Asia/Seoul",
       "weekly": {
         "mon": [],
-        "tue": [],
+        "tue": [
+          "11:00–21:00"
+        ],
         "wed": [
-          "11:00–15:00",
-          "17:00–21:00"
+          "11:00–21:00"
         ],
         "thu": [
-          "11:00–15:00",
-          "17:00–21:00"
+          "11:00–21:00"
         ],
         "fri": [
-          "11:00–15:00",
-          "17:00–21:00"
+          "11:00–21:00"
         ],
         "sat": [
           "11:00–21:00"
@@ -2962,9 +3073,15 @@
           "11:00–21:00"
         ]
       },
-      "sourceUrl": "https://www.diningcode.com/profile.php?rid=wcn9RYp9y4tp",
-      "checkedDate": "2026-12-21",
-      "verification": "conflicting-sources"
+      "sourceUrl": "https://map.naver.com/p/entry/place/2016132583",
+      "checkedDate": "2026-12-25",
+      "verification": "conflicting-sources",
+      "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=wcn9RYp9y4tp",
+      "closedDates": [
+        "2027-01-01"
+      ],
+      "lastOrder": "19:30",
+      "applyClosures": true
     },
     "guideTags": [
       "west",
@@ -3011,8 +3128,8 @@
     "lng": 126.98312474607,
     "pinSourceUrl": "https://jusoga.com/b/1111012900100710000000001/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%EC%A2%85%EB%A1%9C%EA%B5%AC-%EC%9A%B0%EC%A0%95%EA%B5%AD%EB%A1%9C-56-%EA%B2%AC%EC%A7%80%EB%8F%99",
     "sourceUrl": "https://access.visitkorea.or.kr/food/detail.do?cotId=df458652-71f7-4c21-9707-4997ca711bbe",
-    "naverUrl": "https://map.naver.com/p/search/%EB%B0%9C%EC%9A%B0%EA%B3%B5%EC%96%91%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%9A%B0%EC%A0%95%EA%B5%AD%EB%A1%9C%2056",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/13458088",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B0%9C%EC%9A%B0%EA%B3%B5%EC%96%91%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC%20%EC%9A%B0%EC%A0%95%EA%B5%AD%EB%A1%9C%2056",
     "googleLinkStatus": "address-search",
     "hours": {
@@ -3168,8 +3285,8 @@
     "lng": 126.920162334991,
     "pinSourceUrl": "https://wso.purpleo.kr/article/12681",
     "sourceUrl": "https://www.siksinhot.com/P/996602",
-    "naverUrl": "https://map.naver.com/p/search/%EC%B9%B4%EB%A0%88%EC%8B%9C%20%ED%95%A9%EC%A0%95%EB%B3%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%85%EB%A7%89%EB%A1%9C9%EA%B8%B8%2031",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/1750900108",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B9%B4%EB%A0%88%EC%8B%9C%20%ED%95%A9%EC%A0%95%EB%B3%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%85%EB%A7%89%EB%A1%9C9%EA%B8%B8%2031&query_place_id=ChIJJ-gpw9CYfDURETFlyfVb-Cc",
     "googleLinkStatus": "place-id",
     "hours": {
@@ -3201,10 +3318,24 @@
           "17:00–21:00"
         ]
       },
-      "sourceUrl": "https://www.diningcode.com/profile.php?rid=ZPVf48tiL6iU",
-      "checkedDate": "2026-12-21",
+      "sourceUrl": "https://map.naver.com/p/entry/place/1750900108",
+      "checkedDate": "2026-12-25",
       "verification": "conflicting-sources",
-      "lastOrder": "20:20"
+      "lastOrder": "20:20",
+      "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=ZPVf48tiL6iU",
+      "closedDates": [
+        "2027-01-01"
+      ],
+      "dateOverrides": {
+        "2026-12-25": {
+          "slots": [
+            "12:00–15:30",
+            "17:00–21:00"
+          ],
+          "lastOrder": "20:20"
+        }
+      },
+      "applyClosures": true
     },
     "guideTags": [
       "jp",
@@ -3293,9 +3424,19 @@
           "11:30–21:30"
         ]
       },
-      "sourceUrl": "https://www.diningcode.com/profile.php?rid=L0v1LqE4R8e4",
-      "checkedDate": "2026-12-21",
-      "verification": "conflicting-sources"
+      "sourceUrl": "https://map.naver.com/p/entry/place/31777479",
+      "checkedDate": "2026-12-25",
+      "verification": "conflicting-sources",
+      "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=L0v1LqE4R8e4",
+      "lastOrderByDay": {
+        "mon": "14:50 / 20:50",
+        "tue": "14:50 / 20:50",
+        "wed": "14:50 / 20:50",
+        "thu": "14:50 / 20:50",
+        "fri": "14:50 / 20:50",
+        "sat": "20:50",
+        "sun": "20:50"
+      }
     },
     "guideTags": [
       "cn",
@@ -3334,8 +3475,8 @@
     "lng": 126.91845500448,
     "pinSourceUrl": "https://jusoga.com/b/1144012000103750035026961/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%EB%A7%88%ED%8F%AC%EA%B5%AC-%EC%9B%94%EB%93%9C%EC%BB%B5%EB%B6%81%EB%A1%9C1%EA%B8%B8-60-%EC%84%9C%EA%B5%90%EB%8F%99",
     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/jin-jin",
-    "naverUrl": "https://map.naver.com/p/search/%EC%A7%84%EC%A7%84%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%9B%94%EB%93%9C%EC%BB%B5%EB%B6%81%EB%A1%9C1%EA%B8%B8%2060",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/36202928",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A7%84%EC%A7%84%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%9B%94%EB%93%9C%EC%BB%B5%EB%B6%81%EB%A1%9C1%EA%B8%B8%2060&query_place_id=ChIJDYsPLd-YfDURMi05lvgllVY",
     "googleLinkStatus": "place-id",
     "hours": {
@@ -3343,36 +3484,46 @@
       "weekly": {
         "mon": [
           "11:30–15:00",
-          "17:00–21:00"
+          "17:00–21:30"
         ],
         "tue": [
           "11:30–15:00",
-          "17:00–21:00"
+          "17:00–21:30"
         ],
         "wed": [
           "11:30–15:00",
-          "17:00–21:00"
+          "17:00–21:30"
         ],
         "thu": [
           "11:30–15:00",
-          "17:00–21:00"
+          "17:00–21:30"
         ],
         "fri": [
           "11:30–15:00",
-          "17:00–21:00"
+          "17:00–21:30"
         ],
         "sat": [
           "11:30–15:00",
-          "17:00–21:00"
+          "17:00–21:30"
         ],
         "sun": [
           "12:00–15:00",
           "17:00–21:30"
         ]
       },
-      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/jin-jin",
-      "checkedDate": "2026-12-21",
-      "verification": "conflicting-sources"
+      "sourceUrl": "https://map.naver.com/p/entry/place/36202928",
+      "checkedDate": "2026-12-25",
+      "verification": "conflicting-sources",
+      "previousSourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/jin-jin",
+      "lastOrderByDay": {
+        "mon": "14:30 / 20:30",
+        "tue": "14:30 / 20:30",
+        "wed": "14:30 / 20:30",
+        "thu": "14:30 / 20:30",
+        "fri": "14:30 / 20:30",
+        "sat": "14:30 / 20:30",
+        "sun": "14:30 / 21:00"
+      }
     },
     "guideTags": [
       "cn",
@@ -3423,8 +3574,8 @@
     "lng": 126.91833037245,
     "pinSourceUrl": "https://jusoga.com/b/1144012000103750032010475/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%EB%A7%88%ED%8F%AC%EA%B5%AC-%EC%9B%94%EB%93%9C%EC%BB%B5%EB%B6%81%EB%A1%9C1%EA%B8%B8-62-%EC%84%9C%EA%B5%90%EB%8F%99",
     "sourceUrl": "https://www.diningcode.com/profile.php?rid=5CQmRX7zr0Pm",
-    "naverUrl": "https://map.naver.com/p/search/%EC%A7%84%ED%96%A5%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%9B%94%EB%93%9C%EC%BB%B5%EB%B6%81%EB%A1%9C1%EA%B8%B8%2062",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/37812777",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A7%84%ED%96%A5%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%9B%94%EB%93%9C%EC%BB%B5%EB%B6%81%EB%A1%9C1%EA%B8%B8%2062&query_place_id=ChIJU82fHNqZfDURyo0Hf4tPx4c",
     "googleLinkStatus": "place-id",
     "hours": {
@@ -3448,18 +3599,19 @@
           "17:00–21:30"
         ],
         "sat": [
-          "11:00–14:00",
+          "11:00–14:30",
           "17:00–21:30"
         ],
         "sun": [
-          "11:30–14:00",
+          "11:30–14:30",
           "17:00–21:30"
         ]
       },
-      "sourceUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EC%84%9C%EA%B5%90%EB%8F%99-%EC%A7%84%ED%96%A5",
-      "checkedDate": "2026-12-21",
+      "sourceUrl": "https://map.naver.com/p/entry/place/37812777",
+      "checkedDate": "2026-12-25",
       "verification": "conflicting-sources",
-      "lastOrder": "20:30"
+      "lastOrder": "20:30",
+      "previousSourceUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EC%84%9C%EA%B5%90%EB%8F%99-%EC%A7%84%ED%96%A5"
     },
     "guideTags": [
       "cn",
@@ -3504,8 +3656,8 @@
     "lng": 126.92228926311,
     "pinSourceUrl": "https://jusoga.com/b/1144012100101620005011754/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%EB%A7%88%ED%8F%AC%EA%B5%AC-%EC%96%91%ED%99%94%EB%A1%9C-144-%EB%8F%99%EA%B5%90%EB%8F%99",
     "sourceUrl": "https://www.diningcode.com/profile.php?rid=Nz9QLMri9Pfn",
-    "naverUrl": "https://map.naver.com/p/search/%ED%8B%B0%EC%97%94%EB%AF%B8%EB%AF%B8%20%ED%99%8D%EB%8C%80%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C%20144",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/1477750254",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%8B%B0%EC%97%94%EB%AF%B8%EB%AF%B8%20%ED%99%8D%EB%8C%80%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EC%96%91%ED%99%94%EB%A1%9C%20144&query_place_id=ChIJURmc362ZfDUR6Jwv4t6Hn6w",
     "googleLinkStatus": "place-id",
     "hours": {
@@ -3617,17 +3769,39 @@
           "17:30–22:00"
         ],
         "sat": [
-          "12:00–15:30",
+          "12:00–16:00",
           "17:30–22:00"
         ],
         "sun": [
-          "12:00–15:30",
+          "12:00–16:00",
           "17:30–22:00"
         ]
       },
-      "sourceUrl": "https://www.diningcode.com/profile.php?rid=CCvIsRI4ej4J",
-      "checkedDate": "2026-12-21",
-      "verification": "conflicting-sources"
+      "sourceUrl": "https://naver.me/585agUSR",
+      "checkedDate": "2026-12-25",
+      "verification": "conflicting-sources",
+      "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=CCvIsRI4ej4J",
+      "closedDates": [
+        "2027-01-01"
+      ],
+      "dateOverrides": {
+        "2026-12-25": {
+          "slots": [
+            "11:30–24:00"
+          ],
+          "lastOrder": null
+        }
+      },
+      "lastOrderByDay": {
+        "mon": "14:00 / 20:30",
+        "tue": "14:00 / 20:30",
+        "wed": null,
+        "thu": "14:00 / 20:30",
+        "fri": "14:00 / 20:30",
+        "sat": "14:30 / 20:30",
+        "sun": "14:30 / 20:30"
+      },
+      "applyClosures": true
     },
     "guideTags": [
       "west",
@@ -3701,7 +3875,7 @@
         ]
       },
       "sourceUrl": "https://map.naver.com/p/entry/place/1051540017",
-      "checkedDate": "2026-12-24",
+      "checkedDate": "2026-12-25",
       "verification": "preview",
       "lastOrder": "21:40",
       "specialHoursNotes": {
@@ -3710,7 +3884,8 @@
         "ja": "月曜は休業の情報があるため事前にご確認ください。火曜定休です。",
         "zhHans": "周一可能休息，请提前确认。周二固定休息。",
         "zhHant": "週一可能公休，請先確認。週二固定公休。"
-      }
+      },
+      "previousSourceUrl": "https://map.naver.com/p/entry/place/1051540017"
     },
     "guideTags": [
       "dessert"
@@ -3767,8 +3942,8 @@
     "lng": 126.9251662,
     "pinSourceUrl": "https://findby.co.kr/details/03985-114404139114-st-652bec2b4e0223ae18fd05c8",
     "sourceUrl": "https://www.tabling.co.kr/place/677ccb0766de5f06987c7f6c",
-    "naverUrl": "https://map.naver.com/p/search/%EB%9E%91%EB%B9%A0%EC%8A%A481%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C30%EA%B8%B8%2017-1",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/37282026",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%9E%91%EB%B9%A0%EC%8A%A481%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C30%EA%B8%B8%2017-1",
     "googleLinkStatus": "address-search",
     "hours": {
@@ -3853,8 +4028,8 @@
     "lng": 126.92497813584,
     "pinSourceUrl": "https://jusoga.com/b/1144012400102600041015828/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C-%EB%A7%88%ED%8F%AC%EA%B5%AC-%EB%8F%99%EA%B5%90%EB%A1%9C34%EA%B8%B8-12-%EC%97%B0%EB%82%A8%EB%8F%99",
     "sourceUrl": "https://www.diningcode.com/profile.php?rid=0Q2K5Zk3e8k6",
-    "naverUrl": "https://map.naver.com/p/search/%EC%A7%84%EA%B0%80%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C34%EA%B8%B8%2012",
-    "naverLinkStatus": "address-search",
+    "naverUrl": "https://map.naver.com/p/entry/place/1940095324",
+    "naverLinkStatus": "verified-place-link",
     "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A7%84%EA%B0%80%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C34%EA%B8%B8%2012&query_place_id=ChIJYVa7BOmYfDURinBYvKFuVSQ",
     "googleLinkStatus": "place-id",
     "hours": {
@@ -3882,9 +4057,27 @@
           "11:30–24:00"
         ]
       },
-      "sourceUrl": "https://www.tabling.co.kr/place/677ccb0d66de5f06987c8b41",
-      "checkedDate": "2026-12-21",
-      "verification": "conflicting-sources"
+      "sourceUrl": "https://map.naver.com/p/entry/place/1940095324",
+      "checkedDate": "2026-12-25",
+      "verification": "conflicting-sources",
+      "previousSourceUrl": "https://www.tabling.co.kr/place/677ccb0d66de5f06987c8b41",
+      "dateOverrides": {
+        "2026-12-25": {
+          "slots": [
+            "11:30–24:00"
+          ],
+          "lastOrder": "23:30"
+        }
+      },
+      "lastOrderByDay": {
+        "mon": "23:30",
+        "tue": "23:30",
+        "wed": "23:30",
+        "thu": "23:30",
+        "fri": "00:30 (+1)",
+        "sat": "00:30 (+1)",
+        "sun": "23:30"
+      }
     },
     "guideTags": [
       "cn",
