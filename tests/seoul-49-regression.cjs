@@ -38,3 +38,17 @@ assert.deepEqual(candidates(markers,b,50,30),[a,b]);
 assert.deepEqual(candidates(markers,b,75,30),[b]);
 markers.set(b,marker(50));
 assert.equal(candidates(markers,b,50,30).length,2);
+
+const service=new Function(read("special-service.js")+";return specialService")();
+const status=(name,day)=>service(extra.find(p=>p.name===name),day);
+assert.ok(status("이츠야","2026-12-27").reserved);
+assert.equal(status("이츠야","2026-12-28"),null);
+assert.ok(status("glt젤라또","2027-01-31").active);
+assert.equal(status("glt젤라또","2027-02-01"),null);
+assert.ok(status("사루카메","2027-01-12").closed);
+assert.equal(status("사루카메","2027-01-14"),null);
+assert.ok(status("사랑방칼국수","2027-01-03").closed);
+assert.equal(status("사랑방칼국수","2027-01-10"),null);
+assert.ok(extra.every(p=>p.naverLinkStatus!=="address-search"));
+assert.equal(new Set(extra.map(p=>p.naverUrl)).size,49);
+assert.equal(extra.filter(p=>!p.visitNote).length,19);
