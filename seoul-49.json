@@ -57,7 +57,7 @@
       },
       "sourceUrl": "https://map.naver.com/p/entry/place/2000406990",
       "checkedDate": "2026-12-25",
-      "verification": "conflicting-sources",
+      "verification": "naver-place",
       "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=kBjJffFuv1hK",
       "lastOrder": "21:30"
     },
@@ -532,7 +532,7 @@
       },
       "sourceUrl": "https://map.naver.com/p/entry/place/1954904928",
       "checkedDate": "2026-12-25",
-      "verification": "conflicting-sources",
+      "verification": "naver-place",
       "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=I4naqK276hDm"
     },
     "guideTags": [
@@ -1945,7 +1945,7 @@
       },
       "sourceUrl": "https://map.naver.com/p/entry/place/1707416833",
       "checkedDate": "2026-12-25",
-      "verification": "conflicting-sources",
+      "verification": "naver-place",
       "lastOrder": "14:30 / 20:30",
       "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=FMGj8hDNbC1r"
     },
@@ -2346,7 +2346,7 @@
       },
       "sourceUrl": "https://map.naver.com/p/entry/place/19412363",
       "checkedDate": "2026-12-25",
-      "verification": "conflicting-sources",
+      "verification": "naver-place",
       "previousSourceUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EB%8C%80%ED%99%94%EC%A0%95-%EC%A7%84%EC%A7%9C%ED%95%B4%EC%9E%A5%EA%B5%AD",
       "lastOrder": "23:10"
     },
@@ -2513,7 +2513,7 @@
       },
       "sourceUrl": "https://map.naver.com/p/entry/place/11720161",
       "checkedDate": "2026-12-25",
-      "verification": "conflicting-sources",
+      "verification": "naver-place",
       "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=RO0gRPbxk4xS",
       "closedDates": [
         "2027-01-01"
@@ -2994,7 +2994,7 @@
       },
       "sourceUrl": "https://map.naver.com/p/entry/place/1277076141",
       "checkedDate": "2026-12-25",
-      "verification": "conflicting-sources",
+      "verification": "naver-place",
       "lastOrder": "13:30 / 21:00",
       "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=HvetIXPCcwsk"
     },
@@ -3075,7 +3075,7 @@
       },
       "sourceUrl": "https://map.naver.com/p/entry/place/2016132583",
       "checkedDate": "2026-12-25",
-      "verification": "conflicting-sources",
+      "verification": "naver-place",
       "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=wcn9RYp9y4tp",
       "closedDates": [
         "2027-01-01"
@@ -3320,7 +3320,7 @@
       },
       "sourceUrl": "https://map.naver.com/p/entry/place/1750900108",
       "checkedDate": "2026-12-25",
-      "verification": "conflicting-sources",
+      "verification": "naver-place",
       "lastOrder": "20:20",
       "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=ZPVf48tiL6iU",
       "closedDates": [
@@ -3426,7 +3426,7 @@
       },
       "sourceUrl": "https://map.naver.com/p/entry/place/31777479",
       "checkedDate": "2026-12-25",
-      "verification": "conflicting-sources",
+      "verification": "naver-place",
       "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=L0v1LqE4R8e4",
       "lastOrderByDay": {
         "mon": "14:50 / 20:50",
@@ -3513,7 +3513,7 @@
       },
       "sourceUrl": "https://map.naver.com/p/entry/place/36202928",
       "checkedDate": "2026-12-25",
-      "verification": "conflicting-sources",
+      "verification": "naver-place",
       "previousSourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/jin-jin",
       "lastOrderByDay": {
         "mon": "14:30 / 20:30",
@@ -3609,7 +3609,7 @@
       },
       "sourceUrl": "https://map.naver.com/p/entry/place/37812777",
       "checkedDate": "2026-12-25",
-      "verification": "conflicting-sources",
+      "verification": "naver-place",
       "lastOrder": "20:30",
       "previousSourceUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EC%84%9C%EA%B5%90%EB%8F%99-%EC%A7%84%ED%96%A5"
     },
@@ -3779,7 +3779,7 @@
       },
       "sourceUrl": "https://naver.me/585agUSR",
       "checkedDate": "2026-12-25",
-      "verification": "conflicting-sources",
+      "verification": "naver-place",
       "previousSourceUrl": "https://www.diningcode.com/profile.php?rid=CCvIsRI4ej4J",
       "closedDates": [
         "2027-01-01"

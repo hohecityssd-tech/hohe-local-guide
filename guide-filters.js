@@ -154,8 +154,8 @@ function initGuideFilters({map, places, markers, locale, hasHotelPick, hotelPick
     const day=seoulDay();
     return places.filter(p=>{
       if(mode==="all") return true;
-      if(specialService(p,day)?.active) return false;
       if(mode==="picks") return hasHotelPick(p);
+      if(specialService(p,day)?.active) return false;
       if(mode==="coffee") return (p.category==="cafe" || tagged(p,"coffee")) &&
         tags.every(key=>tagged(p,key));
       if(p.category!==mode) return false;

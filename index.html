@@ -513,7 +513,7 @@
 </div>
 
 <script src="./special-service.js?v=hours1225"></script>
-<script src="./guide-filters.js?v=choose1225"></script>
+<script src="./guide-filters.js?v=release1225"></script>
 <script src="./analytics.js?v=anon1216"></script>
 <script>
 let places = [];
@@ -1162,6 +1162,8 @@ const likeButton=document.getElementById("pilotLikeButton");
 const likeCount=document.getElementById("pilotLikeLabel");
 document.getElementById("pilotLikeCaption").textContent=likeCopy[0];
 const likeKeyName="hohe-guide-voter-v1";
+// Preserve the manager's pause on public recommendations.
+const PUBLIC_RECOMMENDATIONS_ENABLED = false;
 let likeId="",likeState=null,likeSeq=0;
 function getLikeKey(create=false){
   try {
@@ -1183,7 +1185,7 @@ function paintLike(message=""){
   likeButton.title=name;
 }
 async function syncLike(next){
-  const place=likeId; if(!place)return;
+  const place=likeId; if(!PUBLIC_RECOMMENDATIONS_ENABLED || !place)return;
   const seq=++likeSeq;
   const write=typeof next==="boolean";
   const key=getLikeKey(write);
@@ -1207,7 +1209,7 @@ async function syncLike(next){
   }
 }
 function canRecommend(place){
-  return place.category !== "hotel" && place.category !== "transport";
+  return PUBLIC_RECOMMENDATIONS_ENABLED && place.category !== "hotel" && place.category !== "transport";
 }
 function displayLike(place){
   ++likeSeq; likeState=null;
@@ -1421,7 +1423,7 @@ map.on("load", async ()=>{
 
     const data = await response.json();
     const baseline = Array.isArray(data) ? data : data.places;
-    const reviewOnly = new URLSearchParams(location.search).get("review")==="49";
+    const reviewOnly = location.hostname !== "hohe-local-guide.vercel.app" && new URLSearchParams(location.search).get("review")==="49";
     let additions = [];
     const controller = new AbortController();
     const deadline = setTimeout(()=>controller.abort(),6000);
@@ -1429,7 +1431,7 @@ map.on("load", async ()=>{
       const response = await fetch("./seoul-49.json",{cache:"no-store",signal:controller.signal});
       if(!response.ok) throw new Error("Seoul additions unavailable");
       const rows = await response.json();
-      if(!Array.isArray(rows) || !rows.length || !rows.every(p=>p && typeof p.name==="string" && p.name.trim() &&
+      if(!Array.isArray(rows) || rows.length!==49 || !rows.every(p=>p && typeof p.name==="string" && p.name.trim() &&
         ["food","cafe","bar"].includes(p.category) && Number.isFinite(p.lat) && Math.abs(p.lat)<=90 &&
         Number.isFinite(p.lng) && Math.abs(p.lng)<=180 && Array.isArray(p.guideTags)))
         throw new Error("Invalid Seoul additions");
