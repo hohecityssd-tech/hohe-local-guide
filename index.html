@@ -512,7 +512,7 @@
   </div>
 </div>
 
-<script src="./special-service.js?v=1224"></script>
+<script src="./special-service.js?v=hours1225"></script>
 <script src="./guide-filters.js?v=choose1225"></script>
 <script src="./analytics.js?v=anon1216"></script>
 <script>
@@ -885,19 +885,21 @@ function renderHours(place){
   // Some heritage sites use different visitor hours by calendar month.
   const currentMonth = new Intl.DateTimeFormat("en-US", {month:"numeric",timeZone}).format(now);
   const weeklySchedule = (hours.weeklyByMonth && hours.weeklyByMonth[currentMonth]) || hours.weekly;
-  const formatted = key => {
-    const slots = weeklySchedule && weeklySchedule[key];
+  const override = hours.dateOverrides?.[seoulDay(now.getTime())];
+  const formatted = (key, today=false) => {
+    const slots = today && override ? override.slots : weeklySchedule && weeklySchedule[key];
     if(slots == null) return hoursUi.unknown;
     return Array.isArray(slots) && slots.length ? slots.join(" / ").replace(/\s*\(\+1\)/g, " (" + hoursUi.nextDay + ")") : hoursUi.closed;
   };
 
   hoursTodayLabel.textContent = hoursUi.today;
   const closedToday = hours.closedDates?.includes(new Intl.DateTimeFormat("sv-SE", {timeZone}).format(now));
-  hoursTodayValue.textContent = closedToday ? ({ko:"휴무",en:"Closed",ja:"休業",zhHans:"休息",zhHant:"公休"}[locale] || "Closed") : isMonthlyClosingDay ? hoursUi.closed : formatted(todayKey);
+  hoursTodayValue.textContent = closedToday ? ({ko:"휴무",en:"Closed",ja:"休業",zhHans:"休息",zhHant:"公休"}[locale] || "Closed") : isMonthlyClosingDay ? hoursUi.closed : formatted(todayKey,true);
   weeklyHoursSummary.textContent = hoursUi.weekly;
   const extraParts = [];
   if(hours.breakTime) extraParts.push(hoursUi.breakTime + ": " + hours.breakTime);
-  if(hours.lastOrder) extraParts.push(hoursUi.lastOrder + ": " + hours.lastOrder.replace(/\s*\(\+1\)/g, " (" + hoursUi.nextDay + ")"));
+  const lastOrder=override ? override.lastOrder : hours.lastOrderByDay?.[todayKey] ?? hours.lastOrder;
+  if(lastOrder && !closedToday && !isMonthlyClosingDay && weeklySchedule?.[todayKey]?.length) extraParts.push(hoursUi.lastOrder + ": " + lastOrder.replace(/\s*\(\+1\)/g, " (" + hoursUi.nextDay + ")"));
   if(hours.specialHoursNotes){
     const specialNote = hours.specialHoursNotes[locale] || hours.specialHoursNotes.en;
     if(specialNote) extraParts.push(specialNote);
@@ -1472,7 +1474,7 @@ map.on("load", async ()=>{
     function refreshServicePins(){
       if(choiceDialog.open)choiceDialog.close();
       for(const [p,el] of guideMarkers){
-        if(!p.specialService)continue;
+        if(!p.specialService && !p.hours?.applyClosures)continue;
         const state=specialService(p);
         el.classList.toggle("service-paused",!!state?.active);
         el.setAttribute("aria-label",[primaryName(p),p.name,state?.active && serviceLabel(state,locale)].filter(Boolean).join(" "));
