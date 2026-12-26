@@ -352,7 +352,11 @@
   <style>
     #locateBtn{width:auto;min-width:68px;padding:0 15px;border-radius:24px;font-size:14px;white-space:nowrap}
     .hotel-wrap{z-index:2;flex-direction:row-reverse}
-    .hotel-wrap>.hotel{flex:none}
+    .hotel-wrap>.hotel,.red-options .hotel{flex:none;background:var(--hotel-red);border:2px solid white;border-radius:11px;box-shadow:0 2px 7px #17223745}
+    .hotel-wrap .hotel-label{color:var(--hotel-red);border-color:var(--hotel-red)}
+    .red-options{position:absolute;top:10%;left:50%;transform:translateX(-50%);display:grid;grid-template-columns:repeat(6,1fr);width:min(350px,96%);padding:5px;background:white;border-radius:18px;box-shadow:0 3px 16px #0002;z-index:10}
+    .red-options button{display:grid;justify-items:center;gap:6px;padding:7px 0;border:0;border-radius:12px;font:bold 13px Arial;color:#282420;cursor:pointer;background:white}
+    .red-options button[aria-pressed=true]{background:#eeeae5;outline:1px solid #b8ada2}
   </style>
 </head>
 
@@ -1397,47 +1401,28 @@ function chooseMarker(e,place){
   choiceList.scrollTop=0;
 }
 
-// Opt-in comparison on the same map, without changing the public hotel design.
-function previewHotelIcons(wrap){
-  const selected=introQuery.get("hotelIcons");
-  if(!introQuery.has("test") || !/^[1-5]$/.test(selected))return;
-  const options=[
-    ["#2254C5","50% 50% 50% 5%","H"],
-    ["#B92048","11px",categoryIcon("hotel")],
-    ["#007469","50%",'<path d="M3 11 12 3l9 8M5 10v10h5v-6h4v6h5V10"/>'],
-    ["#6938AD","6px",'<path d="M3 21h18M6 21V4h12v17M10 21v-5h4v5M10 8h.1M14 8h.1M10 12h.1M14 12h.1"/>'],
-    ["#FFBF34","50%",'★']
-  ];
+function styleHotelMarker(wrap){
+  const reds=["#B92048","#D52B2B","#C51835","#B34332","#9C1930","#781E35"];
+  wrap.style.setProperty("--hotel-red",reds[0]);
+  const selected=introQuery.get("hotelRed");
+  if(!introQuery.has("test") || !/^[0-5]$/.test(selected))return;
   const panel=document.createElement("div");
-  panel.style.cssText="position:absolute;top:12%;left:50%;transform:translateX(-50%);display:flex;z-index:10;padding:6px;background:white;border-radius:18px;box-shadow:0 3px 16px #0002";
-  const icon=wrap.firstElementChild;
-  const label=wrap.lastElementChild;
-  function draw(el,i){
-    const [color,radius,symbol]=options[i];
-    const angle=i===0?-45:i===3?45:0;
-    el.style.cssText="display:grid;place-items:center;box-sizing:border-box;width:36px;height:36px;border:2px solid white;box-shadow:0 2px 7px #17223745;font:bold 20px Arial;background:"+color+";border-radius:"+radius+";color:"+(i===4?"#332110":"white")+";transform:rotate("+angle+"deg)";
-    el.innerHTML=symbol.startsWith("<path")?'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'+symbol+'</svg>':symbol.startsWith("<svg")?symbol:"<span>"+symbol+"</span>";
-    el.firstElementChild.style.transform="rotate("+(-angle)+"deg)";
-  }
-  options.forEach(([color],i)=>{
+  panel.className="red-options";
+  reds.forEach((color,i)=>{
     const b=document.createElement("button");
     b.type="button";
-    b.style.cssText="display:grid;justify-items:center;gap:8px;padding:8px 9px;border:0;border-radius:12px;font:bold 13px Arial;color:#282420;cursor:pointer";
-    const sample=document.createElement("span");
-    draw(sample,i);
-    b.append(sample,String(i+1));
+    b.title=color;
+    b.style.setProperty("--hotel-red",color);
+    const sample=wrap.firstElementChild.cloneNode(true);
+    sample.setAttribute("aria-hidden","true");
+    b.append(sample,i?String(i):"기존");
     b.onclick=()=>{
-      draw(icon,i);
-      label.style.borderColor=color;
-      label.style.color=i===4?"#332110":color;
-      for(const item of panel.children){
-        item.style.background=item===b?"#e9edf4":"white";
-        item.setAttribute("aria-pressed",String(item===b));
-      }
+      wrap.style.setProperty("--hotel-red",color);
+      for(const item of panel.children)item.setAttribute("aria-pressed",String(item===b));
     };
     panel.append(b);
   });
-  panel.children[Number(selected)-1].click();
+  panel.children[Number(selected)].click();
   document.querySelector(".app").append(panel);
 }
 function markerEl(place){
@@ -1445,8 +1430,8 @@ function markerEl(place){
     const wrap = document.createElement("div");
     wrap.className = "hotel-wrap";
     wrap.setAttribute("aria-label", primaryName(place));
-    wrap.innerHTML = `<div class="place-marker hotel">${categoryIcon(place.category)}</div><div class="hotel-label">HOHE CITY</div>`;
-    previewHotelIcons(wrap);
+    wrap.innerHTML = `<div class="place-marker hotel">${categoryIcon(place.category)}</div><div class="hotel-label">HOHE</div>`;
+    styleHotelMarker(wrap);
     wrap.addEventListener("click",e=>chooseMarker(e,place));
     return wrap;
   }
