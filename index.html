@@ -1462,7 +1462,7 @@ function styleHotelMarker(wrap){
 function markerEl(place){
   if(place.category === "hotel"){
     const wrap = document.createElement("div");
-    wrap.className = "hotel-wrap";
+    wrap.className = "hotel-wrap compact-hotel";
     wrap.setAttribute("aria-label", primaryName(place));
     wrap.innerHTML = `<div class="place-marker hotel">${categoryIcon(place.category)}</div><div class="hotel-label">HOHE</div>`;
     styleHotelMarker(wrap);
@@ -1526,7 +1526,7 @@ map.on("load", async ()=>{
       const marker = new maplibregl.Marker({
         element: markerEl(place),
         anchor: place.category==="hotel" ? "right" : "center",
-        offset: place.category==="hotel" ? [18,0] : overlappingMarkerOffsets[place.name] || [0, 0]
+        offset: place.category==="hotel" ? [15,0] : overlappingMarkerOffsets[place.name] || [0, 0]
       })
         .setLngLat([place.lng,place.lat])
         .addTo(map);
