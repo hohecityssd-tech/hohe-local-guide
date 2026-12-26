@@ -1413,11 +1413,13 @@ function compareHotelSizes(marker){
   const wrap=marker.getElement();
   const panel=document.createElement("div");
   panel.className="size-preview";
+  const labelFont=getComputedStyle(wrap.lastElementChild).fontFamily;
   ["기존 · 36px","추천 · 30px"].forEach((title,i)=>{
     const button=document.createElement("button");
     button.type="button";
     const sample=wrap.cloneNode(true);
     sample.className="hotel-wrap";
+    sample.lastElementChild.style.fontFamily=labelFont;
     sample.style.cssText="--hotel-red:#D52B2B";
     sample.removeAttribute("tabindex");
     sample.setAttribute("aria-hidden","true");
